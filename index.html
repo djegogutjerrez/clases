@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Clases</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Clases: horario, asistencia y notas con criterios ponderados. Funciona sin conexión.">
+<meta name="theme-color" id="tc" content="#000000">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<style>
+:root{--bg:#fff;--card:#f2f2f5;--tx:#111;--mu:#666;--ac:#2563eb;--ln:#ddd;--ok:#16a34a;--wa:#d97706;--er:#dc2626;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]):not([data-mode]){--bg:#000;--card:#111113;--tx:#f2f2f2;--mu:#8a8a90;--ac:#5b9dff;--ln:#222;--ok:#34d399;--wa:#fbbf24;--er:#f87171;color-scheme:dark}}
+:root[data-theme=dark]:not([data-mode]),:root[data-mode=dark]{--bg:#000;--card:#111113;--tx:#f2f2f2;--mu:#8a8a90;--ac:#5b9dff;--ln:#222;--ok:#34d399;--wa:#fbbf24;--er:#f87171;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+#app{max-width:760px;margin:0 auto;padding:14px 14px 80px}
+h1{font-size:22px;margin:4px 0 12px}h2{font-size:17px;margin:18px 0 8px}
+.bar{display:flex;align-items:center;gap:8px;justify-content:space-between}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:12px;margin:8px 0}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.sp{justify-content:space-between}
+button,input,textarea{font:inherit;color:var(--tx)}
+button{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:9px 13px;cursor:pointer}
+button.p{background:var(--ac);border-color:var(--ac);color:#fff}
+button.d{color:var(--er)}
+input,textarea{background:var(--bg);border:1px solid var(--ln);border-radius:10px;padding:9px 11px;min-width:0}
+input.g{width:64px;text-align:center;padding:7px 4px}
+textarea{width:100%;min-height:70px}
+.f1{flex:1}
+.mu{color:var(--mu);font-size:13px}
+.tabs{display:flex;gap:6px;overflow-x:auto;margin:10px 0;padding-bottom:4px}
+.tabs button{white-space:nowrap}.tabs .on{background:var(--ac);border-color:var(--ac);color:#fff}
+.att{width:54px;height:44px;font-weight:700;font-size:17px;border-width:2px}
+.cP{color:var(--ok)}.cF{color:var(--er);border-color:var(--er)}.cR{color:var(--wa);border-color:var(--wa)}.cJ{color:var(--ac);border-color:var(--ac)}.cE{background:var(--er);border-color:var(--er);color:#fff}
+.sc{overflow-x:auto;border:1px solid var(--ln);border-radius:12px}
+table{border-collapse:collapse;width:100%}th,td{padding:7px 8px;border-bottom:1px solid var(--ln);text-align:center;white-space:nowrap}
+th{font-size:12px;color:var(--mu);font-weight:600}
+td:first-child,th:first-child{text-align:left;position:sticky;left:0;background:var(--bg)}
+.low{color:var(--er)}
+.chip{padding:6px 11px}
+select{background:var(--bg);color:var(--tx);border:1px solid var(--ln);border-radius:10px;padding:9px 11px;font:inherit;min-width:0}
+input[type=time]{width:110px}
+#toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(20px + env(safe-area-inset-bottom,0px));background:var(--tx);color:var(--bg);padding:9px 16px;border-radius:20px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none}
+#toast.on{opacity:1}
+</style></head><body>
+<div id="app"></div><div id="toast"></div>
+<input type="file" id="imp" accept=".json,application/json" hidden>
+<script>
+const app=document.getElementById('app');
+const esc=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const uid=()=>Math.random().toString(36).slice(2,9);
+const todayStr=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const _m=new Date().getMonth()+1,_d=new Date().getDay();
+let S={classes:[],sched:[]},ui={cid:null,tab:'as',date:todayStr(),act:null,del:null,home:'h',day:(_d>=1&&_d<=5)?_d:1,tri:_m>=9?1:_m<=3?2:3};
+try{const r=localStorage.getItem('cuaderno');if(r)S=JSON.parse(r);const t=localStorage.getItem('cuaderno-theme');if(t)document.documentElement.dataset.mode=t}catch(e){}
+S.sched=S.sched||[];
+const save=()=>{try{localStorage.setItem('cuaderno',JSON.stringify(S))}catch(e){}};
+const DAYS=['','Lunes','Martes','Miércoles','Jueves','Viernes'];
+const cur=()=>S.classes.find(c=>c.id===ui.cid);
+const CODES={P:['Asiste','✓'],F:['Falta','F'],R:['Retraso','R'],J:['Justificada','J'],E:['Expulsión','E']},ORD=['P','F','R','J','E'];
+const fmt=n=>n==null?'–':n.toFixed(2).replace('.',',');
+const toast=m=>{const t=document.getElementById('toast');t.textContent=m;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),2200)};
+
+function calc(c,sid,tri){let sw=0,sm=0;const per={};
+ for(const k of c.crit){const v=[];for(const a of c.acts)if(a.crit.includes(k.id)&&(!tri||(a.t||1)===tri)){const x=c.g[a.id+'|'+sid+'|'+k.id];if(x!=null)v.push(x)}
+  if(v.length){per[k.id]=v.reduce((a,b)=>a+b)/v.length;sw+=k.w;sm+=per[k.id]*k.w}}
+ return{per,fin:sw?sm/sw:null}}
+const code=(c,d,s)=>((c.att[d]||{})[s])||'P';
+
+function clases(){return `${S.classes.map(c=>`<div class="card row sp"><button class="f1" style="text-align:left;border:0;background:none;padding:4px" data-a="open" data-v="${c.id}"><b>${esc(c.name)}</b><br><span class="mu">${c.students.length} alumnos · ${c.acts.length} actividades</span></button></div>`).join('')||'<p class="mu">Aún no hay clases. Crea la primera.</p>'}
+<div class="row" style="margin-top:12px"><input id="nc" class="f1" placeholder="Nueva clase (p. ej. 3º ESO A · Matemáticas)"><button class="p" data-a="addc">Añadir</button></div>
+<h2>Copia de seguridad</h2>
+<div class="row"><button data-a="expjson">Exportar todo (JSON)</button><button data-a="impjson">Importar copia (reemplaza)</button></div>
+<p class="mu">Los datos se guardan solo en este navegador. Exporta copias con frecuencia.</p>`}
+
+function home(){return `<div class="bar"><h1>${ui.home==='h'?'Horario':'Mis clases'}</h1><button data-a="theme">◐ Tema</button></div>
+<div class="tabs">${[['h','Horario'],['c','Clases']].map(t=>`<button class="${ui.home===t[0]?'on':''}" data-a="home" data-v="${t[0]}">${t[1]}</button>`).join('')}</div>${ui.home==='h'?horario():clases()}`}
+
+function horario(){const hoy=new Date().getDay();
+ const sl=S.sched.filter(x=>x.day===ui.day).sort((a,b)=>a.start.localeCompare(b.start));
+ return `<div class="tabs">${[1,2,3,4,5].map(d=>`<button class="${ui.day===d?'on':''}" data-a="day" data-v="${d}">${DAYS[d].slice(0,3)}${d===hoy?' •':''}</button>`).join('')}</div>
+${sl.map(x=>{const c=S.classes.find(k=>k.id===x.cid);return `<div class="card row sp"><button class="f1" style="text-align:left;border:0;background:none;padding:4px" data-a="open" data-v="${x.cid}"><b>${esc(c?c.name:'(clase borrada)')}</b><br><span class="mu">${esc(x.start)}–${esc(x.end)}${x.room?' · Aula '+esc(x.room):''}</span></button><button class="d" data-a="del" data-v="h:${x.id}">${ui.del==='h:'+x.id?'¿Seguro?':'✕'}</button></div>`}).join('')||'<p class="mu">Sin clases este día.</p>'}
+<h2>Añadir franja</h2>
+${S.classes.length?`<div class="card"><div class="row"><select id="sc" class="f1">${S.classes.map(c=>`<option value="${c.id}">${esc(c.name)}</option>`).join('')}</select><select id="sd">${[1,2,3,4,5].map(d=>`<option value="${d}" ${d===ui.day?'selected':''}>${DAYS[d]}</option>`).join('')}</select></div><div class="row" style="margin-top:8px"><input type="time" id="ss" value="08:30"><input type="time" id="se" value="09:25"><input id="sr" class="f1" placeholder="Aula"><button class="p" data-a="addh">Añadir</button></div></div>`:'<p class="mu">Crea primero alguna clase en la pestaña Clases.</p>'}`}
+
+function cls(){const c=cur();if(!c)return home();
+ const T=[['as','Asistencia'],['al','Alumnos'],['no','Notas'],['cr','Criterios'],['ex','Exportar']];
+ return `<div class="bar"><button data-a="back">← Clases</button><button class="d" data-a="del" data-v="c:${c.id}">${ui.del==='c:'+c.id?'¿Seguro?':'Borrar clase'}</button></div>
+<h1>${esc(c.name)}</h1><div class="tabs">${T.map(t=>`<button class="${ui.tab===t[0]?'on':''}" data-a="tab" data-v="${t[0]}">${t[1]}</button>`).join('')}</div>
+${{as:tAs,al:tAl,no:tNo,cr:tCr,ex:tEx}[ui.tab](c)}`}
+
+function tAl(c){return `<div class="card"><div class="mu">Pega varios nombres (uno por línea) o escribe uno.</div><textarea id="ns" placeholder="Apellidos, Nombre"></textarea><button class="p" data-a="adds" style="margin-top:8px">Añadir alumnos</button></div>
+${c.students.map((s,i)=>`<div class="card row sp"><span>${i+1}. ${esc(s.name)}</span><button class="d" data-a="del" data-v="s:${s.id}">${ui.del==='s:'+s.id?'¿Seguro?':'Quitar'}</button></div>`).join('')}`}
+
+function tAs(c){if(!c.students.length)return '<p class="mu">Añade alumnos primero.</p>';
+ const cnt=(s,k)=>Object.values(c.att).filter(d=>d[s]===k).length;
+ return `<div class="row"><input type="date" id="dt" value="${ui.date}"><button data-a="reg">Registrar día sin incidencias</button></div>
+<p class="mu">Todos asisten por defecto. Toca para cambiar: ✓ asiste · F falta · R retraso · J justificada · E expulsión.</p>
+${c.students.map(s=>{const k=code(c,ui.date,s.id);return `<div class="card row sp"><div><div>${esc(s.name)}</div><div class="mu">F ${cnt(s.id,'F')} · R ${cnt(s.id,'R')} · J ${cnt(s.id,'J')} · E ${cnt(s.id,'E')}</div></div><button class="att c${k}" title="${CODES[k][0]}" data-a="att" data-v="${s.id}">${CODES[k][1]}</button></div>`}).join('')}`}
+
+function tCr(c){const sw=c.crit.reduce((a,k)=>a+k.w,0);
+ return `<div class="card"><div class="row"><input id="nk" class="f1" placeholder="Criterio (p. ej. CE1 Resolución de problemas)"><input id="nw" class="g" type="number" inputmode="decimal" value="10" title="Peso"><button class="p" data-a="addk">Añadir</button></div><div class="mu">Peso total: ${sw} (las notas se ponderan; no hace falta que sume 100).</div></div>
+${c.crit.map(k=>`<div class="card row sp"><span class="f1">${esc(k.name)}</span><label class="mu">Peso <input class="g" type="number" inputmode="decimal" data-w="${k.id}" value="${k.w}"></label><button class="d" data-a="del" data-v="k:${k.id}">${ui.del==='k:'+k.id?'¿Seguro?':'✕'}</button></div>`).join('')}`}
+
+function resumen(c){return `<p class="mu">Nota final (media ponderada por criterios) de cada trimestre y del curso completo (todas las actividades).</p><div class="sc"><table><tr><th>Alumno</th><th>1.º</th><th>2.º</th><th>3.º</th><th>Curso</th></tr>${c.students.map(s=>`<tr><td>${esc(s.name)}</td>${[1,2,3,0].map(t=>{const f=calc(c,s.id,t).fin;return `<td class="${f!=null&&f<5?'low':''}"><b>${fmt(f)}</b></td>`}).join('')}</tr>`).join('')}</table></div>`}
+function tNo(c){if(!c.crit.length)return '<p class="mu">Crea primero los criterios de evaluación (pestaña Criterios).</p>';
+ const sub=`<div class="tabs">${[1,2,3,0].map(t=>`<button class="${ui.tri===t?'on':''}" data-a="tri" data-v="${t}">${t?t+'.º trim.':'Resumen'}</button>`).join('')}</div>`;
+ return sub+(ui.tri?tNoT(c):resumen(c))}
+function tNoT(c){
+ const A=c.acts.filter(x=>(x.t||1)===ui.tri);if(!ui.act||!A.find(a=>a.id===ui.act))ui.act=A.length?A[A.length-1].id:null;
+ const a=A.find(x=>x.id===ui.act);
+ let h=`<div class="card"><div class="row"><input id="na" class="f1" placeholder="Nueva actividad (examen, trabajo…)"><button class="p" data-a="adda">Añadir</button></div>
+<div class="row" style="margin-top:8px">${c.crit.map(k=>`<label class="mu"><input type="checkbox" class="nck" value="${k.id}" checked> ${esc(k.name)}</label>`).join('')}</div></div>
+<div class="row">${A.map(x=>`<button class="chip ${x.id===ui.act?'on':''}" style="${x.id===ui.act?'background:var(--ac);color:#fff':''}" data-a="act" data-v="${x.id}">${esc(x.name)}</button>`).join('')}</div>`;
+ if(!a)return h+'<p class="mu">Crea una actividad para empezar a calificar.</p>';
+ const ks=c.crit.filter(k=>a.crit.includes(k.id));
+ h+=`<div class="row sp" style="margin:10px 0"><span class="mu">Notas de 0 a 10. Las celdas vacías no cuentan.</span><button class="d" data-a="del" data-v="a:${a.id}">${ui.del==='a:'+a.id?'¿Seguro?':'Borrar actividad'}</button></div>
+<div class="sc"><table><tr><th>Alumno</th>${ks.map(k=>`<th>${esc(k.name.slice(0,14))}<br>×${k.w}</th>`).join('')}<th>Nota ${ui.tri}.º trim.</th></tr>
+${c.students.map(s=>{const f=calc(c,s.id,ui.tri).fin;return `<tr><td>${esc(s.name)}</td>${ks.map(k=>`<td><input class="g" inputmode="decimal" data-g="${a.id}|${s.id}|${k.id}" value="${c.g[a.id+'|'+s.id+'|'+k.id]??''}"></td>`).join('')}<td><b id="f-${s.id}" class="${f!=null&&f<5?'low':''}">${fmt(f)}</b></td></tr>`}).join('')}</table></div>`;
+ return h}
+
+function tEx(c){return `<div class="card"><b>Excel (CSV)</b><p class="mu">Separado por punto y coma y con comas decimales: se abre directamente en Excel en español.</p>
+<div class="row"><button class="p" data-a="csvn" data-v="0">Notas del curso</button><button class="p" data-a="csvn" data-v="1">1.º trim.</button><button class="p" data-a="csvn" data-v="2">2.º trim.</button><button class="p" data-a="csvn" data-v="3">3.º trim.</button></div><p class="mu">«Notas del curso» incluye todas las actividades (marcadas con su trimestre), la nota de cada trimestre y la final.</p><button class="p" data-a="csva">Asistencia</button></div>
+<div class="card"><b>Copia de esta clase (JSON)</b><p class="mu">Para importarla en otra app o dispositivo sin conexión.</p><button data-a="expc">Exportar clase</button></div>`}
+
+function R(){app.innerHTML=ui.cid?cls():home();document.getElementById('tc').content=getComputedStyle(document.body).backgroundColor}
+
+/* export */
+const row=a=>a.map(x=>{x=String(x??'');return /[;"\n]/.test(x)?'"'+x.replace(/"/g,'""')+'"':x}).join(';');
+const num=n=>n==null?'':String(Math.round(n*100)/100).replace('.',',');
+async function dl(name,text){try{const b=new Blob([text],{type:name.endsWith('.json')?'application/json':'text/csv;charset=utf-8'}),u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);toast('Archivo listo')}catch(e){toast('No se pudo guardar')}}
+const slug=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/gi,'-').replace(/^-|-$/g,'').toLowerCase()||'clase';
+function csvNotas(c,tri){const cols=[];c.acts.filter(a=>!tri||(a.t||1)===tri).forEach(a=>c.crit.filter(k=>a.crit.includes(k.id)).forEach(k=>cols.push([a,k])));
+ const tt=tri?[]:[1,2,3];
+ const L=[row(['Alumno',...cols.map(([a,k])=>(a.t||1)+'T · '+a.name+' · '+k.name),...c.crit.map(k=>'Media '+k.name+' (peso '+k.w+')'),...tt.map(t=>'Nota '+t+'T'),tri?'Nota '+tri+'T':'Nota final curso'])];
+ c.students.forEach(s=>{const r=calc(c,s.id,tri);L.push(row([s.name,...cols.map(([a,k])=>num(c.g[a.id+'|'+s.id+'|'+k.id])),...c.crit.map(k=>num(r.per[k.id])),...tt.map(t=>num(calc(c,s.id,t).fin)),num(r.fin)]))});
+ return '\uFEFF'+L.join('\r\n')}
+function csvAsis(c){const ds=Object.keys(c.att).sort();
+ const L=[row(['Alumno',...ds,'Faltas','Retrasos','Justificadas','Expulsiones'])];
+ c.students.forEach(s=>{const k=x=>ds.filter(d=>code(c,d,s.id)===x).length;L.push(row([s.name,...ds.map(d=>code(c,d,s.id)==='P'?'A':code(c,d,s.id)),k('F'),k('R'),k('J'),k('E')]))});
+ return '\uFEFF'+L.join('\r\n')}
+
+/* events */
+document.addEventListener('click',e=>{const t=e.target.closest('[data-a]');if(!t)return;const a=t.dataset.a,v=t.dataset.v,c=cur();
+ if(a!=='del'&&ui.del){ui.del=null}
+ const val=id=>{const el=document.getElementById(id);return el?el.value.trim():''};
+ switch(a){
+ case'theme':{const r=document.documentElement,m=getComputedStyle(document.body).backgroundColor.match(/\d+/g)||['255'],nx=(+m[0]<128)?'light':'dark';r.dataset.mode=nx;try{localStorage.setItem('cuaderno-theme',nx)}catch(x){}break}
+ case'addc':{const n=val('nc');if(!n)return;S.classes.push({id:uid(),name:n,students:[],crit:[],acts:[],g:{},att:{}});save();break}
+ case'open':ui.cid=v;ui.tab='as';ui.date=todayStr();break;
+ case'back':ui.cid=null;break;
+ case'tab':ui.tab=v;break;
+ case'home':ui.home=v;break;
+ case'day':ui.day=+v;break;
+ case'tri':ui.tri=+v;ui.act=null;break;
+ case'addh':{const st=val('ss'),en=val('se'),ci=val('sc');if(!st||!en||!ci){toast('Indica clase y horas');return}ui.day=+val('sd');S.sched.push({id:uid(),day:ui.day,start:st,end:en,cid:ci,room:val('sr')});save();break}
+ case'adds':{const names=document.getElementById('ns').value.split('\n').map(x=>x.trim()).filter(Boolean);names.forEach(n=>c.students.push({id:uid(),name:n}));save();if(names.length)toast(names.length+' añadidos');break}
+ case'att':{const k=ORD[(ORD.indexOf(code(c,ui.date,v))+1)%ORD.length];(c.att[ui.date]=c.att[ui.date]||{});if(k==='P')delete c.att[ui.date][v];else c.att[ui.date][v]=k;save();break}
+ case'reg':c.att[ui.date]=c.att[ui.date]||{};save();toast('Día registrado');break;
+ case'addk':{const n=val('nk');if(!n)return;c.crit.push({id:uid(),name:n,w:parseFloat(val('nw').replace(',','.'))||0});save();break}
+ case'adda':{const n=val('na');if(!n)return;const ks=[...document.querySelectorAll('.nck:checked')].map(x=>x.value);if(!ks.length){toast('Elige al menos un criterio');return}const o={id:uid(),name:n,date:todayStr(),crit:ks,t:ui.tri||1};c.acts.push(o);ui.act=o.id;save();break}
+ case'act':ui.act=v;break;
+ case'del':{if(ui.del!==v){ui.del=v;break}ui.del=null;const [k,id]=v.split(':');
+  if(k==='c'){S.classes=S.classes.filter(x=>x.id!==id);S.sched=S.sched.filter(x=>x.cid!==id);ui.cid=null}
+  if(k==='h'){S.sched=S.sched.filter(x=>x.id!==id)}
+  if(k==='s'){c.students=c.students.filter(x=>x.id!==id)}
+  if(k==='k'){c.crit=c.crit.filter(x=>x.id!==id);c.acts.forEach(x=>x.crit=x.crit.filter(y=>y!==id))}
+  if(k==='a'){c.acts=c.acts.filter(x=>x.id!==id)}
+  save();break}
+ case'expjson':dl('cuaderno-copia-'+todayStr()+'.json',JSON.stringify({app:'cuaderno',v:1,...S},null,1));return;
+ case'expc':dl('clase-'+slug(c.name)+'.json',JSON.stringify({app:'cuaderno',v:1,classes:[c]},null,1));return;
+ case'csvn':{const n=+v||0;dl('notas-'+slug(c.name)+(n?'-T'+n:'-curso')+'.csv',csvNotas(c,n));return}
+ case'csva':dl('asistencia-'+slug(c.name)+'.csv',csvAsis(c));return;
+ case'impjson':document.getElementById('imp').click();return;
+ }R()});
+document.addEventListener('input',e=>{const t=e.target,c=cur();if(!t.dataset.g||!c)return;
+ const raw=t.value.replace(',','.').trim();if(raw===''){delete c.g[t.dataset.g]}else{let n=parseFloat(raw);if(isNaN(n))return;c.g[t.dataset.g]=Math.max(0,Math.min(10,n))}
+ save();const sid=t.dataset.g.split('|')[1],f=calc(c,sid,ui.tri).fin,el=document.getElementById('f-'+sid);if(el){el.textContent=fmt(f);el.className=f!=null&&f<5?'low':''}});
+document.addEventListener('change',e=>{const t=e.target,c=cur();
+ if(t.id==='dt'&&t.value){ui.date=t.value;R()}
+ if(t.dataset.w&&c){const k=c.crit.find(x=>x.id===t.dataset.w);k.w=parseFloat(t.value.replace(',','.'))||0;save();R()}});
+document.getElementById('imp').addEventListener('change',async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;
+ try{const j=JSON.parse(await f.text());if(!Array.isArray(j.classes))throw 0;S={classes:j.classes,sched:Array.isArray(j.sched)?j.sched:[]};ui.cid=null;save();R();toast('Copia importada')}catch(x){toast('Archivo no válido')}});
+R();
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
+</script></body></html>
