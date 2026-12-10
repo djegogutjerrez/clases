@@ -112,7 +112,7 @@ function tNoT(c){
  const A=c.acts.filter(x=>(x.t||1)===ui.tri);if(!ui.act||!A.find(a=>a.id===ui.act))ui.act=A.length?A[A.length-1].id:null;
  const a=A.find(x=>x.id===ui.act);
  let h=`<div class="card"><div class="row"><input id="na" class="f1" placeholder="Nueva actividad (examen, trabajo…)"><button class="p" data-a="adda">Añadir</button></div>
-<div class="row" style="margin-top:8px">${c.crit.map(k=>`<label class="mu"><input type="checkbox" class="nck" value="${k.id}" checked> ${esc(k.name)}</label>`).join('')}</div></div>
+<div class="row" style="margin-top:8px">${c.crit.map(k=>`<label class="mu"><input type="checkbox" class="nck" value="${k.id}"> ${esc(k.name)}</label>`).join('')}</div></div>
 <div class="row">${A.map(x=>`<button class="chip ${x.id===ui.act?'on':''}" style="${x.id===ui.act?'background:var(--ac);color:#fff':''}" data-a="act" data-v="${x.id}">${esc(x.name)}</button>`).join('')}</div>`;
  if(!a)return h+'<p class="mu">Crea una actividad para empezar a calificar.</p>';
  const ks=c.crit.filter(k=>a.crit.includes(k.id));
