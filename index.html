@@ -56,6 +56,8 @@ const _m=new Date().getMonth()+1,_d=new Date().getDay();
 let S={classes:[],sched:[]},ui={cid:null,tab:'as',date:todayStr(),act:null,del:null,home:'h',day:(_d>=1&&_d<=5)?_d:1,tri:_m>=9?1:_m<=3?2:3};
 try{const r=localStorage.getItem('cuaderno');if(r)S=JSON.parse(r);const t=localStorage.getItem('cuaderno-theme');if(t)document.documentElement.dataset.mode=t}catch(e){}
 S.sched=S.sched||[];
+function migr(){S.classes.forEach(c=>{c.g=c.g||{};const o={};for(const k in c.g){const p=k.split('|');if(p.length===3){const q=p[0]+'|'+p[1];(o[q]=o[q]||[]).push(c.g[k]);delete c.g[k]}}for(const q in o)if(c.g[q]==null)c.g[q]=Math.round(o[q].reduce((a,b)=>a+b)/o[q].length*100)/100})}
+migr();
 const save=()=>{try{localStorage.setItem('cuaderno',JSON.stringify(S))}catch(e){}};
 const DAYS=['','Lunes','Martes','Miércoles','Jueves','Viernes'];
 const cur=()=>S.classes.find(c=>c.id===ui.cid);
@@ -64,7 +66,7 @@ const fmt=n=>n==null?'–':n.toFixed(2).replace('.',',');
 const toast=m=>{const t=document.getElementById('toast');t.textContent=m;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),2200)};
 
 function calc(c,sid,tri){let sw=0,sm=0;const per={};
- for(const k of c.crit){const v=[];for(const a of c.acts)if(a.crit.includes(k.id)&&(!tri||(a.t||1)===tri)){const x=c.g[a.id+'|'+sid+'|'+k.id];if(x!=null)v.push(x)}
+ for(const k of c.crit){const v=[];for(const a of c.acts)if(a.crit.includes(k.id)&&(!tri||(a.t||1)===tri)){const x=c.g[a.id+'|'+sid];if(x!=null)v.push(x)}
   if(v.length){per[k.id]=v.reduce((a,b)=>a+b)/v.length;sw+=k.w;sm+=per[k.id]*k.w}}
  return{per,fin:sw?sm/sw:null}}
 const code=(c,d,s)=>((c.att[d]||{})[s])||'P';
@@ -112,13 +114,13 @@ function tNoT(c){
  const A=c.acts.filter(x=>(x.t||1)===ui.tri);if(!ui.act||!A.find(a=>a.id===ui.act))ui.act=A.length?A[A.length-1].id:null;
  const a=A.find(x=>x.id===ui.act);
  let h=`<div class="card"><div class="row"><input id="na" class="f1" placeholder="Nueva actividad (examen, trabajo…)"><button class="p" data-a="adda">Añadir</button></div>
-<div class="row" style="margin-top:8px">${c.crit.map(k=>`<label class="mu"><input type="checkbox" class="nck" value="${k.id}"> ${esc(k.name)}</label>`).join('')}</div></div>
+<div class="mu" style="margin-top:8px">Marca los criterios que evalúa; la nota única se aplicará a todos ellos.</div><div class="row" style="margin-top:4px">${c.crit.map(k=>`<label class="mu"><input type="checkbox" class="nck" value="${k.id}"> ${esc(k.name)}</label>`).join('')}</div></div>
 <div class="row">${A.map(x=>`<button class="chip ${x.id===ui.act?'on':''}" style="${x.id===ui.act?'background:var(--ac);color:#fff':''}" data-a="act" data-v="${x.id}">${esc(x.name)}</button>`).join('')}</div>`;
  if(!a)return h+'<p class="mu">Crea una actividad para empezar a calificar.</p>';
  const ks=c.crit.filter(k=>a.crit.includes(k.id));
- h+=`<div class="row sp" style="margin:10px 0"><span class="mu">Notas de 0 a 10. Las celdas vacías no cuentan.</span><button class="d" data-a="del" data-v="a:${a.id}">${ui.del==='a:'+a.id?'¿Seguro?':'Borrar actividad'}</button></div>
-<div class="sc"><table><tr><th>Alumno</th>${ks.map(k=>`<th>${esc(k.name.slice(0,14))}<br>×${k.w}</th>`).join('')}<th>Nota ${ui.tri}.º trim.</th></tr>
-${c.students.map(s=>{const f=calc(c,s.id,ui.tri).fin;return `<tr><td>${esc(s.name)}</td>${ks.map(k=>`<td><input class="g" inputmode="decimal" data-g="${a.id}|${s.id}|${k.id}" value="${c.g[a.id+'|'+s.id+'|'+k.id]??''}"></td>`).join('')}<td><b id="f-${s.id}" class="${f!=null&&f<5?'low':''}">${fmt(f)}</b></td></tr>`}).join('')}</table></div>`;
+ h+=`<div class="row sp" style="margin:10px 0"><span class="mu">${esc(a.name)}: una sola nota (0–10) que cuenta para ${ks.map(k=>esc(k.name)+' (×'+k.w+')').join(', ')||'ningún criterio'}. Las celdas vacías no cuentan.</span><button class="d" data-a="del" data-v="a:${a.id}">${ui.del==='a:'+a.id?'¿Seguro?':'Borrar actividad'}</button></div>
+<div class="sc"><table><tr><th>Alumno</th><th>Nota</th><th>Nota ${ui.tri}.º trim.</th></tr>
+${c.students.map(s=>{const f=calc(c,s.id,ui.tri).fin;return `<tr><td>${esc(s.name)}</td><td><input class="g" inputmode="decimal" data-g="${a.id}|${s.id}" value="${c.g[a.id+'|'+s.id]??''}"></td><td><b id="f-${s.id}" class="${f!=null&&f<5?'low':''}">${fmt(f)}</b></td></tr>`}).join('')}</table></div>`;
  return h}
 
 function tEx(c){return `<div class="card"><b>Excel (CSV)</b><p class="mu">Separado por punto y coma y con comas decimales: se abre directamente en Excel en español.</p>
@@ -132,10 +134,10 @@ const row=a=>a.map(x=>{x=String(x??'');return /[;"\n]/.test(x)?'"'+x.replace(/"/
 const num=n=>n==null?'':String(Math.round(n*100)/100).replace('.',',');
 async function dl(name,text){try{const b=new Blob([text],{type:name.endsWith('.json')?'application/json':'text/csv;charset=utf-8'}),u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);toast('Archivo listo')}catch(e){toast('No se pudo guardar')}}
 const slug=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/gi,'-').replace(/^-|-$/g,'').toLowerCase()||'clase';
-function csvNotas(c,tri){const cols=[];c.acts.filter(a=>!tri||(a.t||1)===tri).forEach(a=>c.crit.filter(k=>a.crit.includes(k.id)).forEach(k=>cols.push([a,k])));
+function csvNotas(c,tri){const cols=c.acts.filter(a=>!tri||(a.t||1)===tri);
  const tt=tri?[]:[1,2,3];
- const L=[row(['Alumno',...cols.map(([a,k])=>(a.t||1)+'T · '+a.name+' · '+k.name),...c.crit.map(k=>'Media '+k.name+' (peso '+k.w+')'),...tt.map(t=>'Nota '+t+'T'),tri?'Nota '+tri+'T':'Nota final curso'])];
- c.students.forEach(s=>{const r=calc(c,s.id,tri);L.push(row([s.name,...cols.map(([a,k])=>num(c.g[a.id+'|'+s.id+'|'+k.id])),...c.crit.map(k=>num(r.per[k.id])),...tt.map(t=>num(calc(c,s.id,t).fin)),num(r.fin)]))});
+ const L=[row(['Alumno',...cols.map(a=>(a.t||1)+'T · '+a.name+' ['+c.crit.filter(k=>a.crit.includes(k.id)).map(k=>k.name).join(' + ')+']'),...c.crit.map(k=>'Media '+k.name+' (peso '+k.w+')'),...tt.map(t=>'Nota '+t+'T'),tri?'Nota '+tri+'T':'Nota final curso'])];
+ c.students.forEach(s=>{const r=calc(c,s.id,tri);L.push(row([s.name,...cols.map(a=>num(c.g[a.id+'|'+s.id])),...c.crit.map(k=>num(r.per[k.id])),...tt.map(t=>num(calc(c,s.id,t).fin)),num(r.fin)]))});
  return '\uFEFF'+L.join('\r\n')}
 function csvAsis(c){const ds=Object.keys(c.att).sort();
  const L=[row(['Alumno',...ds,'Faltas','Retrasos','Justificadas','Expulsiones'])];
@@ -182,7 +184,7 @@ document.addEventListener('change',e=>{const t=e.target,c=cur();
  if(t.id==='dt'&&t.value){ui.date=t.value;R()}
  if(t.dataset.w&&c){const k=c.crit.find(x=>x.id===t.dataset.w);k.w=parseFloat(t.value.replace(',','.'))||0;save();R()}});
 document.getElementById('imp').addEventListener('change',async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;
- try{const j=JSON.parse(await f.text());if(!Array.isArray(j.classes))throw 0;S={classes:j.classes,sched:Array.isArray(j.sched)?j.sched:[]};ui.cid=null;save();R();toast('Copia importada')}catch(x){toast('Archivo no válido')}});
+ try{const j=JSON.parse(await f.text());if(!Array.isArray(j.classes))throw 0;S={classes:j.classes,sched:Array.isArray(j.sched)?j.sched:[]};migr();ui.cid=null;save();R();toast('Copia importada')}catch(x){toast('Archivo no válido')}});
 R();
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
