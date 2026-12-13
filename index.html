@@ -111,18 +111,13 @@ function tNo(c){if(!c.crit.length)return '<p class="mu">Crea primero los criteri
  const sub=`<div class="tabs">${[1,2,3,0].map(t=>`<button class="${ui.tri===t?'on':''}" data-a="tri" data-v="${t}">${t?t+'.º trim.':'Resumen'}</button>`).join('')}</div>`;
  return sub+(ui.tri?tNoT(c):resumen(c))}
 function tNoT(c){
- const A=c.acts.filter(x=>(x.t||1)===ui.tri);if(!ui.act||!A.find(a=>a.id===ui.act))ui.act=A.length?A[A.length-1].id:null;
- const a=A.find(x=>x.id===ui.act);
- let h=`<div class="card"><div class="row"><input id="na" class="f1" placeholder="Nueva actividad (examen, trabajo…)"><button class="p" data-a="adda">Añadir</button></div>
-<div class="mu" style="margin-top:8px">Marca los criterios que evalúa; la nota única se aplicará a todos ellos.</div><div class="row" style="margin-top:4px">${c.crit.map(k=>`<label class="mu"><input type="checkbox" class="nck" value="${k.id}"> ${esc(k.name)}</label>`).join('')}</div></div>
-<div class="row">${A.map(x=>`<button class="chip ${x.id===ui.act?'on':''}" style="${x.id===ui.act?'background:var(--ac);color:#fff':''}" data-a="act" data-v="${x.id}">${esc(x.name)}</button>`).join('')}</div>`;
- if(!a)return h+'<p class="mu">Crea una actividad para empezar a calificar.</p>';
- const ks=c.crit.filter(k=>a.crit.includes(k.id));
- h+=`<div class="row sp" style="margin:10px 0"><span class="mu">${esc(a.name)}: una sola nota (0–10) que cuenta para ${ks.map(k=>esc(k.name)+' (×'+k.w+')').join(', ')||'ningún criterio'}. Las celdas vacías no cuentan.</span><button class="d" data-a="del" data-v="a:${a.id}">${ui.del==='a:'+a.id?'¿Seguro?':'Borrar actividad'}</button></div>
-<div class="sc"><table><tr><th>Alumno</th><th>Nota</th><th>Nota ${ui.tri}.º trim.</th></tr>
-${c.students.map(s=>{const f=calc(c,s.id,ui.tri).fin;return `<tr><td>${esc(s.name)}</td><td><input class="g" inputmode="decimal" data-g="${a.id}|${s.id}" value="${c.g[a.id+'|'+s.id]??''}"></td><td><b id="f-${s.id}" class="${f!=null&&f<5?'low':''}">${fmt(f)}</b></td></tr>`}).join('')}</table></div>`;
- return h}
-
+ const A=c.acts.filter(x=>(x.t||1)===ui.tri);
+ const form=`<h2>Añadir actividad</h2><div class="card"><div class="row"><input id="na" class="f1" placeholder="Nueva actividad (examen, trabajo…)"><button class="p" data-a="adda">Añadir</button></div>
+<div class="mu" style="margin-top:8px">Marca los criterios que evalúa; la nota única se aplicará a todos ellos.</div><div class="row" style="margin-top:4px">${c.crit.map(k=>`<label class="mu"><input type="checkbox" class="nck" value="${k.id}"> ${esc(k.name)}</label>`).join('')}</div></div>`;
+ if(!A.length)return '<p class="mu">Aún no hay actividades en este trimestre.</p>'+form;
+ return `<div class="sc"><table><tr><th>Alumno</th>${A.map(a=>`<th><div style="max-width:110px;overflow:hidden;text-overflow:ellipsis;margin:auto">${esc(a.name)}</div><div class="mu" style="font-weight:400;font-size:11px">${c.crit.filter(k=>a.crit.includes(k.id)).map(k=>esc(k.name.split(' ')[0].slice(0,10))).join(' · ')}</div><button class="d" style="padding:2px 8px;margin-top:3px" data-a="del" data-v="a:${a.id}">${ui.del==='a:'+a.id?'¿Seguro?':'✕'}</button></th>`).join('')}<th>Nota ${ui.tri}.º trim.</th></tr>
+${c.students.map(s=>{const f=calc(c,s.id,ui.tri).fin;return `<tr><td>${esc(s.name)}</td>${A.map(a=>`<td><input class="g" inputmode="decimal" data-g="${a.id}|${s.id}" value="${c.g[a.id+'|'+s.id]??''}"></td>`).join('')}<td><b id="f-${s.id}" class="${f!=null&&f<5?'low':''}">${fmt(f)}</b></td></tr>`}).join('')}</table></div>
+<p class="mu">Notas de 0 a 10: una por actividad, que cuenta para todos los criterios indicados bajo su nombre. Las celdas vacías no cuentan.</p>`+form}
 function tEx(c){return `<div class="card"><b>Excel (CSV)</b><p class="mu">Separado por punto y coma y con comas decimales: se abre directamente en Excel en español.</p>
 <div class="row"><button class="p" data-a="csvn" data-v="0">Notas del curso</button><button class="p" data-a="csvn" data-v="1">1.º trim.</button><button class="p" data-a="csvn" data-v="2">2.º trim.</button><button class="p" data-a="csvn" data-v="3">3.º trim.</button></div><p class="mu">«Notas del curso» incluye todas las actividades (marcadas con su trimestre), la nota de cada trimestre y la final.</p><button class="p" data-a="csva">Asistencia</button></div>
 <div class="card"><b>Copia de esta clase (JSON)</b><p class="mu">Para importarla en otra app o dispositivo sin conexión.</p><button data-a="expc">Exportar clase</button></div>`}
