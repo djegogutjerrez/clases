@@ -1,0 +1,19 @@
+{
+ "comunidad": "Castilla y León",
+ "materias": [
+  {
+   "etapa": "Bachillerato",
+   "curso": 1,
+   "materia": "Lengua Castellana y Literatura I",
+   "archivo": "bachillerato/lengua-castellana-literatura-1.json",
+   "criterios": 37
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 2,
+   "materia": "Lengua Castellana y Literatura II",
+   "archivo": "bachillerato/lengua-castellana-literatura-2.json",
+   "criterios": 24
+  }
+ ]
+}
