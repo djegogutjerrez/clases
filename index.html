@@ -77,9 +77,17 @@ function clases(){return `${S.classes.map(c=>`<div class="card row sp"><button c
 <div class="row"><button data-a="expjson">Exportar todo (JSON)</button><button data-a="impjson">Importar copia (reemplaza)</button></div>
 <p class="mu">Los datos se guardan solo en este navegador. Exporta copias con frecuencia.</p>`}
 
-function home(){return `<div class="bar"><h1>${ui.home==='h'?'Horario':'Mis clases'}</h1><button data-a="theme">◐ Tema</button></div>
-<div class="tabs">${[['h','Horario'],['c','Clases']].map(t=>`<button class="${ui.home===t[0]?'on':''}" data-a="home" data-v="${t[0]}">${t[1]}</button>`).join('')}</div>${ui.home==='h'?horario():clases()}`}
+function home(){return `<div class="bar"><h1>${{h:'Horario',c:'Mis clases',b:'Bloc de notas'}[ui.home]}</h1><button data-a="theme">◐ Tema</button></div>
+<div class="tabs">${[['h','Horario'],['c','Clases'],['b','Bloc']].map(t=>`<button class="${ui.home===t[0]?'on':''}" data-a="home" data-v="${t[0]}">${t[1]}</button>`).join('')}</div>${ui.home==='h'?horario():ui.home==='b'?bloc():clases()}<p class="mu" style="text-align:center;margin-top:28px">Clases · versión 8</p>`}
 
+function cleanHtml(h){const d=document.createElement('template');d.innerHTML=h||'';
+ const walk=n=>{for(const c of [...n.childNodes]){if(c.nodeType===3)continue;if(c.nodeType!==1){c.remove();continue}
+  if(!['B','I','STRONG','EM','BR','DIV','P'].includes(c.tagName)){c.replaceWith(...c.childNodes);continue}
+  [...c.attributes].forEach(a=>c.removeAttribute(a.name));walk(c)}
+  if([...n.childNodes].some(c=>c.nodeType===1&&!['B','I','STRONG','EM','BR','DIV','P'].includes(c.tagName)))walk(n)};
+ walk(d.content);return d.innerHTML}
+function bloc(){return `<div class="row" style="margin-bottom:8px"><button data-a="fmt" data-v="bold" style="font-weight:700;width:46px">B</button><button data-a="fmt" data-v="italic" style="font-style:italic;width:46px">I</button><span class="mu">Selecciona texto y pulsa B o I (también Ctrl+B / Ctrl+I)</span></div>
+<div id="bloc" contenteditable="true" spellcheck="true" style="min-height:60vh;background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:12px;white-space:pre-wrap;outline:none">${cleanHtml(S.bloc)}</div>`}
 function horario(){const hoy=new Date().getDay();
  const sl=S.sched.filter(x=>x.day===ui.day).sort((a,b)=>a.start.localeCompare(b.start));
  return `<div class="tabs">${[1,2,3,4,5].map(d=>`<button class="${ui.day===d?'on':''}" data-a="day" data-v="${d}">${DAYS[d].slice(0,3)}${d===hoy?' •':''}</button>`).join('')}</div>
@@ -159,6 +167,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-a]');if(!t
  case'open':ui.cid=v;ui.tab='as';ui.date=todayStr();if(ui.imp)ui.imp.open=false;break;
  case'back':ui.cid=null;break;
  case'tab':ui.tab=v;break;
+ case'fmt':{document.execCommand(v);const b=document.getElementById('bloc');if(b){S.bloc=cleanHtml(b.innerHTML);save()}return}
  case'imp':{const I=ui.imp=ui.imp||{};I.open=!I.open;if(I.open&&!I.idx){delete I.err;fetch('curriculo/cyl/index.json').then(x=>{if(!x.ok)throw 0;return x.json()}).then(d=>{I.idx=d;R()}).catch(()=>{I.err='No se pudo cargar el currículo. La primera vez hace falta conexión y la carpeta «curriculo» debe estar publicada junto a la app.';R()})}break}
  case'impall':{const b=[...document.querySelectorAll('.ick')],all=b.every(x=>x.checked);b.forEach(x=>x.checked=!all);return}
  case'impadd':{const I=ui.imp,w=parseFloat(val('ipw').replace(',','.')),ks=[...document.querySelectorAll('.ick:checked')].map(x=>x.value);if(!ks.length){toast('Marca al menos un criterio');return}
@@ -198,14 +207,17 @@ document.addEventListener('change',e=>{const t=e.target,c=cur();
   R();return}
  if(t.id==='dt'&&t.value){ui.date=t.value;R()}
  if(t.dataset.w&&c){const k=c.crit.find(x=>x.id===t.dataset.w);k.w=parseFloat(t.value.replace(',','.'))||0;save();R()}});
+let _bt;document.addEventListener('input',e=>{if(e.target.id==='bloc'){const b=e.target;clearTimeout(_bt);_bt=setTimeout(()=>{S.bloc=cleanHtml(b.innerHTML);save()},250)}});
+document.addEventListener('mousedown',e=>{if(e.target.closest('[data-a=fmt]'))e.preventDefault()});
+document.addEventListener('paste',e=>{if(e.target.id!=='bloc')return;e.preventDefault();document.execCommand('insertText',false,(e.clipboardData||window.clipboardData).getData('text/plain'))});
 document.addEventListener('keydown',e=>{const t=e.target;if(!t.dataset||t.dataset.g==null||(e.key!=='Tab'&&e.key!=='Enter'))return;
  const L=[...document.querySelectorAll('input[data-g]')].sort((a,b)=>a.dataset.c-b.dataset.c||a.dataset.r-b.dataset.r);
  const n=L[L.indexOf(t)+(e.shiftKey?-1:1)];if(!n)return;e.preventDefault();n.focus();n.select()});
 document.getElementById('imp').addEventListener('change',async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;
- try{const j=JSON.parse(await f.text());if(!Array.isArray(j.classes))throw 0;S={classes:j.classes,sched:Array.isArray(j.sched)?j.sched:[]};migr();ui.cid=null;save();R();toast('Copia importada')}catch(x){toast('Archivo no válido')}});
+ try{const j=JSON.parse(await f.text());if(!Array.isArray(j.classes))throw 0;S={classes:j.classes,sched:Array.isArray(j.sched)?j.sched:[],bloc:typeof j.bloc==='string'?cleanHtml(j.bloc):''};migr();ui.cid=null;save();R();toast('Copia importada')}catch(x){toast('Archivo no válido')}});
 function fillRes(){const need={};S.classes.forEach(c=>c.crit.forEach(k=>{if(k.ref&&!k.full){const f=k.ref.split('#')[0];(need[f]=need[f]||[]).push(k)}}));
  Object.keys(need).forEach(f=>fetch('curriculo/cyl/'+f).then(x=>{if(!x.ok)throw 0;return x.json()}).then(d=>{const m={};d.competencias.forEach(cp=>cp.criterios.forEach(cr=>m[cr.codigo]=cr));let ch=false;need[f].forEach(k=>{const cr=m[k.code];if(cr&&!k.full){k.full=cr.texto;k.name=cr.codigo+' '+(cr.resumen||cr.texto);ch=true}});if(ch){save();R()}}).catch(()=>{}))}
 R();fillRes();
-if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+if('serviceWorker' in navigator){const had=!!navigator.serviceWorker.controller;let rl=false;navigator.serviceWorker.register('sw.js').catch(()=>{});navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had&&!rl){rl=true;location.reload()}})}
 try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
 </script></body></html>
