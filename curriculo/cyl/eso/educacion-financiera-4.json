@@ -1,0 +1,109 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "ESO",
+ "curso": 4,
+ "materia": "Educación Financiera",
+ "fuente": {
+  "norma": "Decreto 39/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de ESO)",
+  "paginas": "49050-49051"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "El problema de la escasez: características y causas",
+     "texto": "Comprender el problema de la escasez, identificando sus características y sus causas."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Criterios de las decisiones económicas individuales y sus consecuencias sociales",
+     "texto": "Conocer los criterios que intervienen en la toma de decisiones económicas de manera individual, evaluando las consecuencias en la sociedad."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Funcionamiento de los mercados y naturaleza de las transacciones",
+     "texto": "Entender el funcionamiento de los mercados, analizando la naturaleza de las transacciones que tienen lugar en ellos."
+    },
+    {
+     "codigo": "1.4",
+     "resumen": "Importancia del dinero y sus funciones",
+     "texto": "Reconocer la importancia del dinero analizando sus funciones y valorando su importancia como bien que favorece el desarrollo y la riqueza."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Analizar críticamente el comportamiento de consumo y su repercusión financiera",
+     "texto": "Analizar con espíritu crítico el comportamiento individual en las decisiones de consumo, identificando las repercusiones que pueden tener sobre la situación financiera personal."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Planificar las finanzas personales con un presupuesto familiar",
+     "texto": "Planificar con responsabilidad y progresiva autonomía las finanzas personales, formulando un presupuesto aplicable al ámbito familiar."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Posibilidades de ahorro e inversión familiar",
+     "texto": "Proponer diferentes posibilidades de ahorro y de inversión familiar, adaptadas a contextos sociales distintos, aplicando los conocimientos financieros adquiridos."
+    },
+    {
+     "codigo": "2.4",
+     "resumen": "Intermediarios financieros y banca ética",
+     "texto": "Conocer los principales intermediarios financieros y la banca ética, valorando las acciones financieras más habituales, para planificar las propias finanzas y tomar decisiones financieras con sentido crítico y responsabilidad."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Indicadores macroeconómicos y sus repercusiones financieras",
+     "texto": "Conocer e interpretar los diferentes indicadores macroeconómicos de una economía estableciendo relaciones entre ellas para determinar sus repercusiones financieras personales y globales."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Intervención del Estado y sus implicaciones financieras",
+     "texto": "Valorar la intervención del Estado y las implicaciones financieras de sus decisiones, analizando con sentido crítico las consecuencias que tienen sus actuaciones en beneficio de una sociedad más justa y equitativa."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Finanzas personales y globales responsables; soluciones financieras",
+     "texto": "Reflexionar sobre la importancia de unas finanzas personales y globales responsables, planteando soluciones de naturaleza financiera que respondan a necesidades individuales y colectivas."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Políticas y fondos europeos en Castilla y León",
+     "texto": "Valorar la importancia de las políticas europeas en nuestra región identificando los diferentes fondos europeos y las oportunidades que ofrecen para su desarrollo económico y social."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Economía regional y local a partir de textos de prensa y otras fuentes",
+     "texto": "Comprender las principales características de la economía regional y/o local, analizando con sentido crítico textos recogidos de diferentes fuentes primarias o secundarias, de la prensa física o virtual."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Iniciativas financieras que fomenten equidad, justicia y sostenibilidad",
+     "texto": "Proponer iniciativas de carácter financiero que fomenten la equidad, la justicia y la sostenibilidad. partiendo de los retos que plantea la economía regional o local."
+    }
+   ]
+  }
+ ]
+}

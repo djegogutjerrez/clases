@@ -1,0 +1,139 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "ESO",
+ "curso": 4,
+ "materia": "Cultura Clásica",
+ "fuente": {
+  "norma": "Decreto 39/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de ESO)",
+  "paginas": "49006-49008"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Extraer y organizar información sobre la civilización grecolatina",
+     "texto": "Extraer información sobre los aspectos materiales e inmateriales más relevantes de la civilización grecolatina, y organizarla de manera ordenada y coherente, de manera guiada y empleando fuentes diversas."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Elaborar monografías con notas, bibliografía o webgrafía y respeto a la propiedad intelectual",
+     "texto": "Planificar y elaborar en distintos soportes pequeñas monografías contextualizadas sobre aspectos materiales e inmateriales de la civilización grecolatina; utilizar correctamente elementos críticos tales como notas a pie de página, y elaborar una bibliografía o webgrafía de las fuentes consultadas, manifestando de este modo respeto por la propiedad intelectual."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Investigar la pervivencia del mundo grecolatino en las artes, el pensamiento y los modos de vida actuales",
+     "texto": "Investigar sobre la pervivencia de los distintos aspectos del mundo grecolatino en las artes, pensamiento y modos de vida de las sociedades actuales, utilizando fuentes diversas."
+    },
+    {
+     "codigo": "1.4",
+     "resumen": "Comunicar y compartir los resultados de las investigaciones con soportes variados",
+     "texto": "Comunicar y compartir con el alumnado las informaciones obtenidas y los resultados de las investigaciones, ya sea en el aula o a través de medios telemáticos a los que tenga acceso común el alumnado, de forma clara y ordenada, y empleando soportes variados."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Lenguas indoeuropeas de Europa (griego e itálico); valorar la diversidad lingüística",
+     "texto": "Conocer las diferentes lenguas indoeuropeas de Europa, los grupos lingüísticos a que pertenecen, con especial atención a los grupos griego e itálico, y la nómina de lenguas no indoeuropeas, valorando de forma positiva la diversidad lingüística y cultural en la conformación de la identidad europea, indicando las aportaciones de otras lenguas y culturas."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Lenguas romances de España y Europa y primeros documentos del castellano",
+     "texto": "Conocer la nómina de las principales lenguas romances habladas en España y en el resto de Europa, así como los primeros documentos del castellano y otras lenguas peninsulares, valorando de forma positiva la diversidad lingüística y cultural a la que dan origen el latín y el griego en la conformación de la lengua culta."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Comparar de forma crítica la sociedad actual con la Antigüedad Clásica",
+     "texto": "Analizar los modos de vida, costumbres, actitudes y valores de la sociedad actual, a partir de los contenidos adquiridos, reconociendo como origen los de la Antigüedad Clásica y señalando de forma crítica semejanzas y diferencias entre aquellos y esta para una mejor comprensión del presente."
+    },
+    {
+     "codigo": "2.4",
+     "resumen": "Períodos, personajes y hechos de Grecia y Roma que configuran la Europa actual",
+     "texto": "Conocer e identificar los principales períodos, personajes y hechos de la historia de Grecia y Roma de especial relevancia en la configuración de la actual Europa y su marco de valores, a través de fuentes diversas, relacionándolos con referentes del presente y estableciendo semejanzas y diferencias."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Étimos griegos y raíces latinas frecuentes en la lengua científica y técnica",
+     "texto": "Conocer el significado de los étimos griegos más frecuentes en la lengua científica y técnica, así como las principales y más productivas raíces latinas presentes en el castellano y otras lenguas del repertorio individual del alumnado, identificándolos en diversos tipos de texto."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Evolución del latín al castellano; cultismos, términos patrimoniales y latinismos",
+     "texto": "Conocer los principales hechos de evolución del latín al castellano y otras lenguas, comparando los resultados entre sí; identificar en textos cultismos, términos patrimoniales y latinismos."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Reconocer lexemas, prefijos y sufijos griegos y latinos y explicar su etimología",
+     "texto": "Reconocer elementos griegos y latinos (lexemas, prefijos y sufijos) en diferentes contextos lingüísticos, definiéndolos y ofreciendo explicaciones etimológicas de términos cotidianos, científicos y técnicos."
+    },
+    {
+     "codigo": "3.4",
+     "resumen": "Inferir significados de términos griegos y latinos con conocimientos léxicos y fonéticos",
+     "texto": "Inferir significados de términos griegos y latinos, aplicando los conocimientos léxicos, morfológicos y fonéticos adquiridos, en castellano y otras lenguas del repertorio individual del alumnado."
+    },
+    {
+     "codigo": "3.5",
+     "resumen": "Ampliar el léxico y la expresión con helenismos, latinismos y aforismos",
+     "texto": "Ampliar el caudal léxico y mejorar la expresión oral y escrita, incorporando de manera formalmente correcta, coherente y adecuada a la situación o contexto los helenismos, latinismos y locuciones de origen latino más usuales, así como los aforismos de uso más frecuente en la lengua culta."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Leer obras o fragmentos de la literatura griega y latina y comentarlos",
+     "texto": "Leer de manera guiada obras o fragmentos fundamentales de la literatura griega y latina, comprender su contenido y su propósito, y realizar explicaciones y comentarios sencillos utilizando un vocabulario correcto y una expresión adecuada, de forma oral, escrita o multimodal, sobre su carácter clásico y humanístico a partir de las experiencias y conocimientos del alumnado."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Sentido global e ideas de un texto clásico y su contexto histórico",
+     "texto": "Reconocer el sentido global y las ideas principales y secundarias de un texto clásico, contextualizándolo e identificando las referencias históricas, sociales, políticas o religiosas que aparecen en él, utilizando conocimientos y datos sobre personajes y acontecimientos históricos ya estudiados."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Interpretar críticamente textos griegos y latinos y su relación con la sociedad actual",
+     "texto": "Interpretar de manera crítica el contenido de textos griegos y latinos de diversos géneros y temáticas, atendiendo al contexto en el que se produjeron y conectándolos con su experiencia, valorando las razones por las que contribuyen a entender los modos de vida, costumbres y actitudes de la sociedad occidental actual."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Restos griegos y romanos en museos; arqueología y conservación del patrimonio",
+     "texto": "Distinguir los distintos tipos de restos griegos y romanos que se hallan en museos (inscripciones, elementos funerarios, numismática, musivaria y artes decorativas menores), identificándolos sobre imágenes, describiendo su función y sus características, y conocer los principios básicos de los procesos propios de la arqueología y otras ciencias auxiliares de la historia, valorando su aportación a la conservación del patrimonio."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Elementos clásicos y mitología en manifestaciones artísticas posteriores",
+     "texto": "Identificar en manifestaciones literarias y artísticas de épocas posteriores al Mundo Clásico elementos materiales e inmateriales de la civilización clásica grecolatina, especialmente los relacionados con la mitología clásica, reconociendo su pervivencia en corrientes artísticas posteriores."
+    },
+    {
+     "codigo": "5.3",
+     "resumen": "Vestigios griegos y huellas de la romanización en Europa, España y Castilla y León",
+     "texto": "Reconocer los vestigios griegos en el mundo mediterráneo, así como las huellas de la romanización en el patrimonio cultural y arqueológico del entorno, en especial de Europa, España y Castilla y León, e igualmente el del espacio extraeuropeo, a través del conocimiento de los principales monumentos, museos y yacimientos arqueológicos."
+    },
+    {
+     "codigo": "5.4",
+     "resumen": "Valorar críticamente y verificar recursos sobre el Mundo Clásico",
+     "texto": "Identificar y valorar de forma crítica los diferentes recursos que se refieren al Mundo Clásico; obtener, seleccionar y organizar la información obtenida, y verificar su validez y fiabilidad, comparándola con otras fuentes."
+    }
+   ]
+  }
+ ]
+}

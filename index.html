@@ -78,7 +78,7 @@ function clases(){return `${S.classes.map(c=>`<div class="card row sp"><button c
 <p class="mu">Los datos se guardan solo en este navegador. Exporta copias con frecuencia.</p>`}
 
 function home(){return `<div class="bar"><h1>${{h:'Horario',c:'Mis clases',b:'Bloc de notas'}[ui.home]}</h1><button data-a="theme">◐ Tema</button></div>
-<div class="tabs">${[['h','Horario'],['c','Clases'],['b','Bloc']].map(t=>`<button class="${ui.home===t[0]?'on':''}" data-a="home" data-v="${t[0]}">${t[1]}</button>`).join('')}</div>${ui.home==='h'?horario():ui.home==='b'?bloc():clases()}<p class="mu" style="text-align:center;margin-top:28px">Clases · versión 8</p>`}
+<div class="tabs">${[['h','Horario'],['c','Clases'],['b','Bloc']].map(t=>`<button class="${ui.home===t[0]?'on':''}" data-a="home" data-v="${t[0]}">${t[1]}</button>`).join('')}</div>${ui.home==='h'?horario():ui.home==='b'?bloc():clases()}<p class="mu" style="text-align:center;margin-top:28px">Clases · versión 9</p>`}
 
 function cleanHtml(h){const d=document.createElement('template');d.innerHTML=h||'';
  const walk=n=>{for(const c of [...n.childNodes]){if(c.nodeType===3)continue;if(c.nodeType!==1){c.remove();continue}
@@ -113,10 +113,10 @@ ${c.students.map(s=>{const k=code(c,ui.date,s.id);return `<div class="card row s
 function impPanel(){const I=ui.imp,M=I.idx?I.idx.materias:[];
  if(!I.idx)return I.err?`<div class="card"><p class="low">${esc(I.err)}</p></div>`:'<div class="card mu">Cargando currículo…</div>';
  const et=[...new Set(M.map(m=>m.etapa))],cu=[...new Set(M.filter(m=>m.etapa===I.etapa).map(m=>m.curso))].sort(),ma=M.filter(m=>m.etapa===I.etapa&&String(m.curso)===String(I.curso));
- const op=(arr,sel,mat)=>'<option value="">Elige…</option>'+arr.map(x=>{const v=mat?x.archivo:x;return `<option value="${esc(v)}" ${String(v)===String(sel)?'selected':''}>${esc(mat?x.materia:(typeof x==='number'?x+'.º':x))}</option>`}).join('');
+ const op=(arr,sel,mat)=>'<option value="">Elige…</option>'+arr.map(x=>{const v=mat?x.archivo:x;return `<option value="${esc(v)}" ${String(v)===String(sel)?'selected':''}>${esc(mat?x.materia:(typeof x==='number'?(x?x+'.º':'Sin curso fijo'):x))}</option>`}).join('');
  let b='';
  if(I.archivo&&!I.data)b='<p class="mu">Cargando criterios…</p>';
- else if(I.data)b=`<p class="mu">Fuente: ${esc(I.data.fuente.norma)} (${esc(I.data.fuente.boletin)}). Los resúmenes son orientativos y no oficiales: el texto válido es el del boletín.</p><div class="row sp"><button data-a="impall">Marcar o desmarcar todos</button><label class="mu">Peso inicial <input id="ipw" class="g" type="number" inputmode="decimal" value="10"></label></div>`
+ else if(I.data)b=`${I.data.cursoNota?'<p class="mu">'+esc(I.data.cursoNota)+'</p>':''}<p class="mu">Fuente: ${esc(I.data.fuente.norma)} (${esc(I.data.fuente.boletin)}). Los resúmenes son orientativos y no oficiales: el texto válido es el del boletín.</p><div class="row sp"><button data-a="impall">Marcar o desmarcar todos</button><label class="mu">Peso inicial <input id="ipw" class="g" type="number" inputmode="decimal" value="10"></label></div>`
   +I.data.competencias.map(cp=>`<h2 style="font-size:15px">Competencia específica ${cp.n}</h2>`+cp.criterios.map(cr=>`<div style="padding:6px 0;border-bottom:1px solid var(--ln)"><label style="display:flex;gap:8px;align-items:flex-start"><input type="checkbox" class="ick" value="${esc(cr.codigo)}" style="margin-top:4px"><span><b>${esc(cr.codigo)}</b> ${esc(cr.resumen||cr.texto)}</span></label>${cr.resumen?`<details style="margin-left:26px"><summary class="mu">Ver texto oficial</summary><div class="mu">${esc(cr.texto)}</div></details>`:''}</div>`).join('')).join('')
   +'<button class="p" data-a="impadd" style="margin-top:10px">Añadir seleccionados a esta clase</button>';
  return `<div class="card"><div class="mu">${esc(I.idx.comunidad)}</div>${I.err?`<p class="low">${esc(I.err)}</p>`:''}<div class="row" style="margin:8px 0"><select data-i="e" class="f1">${op(et,I.etapa)}</select><select data-i="c">${op(cu,I.curso)}</select></div><select data-i="m" style="width:100%;margin-bottom:8px">${op(ma,I.archivo,true)}</select>${b}</div>`}
