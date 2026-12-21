@@ -1,0 +1,139 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "ESO",
+ "curso": 1,
+ "materia": "Lengua y Cultura China",
+ "fuente": {
+  "norma": "Decreto 39/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de ESO)",
+  "paginas": "49308-49310"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Interpretar textos orales, escritos y multimodales breves y sencillos sobre temas cotidianos",
+     "texto": "Interpretar y analizar textos orales, escritos y multimodales breves y sencillos sobre temas frecuentes y cotidianos, de relevancia personal y próximos a su experiencia, propios de los ámbitos de las relaciones interpersonales, del aprendizaje, expresados de forma muy limitada, pero clara y en la lengua estándar a través de diversos soportes, entendiendo de manera muy básica su sentido global."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Aplicar de forma guiada estrategias para comprender el sentido general y la información esencial",
+     "texto": "Seleccionar, organizar y aplicar de forma guiada las estrategias y conocimientos más adecuados en situaciones comunicativas cotidianas comprendiendo el sentido general y la información esencial."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Leer y comprender el pinyin y la escritura con caracteres, con sus convenciones básicas",
+     "texto": "Leer y comprender el sistema de transcripción alfabética en pinyin, así como la escritura mediante caracteres, teniendo en cuenta las principales convenciones ortográficas, tipográficas y de puntuación del chino."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Expresar oralmente textos breves, sencillos y estructurados sobre asuntos cotidianos",
+     "texto": "Expresar oralmente textos breves, sencillos, estructurados, comprensibles y adecuados a la situación comunicativa sobre asuntos cotidianos y frecuentes, de relevancia para el alumnado, describiendo e informando de manera muy básica sobre temas concretos, en diferentes soportes, utilizando de forma guiada recursos verbales y no verbales, así como estrategias de planificación y control de la producción."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Pronunciar y entonar con claridad y fluidez suficiente, atendiendo a los tonos",
+     "texto": "Pronunciar y entonar textos orales monológicos y dialógicos de manera clara, con la suficiente fluidez como para hacer comprensible el mensaje, y prestando especial atención a los cuatro tonos del chino."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Iniciarse en el pinyin como herramienta de transcripción del chino",
+     "texto": "Iniciarse en el pinyin utilizándolo como herramienta de transcripción del chino al sistema alfabético."
+    },
+    {
+     "codigo": "2.4",
+     "resumen": "Redactar textos en caracteres chinos sobre asuntos cotidianos",
+     "texto": "Organizar y redactar textos escritos en caracteres chinos sobre asuntos cotidianos y frecuentes de relevancia para el alumnado y próximos a su experiencia, de extensión breve, y comprensibles, siguiendo pautas establecidas, con claridad, coherencia, cohesión y adecuación a la situación comunicativa propuesta, a través de herramientas analógicas y digitales,."
+    },
+    {
+     "codigo": "2.5",
+     "resumen": "Aplicar de forma guiada estrategias para planificar, producir y revisar textos comprensibles",
+     "texto": "Seleccionar, organizar y aplicar de forma guiada conocimientos y estrategias para planificar, producir y revisar textos comprensibles, coherentes y adecuados a las intenciones comunicativas, las características contextuales y la tipología textual, usando, con ayuda, los recursos físicos o digitales más adecuados en función de la tarea y las necesidades de cada momento, teniendo en cuenta la persona a quien va dirigido el texto y familiarizándose con los signos de puntuación más básicos del chino."
+    },
+    {
+     "codigo": "2.6",
+     "resumen": "Trabajo en equipo: distribuir y aceptar tareas de forma razonada y equitativa",
+     "texto": "Participar en el trabajo en equipo, distribuyendo y aceptando tareas y responsabilidades de manera razonada y equitativa, empleando estrategias de planificación conjunta, reflexionando sobre el resultado obtenido como una oportunidad para aprender."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Participar en interacciones breves y sencillas sobre temas cotidianos",
+     "texto": "Planificar y participar en situaciones interactivas breves y sencillas sobre temas cotidianos, de relevancia personal y próximos a su experiencia, a través de diversos soportes, apoyándose en recursos tales como la repetición, el ritmo pausado o el lenguaje no verbal, y mostrando empatía y respeto por la cortesía lingüística, así como por las diferentes necesidades, ideas, inquietudes, iniciativas y motivaciones de las y los interlocutores."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Estrategias guiadas para iniciar, mantener y terminar la comunicación",
+     "texto": "Seleccionar, organizar y utilizar, de forma guiada y en entornos próximos, estrategias básicas y adecuadas para iniciar, mantener y terminar la comunicación."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Conocer, valorar y respetar la diversidad lingüística y cultural",
+     "texto": "Conocer, valorar y respetar la diversidad lingüística y cultural presente en la sociedad actual, incorporando el respeto a las diferencias como factor de diálogo fomentando la tolerancia entre individuos."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Comparar las similitudes y diferencias entre el español y el chino",
+     "texto": "Comparar y contrastar las similitudes y diferencias entre la lengua española y la china, reflexionando sobre su funcionamiento."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Estrategias para mejorar la comunicación y el aprendizaje del chino",
+     "texto": "Utilizar y diferenciar los conocimientos y estrategias de mejora de su capacidad de comunicar y de aprender el chino, apoyándose en otros participantes y en soportes analógicos y digitales."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Registrar progresos y dificultades de aprendizaje del chino siguiendo modelos",
+     "texto": "Identificar y registrar los progresos y dificultades de aprendizaje de la lengua china, siguiendo modelos, seleccionando de forma guiada las estrategias más eficaces para superar esas dificultades y progresar en su adquisición, realizando actividades de autoevaluación y coevaluación, como las propuestas en el Portfolio Europeo de las Lenguas (PEL) o en un diario de aprendizaje, haciendo esos progresos y dificultades explícitos y compartiéndolos."
+    },
+    {
+     "codigo": "4.4",
+     "resumen": "Seleccionar información cultural clave y comunicarla de forma personal y creativa",
+     "texto": "Seleccionar información cultural clave, procedente de diferentes fuentes, y comunicarla de forma personal y creativa, respetando los derechos de autor."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Actuar con empatía y respeto en situaciones interculturales entre lengua española y china",
+     "texto": "Actuar de forma empática y respetuosa en situaciones interculturales, construyendo vínculos entre las lenguas española y china, y rechazando cualquier tipo de discriminación, prejuicio y estereotipo en contextos comunicativos cotidianos."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Aceptar y adecuarse a la diversidad lingüística, cultural y artística de los países de habla china",
+     "texto": "Aceptar y adecuarse a la diversidad lingüística, cultural y artística propia de países donde se habla la lengua china como fuente de enriquecimiento personal, mostrando interés por compartir elementos culturales y lingüísticos que fomenten la sostenibilidad y la democracia."
+    },
+    {
+     "codigo": "5.3",
+     "resumen": "Estrategias guiadas para explicar y apreciar la diversidad lingüística y cultural",
+     "texto": "Aplicar, de forma guiada, estrategias para explicar y apreciar la diversidad lingüística, cultural y artística, atendiendo a valores ecosociales y democráticos y respetando los principios de justicia, equidad e igualdad."
+    },
+    {
+     "codigo": "5.4",
+     "resumen": "Crear productos artísticos de la cultura china: representaciones, bailes…",
+     "texto": "Crear de forma individual o colaborativa productos artísticos pertenecientes a la cultura china, realizando pequeñas representaciones teatrales, bailes, canciones, manualidades o pintura y caligrafía."
+    }
+   ]
+  }
+ ]
+}

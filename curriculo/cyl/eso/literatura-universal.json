@@ -1,0 +1,85 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "ESO",
+ "curso": 0,
+ "materia": "Literatura Universal",
+ "fuente": {
+  "norma": "Decreto 39/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de ESO)",
+  "paginas": "49335-49336"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Interpretar textos clásicos: diferencias y semejanzas desde distintos puntos de vista",
+     "texto": "Interpretar textos clásicos, apreciando sus diferencias y semejanzas desde diversos puntos de vista, tanto técnicos como sociológicos, y sus relaciones con otras artes."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Crear un texto personal o colectivo con intención literaria a partir de lo leído",
+     "texto": "Crear un texto personal o colectivo con intención literaria, seleccionando y reinterpretando los textos leídos, en el que reproduzca uno de los mitos o arquetipos de la cultura universal."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Descubrir otros textos de forma autónoma e intercambiar impresiones de lectura",
+     "texto": "Descubrir otros textos de forma autónoma e intercambiar impresiones de lectura, usando el vocabulario técnico apropiado y elaborando un glosario perteneciente al contexto histórico del fragmento."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Comparar fragmentos literarios con manifestaciones de otros ámbitos artísticos",
+     "texto": "Comparar fragmentos de obras literarias con manifestaciones de otros ámbitos artísticos, reflejando sus diferencias y coincidencias contextualizadas en el momento social e histórico de su producción, y empleando el vocabulario específico y progresivamente enriquecido correspondiente al movimiento artístico."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Explicar un trabajo sobre un tópico, arquetipo o tema literario",
+     "texto": "Explicar, mediante exposición oral, escrita o multimodal, el resultado de un trabajo personal o colectivo sobre un tópico, arquetipo o mito literario en relación con los textos clásicos, en la que se expresen tanto aspectos de contenido y formales, como de interpretación personal, atendiendo a criterios éticos y estéticos, y vinculándola con otros ámbitos artísticos."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Elaborar un mapa conceptual de épocas, obras y autores",
+     "texto": "Elaborar de manera individual o colectiva un mapa conceptual o diagrama, englobando y relacionando épocas históricas, obras literarias occidentales y no occidentales y otras manifestaciones artísticas (pintura, escultura, arquitectura, música, cine, teatro…), mediante el uso de herramientas digitales para la representación gráfica del nexo entre contenidos, conceptos e imágenes."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Interpretar fragmentos de obras: características formales y semánticas",
+     "texto": "Interpretar los fragmentos de las obras literarias seleccionadas, atendiendo a sus características formales y semánticas, relacionándolos con enfoques sociológicos e históricos, y expresando opiniones objetivas sobre su valor estético."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Trabajos de investigación sobre la inspiración e interpretación de obras literarias",
+     "texto": "Elaborar trabajos de investigación en diferentes soportes sobre la vinculación, inspiración e interpretación de obras literarias de tradición española con obras literarias de la cultura occidental y no occidental, a partir de textos seleccionados en su lengua original o traducidos."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Elaborar presentaciones digitales que fomenten la lectura de grandes obras",
+     "texto": "Elaborar presentaciones u otros textos digitales, fomentando la lectura entre los alumnos con la difusión de grandes obras de la literatura universal en redes sociales e internet."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Consultar los catálogos de bibliotecas europeas y españolas",
+     "texto": "Identificar y consultar los catálogos de las principales Bibliotecas europeas y españolas, con especial atención a las Bibliotecas de la Comunidad de Castilla y León, realizando una búsqueda de los fondos digitalizados de las obras clásicas de la literatura universal."
+    }
+   ]
+  }
+ ],
+ "cursoNota": "El anexo no indica el curso: materia sin curso fijo en el anexo."
+}

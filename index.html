@@ -78,7 +78,7 @@ function clases(){return `${S.classes.map(c=>`<div class="card row sp"><button c
 <p class="mu">Los datos se guardan solo en este navegador. Exporta copias con frecuencia.</p>`}
 
 function home(){return `<div class="bar"><h1>${{h:'Horario',c:'Mis clases',b:'Bloc de notas'}[ui.home]}</h1><button data-a="theme">◐ Tema</button></div>
-<div class="tabs">${[['h','Horario'],['c','Clases'],['b','Bloc']].map(t=>`<button class="${ui.home===t[0]?'on':''}" data-a="home" data-v="${t[0]}">${t[1]}</button>`).join('')}</div>${ui.home==='h'?horario():ui.home==='b'?bloc():clases()}<p class="mu" style="text-align:center;margin-top:28px">Clases · versión 9</p>`}
+<div class="tabs">${[['h','Horario'],['c','Clases'],['b','Bloc']].map(t=>`<button class="${ui.home===t[0]?'on':''}" data-a="home" data-v="${t[0]}">${t[1]}</button>`).join('')}</div>${ui.home==='h'?horario():ui.home==='b'?bloc():clases()}<p class="mu" style="text-align:center;margin-top:28px">Clases · versión 10</p>`}
 
 function cleanHtml(h){const d=document.createElement('template');d.innerHTML=h||'';
  const walk=n=>{for(const c of [...n.childNodes]){if(c.nodeType===3)continue;if(c.nodeType!==1){c.remove();continue}

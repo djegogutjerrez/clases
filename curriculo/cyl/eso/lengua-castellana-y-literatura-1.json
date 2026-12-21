@@ -1,0 +1,199 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "ESO",
+ "curso": 1,
+ "materia": "Lengua Castellana y Literatura",
+ "fuente": {
+  "norma": "Decreto 39/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de ESO)",
+  "paginas": "49222-49224"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Lenguas de España y variedades del español, con atención a Castilla y León",
+     "texto": "Reconocer las lenguas de España y las variedades dialectales del español, con atención especial a las variedades de Castilla León, identificando algunas nociones básicas de las lenguas, tanto de España como las que forman los repertorios lingüísticos del alumnado."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Comparar textos de distintas variedades dialectales, con atención a Castilla y León",
+     "texto": "Contrastar y observar textos de distintas variedades dialectales del español, con especial atención a las variedades de Castilla y León, utilizando diferentes soportes."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Identificar y rechazar prejuicios y estereotipos lingüísticos",
+     "texto": "Identificar y rechazar prejuicios y estereotipos lingüísticos adoptando una actitud de respeto y valoración de la riqueza cultural, lingüística y dialectal, a partir de la observación de la diversidad lingüística del entorno."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Comprender textos orales y multimodales sencillos: sentido global e intención",
+     "texto": "Comprender el sentido global, la información más relevante en función de las necesidades comunicativas y la intención del emisor analizando textos orales y multimodales sencillos de diferentes ámbitos."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Valorar la forma y el contenido de textos orales y multimodales sencillos",
+     "texto": "Valorar la forma y el contenido de textos orales y multimodales sencillos comparando las diferencias entre ellos."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Narraciones y exposiciones orales sencillas sobre temas de interés",
+     "texto": "Realizar narraciones y exposiciones orales sencillas con diferente grado de planificación sobre temas de interés personal, social y educativo, con adecuación, coherencia y cohesión en diferentes soportes y utilizando de manera eficaz recursos verbales y no verbales."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Participar en interacciones orales breves formales e informales y en equipo",
+     "texto": "Participar de manera activa y adecuada en interacciones orales breves formales e informales propiciando el trabajo en equipo."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Escucha activa, cooperación conversacional y cortesía lingüística",
+     "texto": "Fomentar actitudes de escucha activa y estrategias de cooperación realizando intercambios conversacionales y atendiendo a la cortesía lingüística."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Comprender e interpretar textos escritos y multimodales sencillos",
+     "texto": "Comprender e interpretar el sentido global de textos escritos y multimodales sencillos de diferentes ámbitos analizando la información más relevante y la intención del emisor."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Valorar la forma y el contenido de textos escritos sencillos",
+     "texto": "Valorar la forma y el contenido de textos escritos sencillos evaluando su calidad y la eficacia de los procedimientos comunicativos empleados."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Planificar la redacción de textos sencillos según situación, destinatario y propósito",
+     "texto": "Planificar la redacción de textos escritos y multimodales sencillos, atendiendo a la situación comunicativa, al destinatario, al propósito y al canal."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Redactar borradores, revisarlos con ayuda de los iguales y presentar un texto final correcto",
+     "texto": "Redactar borradores de textos escritos y revisarlos con ayuda del diálogo entre iguales e instrumentos de consulta presentando un texto final correcto."
+    },
+    {
+     "codigo": "5.3",
+     "resumen": "Enriquecer los textos con precisión léxica y corrección ortográfica y gramatical",
+     "texto": "Incorporar de manera gradual procedimientos básicos para enriquecer los textos, atendiendo a aspectos discursivos y lingüísticos con precisión léxica y corrección ortográfica y gramatical."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Localizar, seleccionar y contrastar información de forma guiada",
+     "texto": "Localizar, seleccionar y contrastar información de manera guiada procedente de diferentes fuentes, evaluando su fiabilidad y pertinencia en función de los objetivos de lectura y respetando los principios de propiedad intelectual."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Trabajos sencillos de investigación guiados en distintos soportes",
+     "texto": "Elaborar trabajos sencillos de investigación de manera guiada en diferentes soportes sobre diversos temas de interés académico, personal o social partiendo de la información seleccionada."
+    },
+    {
+     "codigo": "6.3",
+     "resumen": "Uso crítico, seguro y saludable de las tecnologías digitales",
+     "texto": "Adoptar hábitos de uso crítico, seguro, sostenible y saludable de las tecnologías digitales con relación a la búsqueda y la comunicación de la información, adquiriendo una práctica progresivamente autónoma."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "criterios": [
+    {
+     "codigo": "7.1",
+     "resumen": "Leer textos preseleccionados y elaborar un itinerario lector propio",
+     "texto": "Seleccionar y leer textos a partir de preselecciones guiándose por los propios gustos, intereses y necesidades para elaborar un itinerario lector propio."
+    },
+    {
+     "codigo": "7.2",
+     "resumen": "Compartir la experiencia de lectura en distintos soportes",
+     "texto": "Compartir la experiencia de lectura utilizando diferentes soportes."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "criterios": [
+    {
+     "codigo": "8.1",
+     "resumen": "Encuadrar las obras leídas en géneros y subgéneros literarios, con pautas y modelos",
+     "texto": "Encuadrar, con ayuda de pautas y modelos, las obras o fragmentos breves leídos adscribiéndolos a los géneros y subgéneros literarios estudiados."
+    },
+    {
+     "codigo": "8.2",
+     "resumen": "Vínculos guiados entre los textos leídos y otros textos breves",
+     "texto": "Establecer de manera guiada vínculos argumentados entre los textos leídos y otros textos breves escritos, orales o multimodales comparando las diferencias entre ellos."
+    },
+    {
+     "codigo": "8.3",
+     "resumen": "Iniciarse en la creación de textos sencillos con intención literaria",
+     "texto": "Iniciarse en la creación de textos sencillos personales o colectivos con intención literaria y conciencia de estilo empleando distintos soportes."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "criterios": [
+    {
+     "codigo": "9.1",
+     "resumen": "Revisar los propios textos de forma guiada y proponer mejoras",
+     "texto": "Revisar los propios textos de manera guiada y hacer propuestas de mejora argumentando los cambios."
+    },
+    {
+     "codigo": "9.2",
+     "resumen": "Subsanar problemas de comprensión lectora con conocimientos sobre la lengua",
+     "texto": "Identificar y subsanar algunos problemas de comprensión lectora utilizando los conocimientos explícitos sobre la lengua y su uso."
+    },
+    {
+     "codigo": "9.3",
+     "resumen": "Relación entre propósito comunicativo y elecciones lingüísticas del emisor",
+     "texto": "Observar y reflexionar sobre la interrelación entre el propósito comunicativo y las elecciones lingüísticas del emisor, así como sus efectos en el receptor, recurriendo al conocimiento explícito de la lengua."
+    },
+    {
+     "codigo": "9.4",
+     "resumen": "Generalizaciones sobre el funcionamiento de la lengua a partir de enunciados",
+     "texto": "Formular generalizaciones sobre aspectos básicos del funcionamiento de la lengua a partir de la observación y comparación de enunciados, y consultando de manera guiada diccionarios, manuales y gramáticas."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "criterios": [
+    {
+     "codigo": "10.1",
+     "resumen": "Identificar y desechar usos discriminatorios y manipuladores del lenguaje",
+     "texto": "Identificar y desechar los usos discriminatorios de la lengua, evitando los abusos de poder a través de la palabra y los usos manipuladores del lenguaje verbal y no verbal."
+    },
+    {
+     "codigo": "10.2",
+     "resumen": "Resolución dialogada de conflictos y búsqueda de consensos",
+     "texto": "Adquirir estrategias para la resolución dialogada de los conflictos buscando consensos tanto en el ámbito personal como educativo y social."
+    }
+   ]
+  }
+ ]
+}

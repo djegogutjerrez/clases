@@ -1,0 +1,149 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "ESO",
+ "curso": 2,
+ "materia": "Geografía e Historia",
+ "fuente": {
+  "norma": "Decreto 39/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de ESO)",
+  "paginas": "49154-49156"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Elaborar y presentar contenidos propios buscando, seleccionando y tratando información",
+     "texto": "Elaborar, expresar y presentar contenidos propios en forma de esquemas, tablas informativas y otros formatos mediante el desarrollo de estrategias de búsqueda, selección y tratamiento de información relativas a procesos y acontecimientos relevantes del presente y del pasado."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Contrastar y argumentar sobre la Edad Media y la Edad Moderna con fuentes primarias y secundarias",
+     "texto": "Contrastar y argumentar sobre temas y acontecimientos de la Edad Media y la Edad Moderna, localizando y analizando de forma crítica fuentes primarias y secundarias como pruebas históricas."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Identificar los principales problemas sociales y adoptar una posición crítica y proactiva",
+     "texto": "Identificar, valorar y mostrar interés por los principales problemas que afectan a la sociedad, adoptando una posición crítica y proactiva hacia los mismos."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Usar con propiedad términos y conceptos de geografía, historia y ciencias sociales",
+     "texto": "Incorporar y utilizar adecuadamente términos, conceptos y acontecimientos relacionados con la geografía, la historia y otras disciplinas de las ciencias sociales, a través de intervenciones orales, textos escritos y otros productos, mostrando planteamientos originales y propuestas creativas."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Elaborar juicios argumentados respetando las opiniones de los demás",
+     "texto": "Elaborar juicios argumentados, respetando las opiniones de los demás y enriqueciendo el acervo común en el contexto del mundo actual, sus retos y sus conflictos desde una perspectiva sistémica y global."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Usar secuencias cronológicas para relacionar hechos y procesos",
+     "texto": "Utilizar una secuencia cronológica con objeto de examinar la relación entre hechos y procesos en diferentes períodos y lugares históricos (simultaneidad y duración), utilizando términos y conceptos apropiados."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Analizar procesos de cambio histórico con diversas fuentes: continuidades y permanencias",
+     "texto": "Analizar procesos de cambio histórico de relevancia a través del uso de diferentes fuentes de información, teniendo en cuenta las continuidades y permanencias en diferentes periodos y lugares."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Sostenibilidad de los espacios y su degradación por la acción humana",
+     "texto": "Valorar el grado de sostenibilidad y de equilibrio de los diferentes espacios y desde distintas escalas y analizar su transformación y degradación a través del tiempo por la acción humana en la explotación de los recursos, su relación con la evolución de la población y las estrategias desarrolladas para su control y dominio y los conflictos que ha provocado."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Argumentar acciones de defensa, protección y mejora del entorno",
+     "texto": "Argumentar la necesidad de acciones de defensa, protección, conservación y mejora del entorno natural, rural y urbano a través de propuestas e iniciativas que reflejen compromisos y conductas en favor de la sostenibilidad y del reparto justo y solidario de los recursos."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Actitudes pacíficas y tolerantes; las normas como marco de convivencia",
+     "texto": "Mostar actitudes pacíficas y tolerantes y asumir las normas como marco necesario para la convivencia, demostrando capacidad crítica e identificando y respondiendo de manera asertiva ante las situaciones de injusticia y desigualdad."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Valorar la diversidad social y cultural y actuar contra la discriminación",
+     "texto": "Valorar la diversidad social y cultural, argumentando e interviniendo en favor de la inclusión, así como rechazando y actuando en contra de cualquier actitud o comportamiento discriminatorio o basado en estereotipos."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Argumentar e intervenir por la igualdad real de hombres y mujeres",
+     "texto": "Argumentar e intervenir acerca de la igualdad real de hombres y mujeres actuando en contra de cualquier actitud y comportamiento discriminatorio por razón de género."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "criterios": [
+    {
+     "codigo": "7.1",
+     "resumen": "Relacionar las civilizaciones medievales y modernas con las identidades colectivas",
+     "texto": "Relacionar las culturas y civilizaciones que se han desarrollado a lo largo de la historia medieval y moderna con las diversas identidades colectivas que se han ido construyendo hasta la actualidad, reflexionando sobre los múltiples significados que adoptan y aportaciones de cada una de ellas a la cultura humana y universal."
+    },
+    {
+     "codigo": "7.2",
+     "resumen": "Origen histórico de las identidades colectivas en España",
+     "texto": "Identificar el origen histórico de distintas identidades colectivas que se han desarrollado en España, interpretando el uso que se ha hecho de las mismas y mostrando una actitud de respeto y tolerancia hacia los diferentes sentidos de pertenencia, promoviendo la solidaridad y la cohesión social."
+    },
+    {
+     "codigo": "7.3",
+     "resumen": "Fundamentos de la idea de Europa y su legado",
+     "texto": "Señalar los fundamentos de la idea de Europa a través de las diferentes experiencias históricas del pasado e identificar el legado histórico, institucional, artístico y cultural como patrimonio común de la ciudadanía europea."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "criterios": [
+    {
+     "codigo": "8.1",
+     "resumen": "Comportamientos demográficos de la población, sus cambios y retos",
+     "texto": "Conocer e interpretar los comportamientos demográficos de la población, los cambios que ha experimentado y sus ciclos, identificando y analizando los principales problemas y retos a los que nos enfrentamos en el mundo y en España."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "criterios": [
+    {
+     "codigo": "9.1",
+     "resumen": "Conexión de España con los grandes procesos históricos medievales y modernos",
+     "texto": "Identificar e interpretar la conexión de España con los grandes procesos históricos (de las épocas medieval y moderna), valorando lo que han supuesto para su evolución y señalando las aportaciones de sus habitantes a lo largo de la historia."
+    },
+    {
+     "codigo": "9.2",
+     "resumen": "Desafíos del mundo actual desde el desarrollo sostenible y la ciudadanía global",
+     "texto": "Interpretar desde la perspectiva del desarrollo sostenible y la ciudadanía global los principales desafíos del mundo actual, expresando la importancia de implicarse en la búsqueda de soluciones y en el modo de concretarlos desde su capacidad de acción tanto local como global, valorando la contribución del Estado, sus instituciones y las asociaciones civiles en programas y misiones dirigidos por organismos nacionales e internacionales para el logro de la paz, la seguridad integral, la convivencia social y la cooperación entre los pueblos."
+    }
+   ]
+  }
+ ]
+}
