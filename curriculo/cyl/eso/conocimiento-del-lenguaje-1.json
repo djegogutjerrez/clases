@@ -1,0 +1,104 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "ESO",
+ "curso": 1,
+ "materia": "Conocimiento del Lenguaje",
+ "fuente": {
+  "norma": "Decreto 39/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de ESO)",
+  "paginas": "48963-48964"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Comprender el sentido global y la información relevante de textos orales y escritos sencillos",
+     "texto": "Comprender y valorar el sentido global y la información relevante de textos orales y escritos sencillos, realizando lecturas y audiciones guiadas."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Planificar textos orales sencillos (narrativos, expositivos, dialogados) sobre temas variados",
+     "texto": "Planificar la producción de textos orales sencillos (narrativos, expositivos y dialogados) sobre temas variados en diferentes soportes, estructurando la información con base en principios de coherencia, cohesión y adecuación."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Participar en debates orales informales en equipo, con respeto y colaboración",
+     "texto": "Participar de manera activa y adecuada en debates orales informales, trabajando en equipo, con actitud de respeto y colaboración."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Redactar textos escritos sencillos sobre temas personales y sociales",
+     "texto": "Redactar textos escritos sencillos (narrativos, expositivos y dialogados) sobre temas de carácter personal y social en diferentes soportes, respetando los principios de coherencia cohesión y adecuación."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Localizar, seleccionar y contrastar información de distintas fuentes con progresiva autonomía",
+     "texto": "Localizar, seleccionar y contrastar información de diferentes fuentes y soportes, de manera progresivamente autónoma evaluando su fiabilidad."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Elaborar trabajos escritos sencillos según los propios gustos y motivaciones",
+     "texto": "Elaborar trabajos escritos sencillos, teniendo en cuenta sus gustos y motivaciones."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Seleccionar y leer fragmentos de textos sencillos según los propios gustos",
+     "texto": "Seleccionar y leer fragmentos de textos sencillos, a partir de preselecciones y según los propios gustos propiciando una progresiva autonomía."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Compartir la experiencia de lectura y dejar constancia del itinerario lector",
+     "texto": "Compartir la experiencia de lectura en diferentes soportes, dejando constancia del propio itinerario lector."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Identificar y subsanar problemas de producción y comprensión de textos básicos",
+     "texto": "Identificar y subsanar problemas de producción y comprensión de textos básicos, utilizando los conocimientos sobre la lengua y su uso."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Elaborar textos sencillos con corrección ortográfica y gramatical, con reflexión metalingüística",
+     "texto": "Elaborar textos sencillos con corrección ortográfica y gramatical, a partir de la reflexión metalingüística respetando las propiedades textuales básicas."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Valorar la lengua como herramienta de convivencia democrática y de resolución dialogada de conflictos",
+     "texto": "Valorar el uso de la lengua como herramienta de convivencia democrática y estrategia para la resolución de dialogada de conflictos, identificando el potencial de la palabra como vía más adecuada."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Identificar y desterrar usos discriminatorios de la lengua",
+     "texto": "Identificar y desterrar usos discriminatorios de la lengua, comparando y modificando enunciados breves propuestos."
+    }
+   ]
+  }
+ ]
+}

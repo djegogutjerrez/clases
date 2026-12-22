@@ -1,0 +1,89 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "ESO",
+ "curso": 3,
+ "materia": "Control y Robótica",
+ "fuente": {
+  "norma": "Decreto 39/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de ESO)",
+  "paginas": "48979-48980"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Reconocer sistemas automáticos de control cotidianos, sus partes y su funcionamiento",
+     "texto": "Reconocer sistemas automáticos de control en el entorno cotidiano, identificando cada una de las partes que lo constituyen y explicando el funcionamiento del conjunto."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Importancia de los sistemas de control en el ámbito industrial, civil y doméstico",
+     "texto": "Valorar la importancia de los sistemas automáticos de control tanto en el ámbito industrial como en el civil y doméstico, ejemplificando en artefactos tecnológicos cotidianos."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Tipos de robots y su contribución en distintos sectores",
+     "texto": "Identificar los diferentes tipos de robots existentes, valorando la contribución de estos a la resolución de problemas en los diferentes sectores de la sociedad (industrial, civil y doméstico)."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Partes de un robot, su función y principios de funcionamiento",
+     "texto": "Identificar y clasificar las distintas partes que componen un robot, describiendo la función que realizan dentro del mismo, así como los principios que rigen su funcionamiento."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Movimientos del robot, posicionamiento y grados de libertad",
+     "texto": "Conocer los tipos de movimientos que realiza un robot, comprendiendo los métodos utilizados para posicionarlo conociendo la relación entre las articulaciones y grados de libertad del mismo."
+    },
+    {
+     "codigo": "2.4",
+     "resumen": "Sensores y actuadores de un robot; implementar sus circuitos",
+     "texto": "Conocer y distinguir los diferentes tipos de sensores y actuadores que pueden formar parte de un robot, implementando de modo físico y/o simulado sus circuitos característicos en función de sus características técnicas."
+    },
+    {
+     "codigo": "2.5",
+     "resumen": "Unidades de control libres: conexiones, entradas y salidas, comunicación",
+     "texto": "Conocer las características de las unidades de control, compatibles con el hardware y software libres, utilizando de modo físico y/o simulado sus conexiones, entradas y salidas tanto analógicas como digitales y describiendo sus diferentes partes, conociendo los sistemas de comunicación que pueden utilizar."
+    },
+    {
+     "codigo": "2.6",
+     "resumen": "Conectar elementos de entrada y salida al ordenador; Internet de las Cosas",
+     "texto": "Conocer las conexiones de distintos elementos de entrada y salida a unidades de control, compatibles con el hardware y software libres, conectándolas con el ordenador y otros dispositivos digitales, tanto de forma alámbrica como inalámbrica, poniendo en valor la potencialidad del Internet de las Cosas (IoT)."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Función de los programas y lenguajes de programación en la robótica",
+     "texto": "Comprender la función que cumplen los programas y lenguajes de programación en la resolución de problemas, aplicando dicha compresión a la casuística de la robótica."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Programas de control por bloques con software libre; depuración y autocorrección",
+     "texto": "Diseñar programas completos de control mediante programación por bloques, a través de diverso distinto software, compatible con software libre, resolviendo los requerimientos inicialmente fijados en los retos, y depurando y autocorrigiendo defectos."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Programas de control en lenguaje textual con software libre; depuración",
+     "texto": "Diseñar programas completos de control mediante software de lenguaje textual, compatible con software libre, resolviendo los requerimientos inicialmente fijados en los retos, y depurando y autocorrigiendo defectos."
+    },
+    {
+     "codigo": "3.4",
+     "resumen": "Subir programas a la unidad de control; documentación técnica y licencias",
+     "texto": "Subir adecuadamente los programas creados a la unidad de control, formando parte de la documentación técnica de resolución de proyectos y utilizando adecuadamente las licencias necesarias para la compartición de documentos y programas."
+    }
+   ]
+  }
+ ]
+}

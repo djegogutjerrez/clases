@@ -1,0 +1,174 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "ESO",
+ "curso": 3,
+ "materia": "Educación Plástica, Visual y Audiovisual",
+ "fuente": {
+  "norma": "Decreto 39/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de ESO)",
+  "paginas": "49091-49093"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Conservación del patrimonio cultural y artístico como fuente de enriquecimiento personal",
+     "texto": "Valorar la importancia de la conservación del patrimonio cultural y artístico, a través del conocimiento y el análisis guiado de obras de arte, utilizándolo como fuente de enriquecimiento personal en sus propias creaciones, en las que manifieste aspectos de su propia identidad cultural."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Rasgos de estilos y géneros artísticos a lo largo de la historia",
+     "texto": "Analizar y reconocer los rasgos diferenciadores de los estilos, y los géneros artísticos significativos a lo largo de la historia, apreciando y reflexionando sobre su contribución artística, desarrollando el sentido estético del alumnado, su creatividad y las facultades de reflexión y pensamiento crítico."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Contexto histórico y estilos artísticos de Castilla y León; patrimonio material e inmaterial",
+     "texto": "Reconocer el valor del contexto histórico y social en la creación de las obras de arte, así como expresar por medio de diferentes lenguajes los elementos diferenciadores de los estilos artísticos predominantes en Castilla y León, identificando las manifestaciones del patrimonio: material e inmaterial."
+    },
+    {
+     "codigo": "1.4",
+     "resumen": "Formas geométricas en el patrimonio artístico y arquitectónico, especialmente de Castilla y León",
+     "texto": "Analizar las distintas formas geométricas en obras del patrimonio artístico y arquitectónico, especialmente el de Castilla y León, valorando su importancia en el diseño."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Analizar producciones artísticas, propias y de iguales, e identificar procedimientos y técnicas",
+     "texto": "Analizar, de forma guiada, diversas producciones artísticas, incluidas las propias y las de sus iguales, identificando los procedimientos y las técnicas más afines a cada proyecto o tarea; desarrollando con interés una mirada estética hacia el mundo y respetando la diversidad de las expresiones culturales."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Explicar el proceso creativo y la obra final con respeto a la diversidad y sin estereotipos",
+     "texto": "Explicar con diversos recursos verbales, escritos o digitales el proceso creativo y la obra final, valorando la importancia del proceso que media entre la realidad, el imaginario y la producción, experimentando con la propia capacidad de deleite estético y mostrando un comportamiento respetuoso con la libertad de expresión y la diversidad cultural, superando estereotipos sexistas, discriminatorios e insolidarios."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Argumentar el disfrute del arte y compartir impresiones con respeto",
+     "texto": "Argumentar el disfrute producido por la recepción del arte en todas sus formas y vertientes, compartiendo con respeto impresiones y emociones y expresando la opinión personal de forma abierta."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Elementos de la comunicación visual y su narrativa; rechazar usos discriminatorios",
+     "texto": "Conocer, diferenciar e identificar los distintos elementos y factores que intervienen en el proceso de la comunicación visual y sus posibilidades narrativas, analizándolas con actitud crítica y rechazando usos de las mismas que supongan cualquier tipo de discriminación social, racial y/o de género."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Analizar imágenes: iconicidad, realismo, figuración y abstracción",
+     "texto": "Analizar las imágenes presentes en la cultura audiovisual relacionando la iconicidad con el Realismo, la Figuración y la Abstracción, creando distintos tipos de imágenes según su relación significante-significado e interpretando los mensajes visuales y audiovisuales del mundo que nos rodea."
+    },
+    {
+     "codigo": "3.4",
+     "resumen": "Lenguajes visuales, audiovisuales y multimedia y sus técnicas",
+     "texto": "Conocer e identificar los diferentes lenguajes visuales, audiovisuales y multimedia, así como sus características, a través de la observación directa de obras del pasado y tendencias actuales de las artes, siendo capaz de establecer las técnicas con las que se producen, respetando las manifestaciones ajenas e incorporándolas al imaginario propio."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Rasgos de cada lenguaje artístico según su contexto; conexiones y vocabulario específico",
+     "texto": "Reconocer y diferenciar los rasgos particulares de cada lenguaje artístico y sus distintos procesos en función de los contextos sociales, históricos, geográficos y de progreso tecnológico, mostrando interés y eficacia en la investigación y la búsqueda de información, estableciendo conexiones entre diferentes tipos de lenguajes plásticos, visuales y audiovisuales utilizando correctamente el vocabulario específico."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Analizar críticamente actos de comunicación visual y audiovisual; componer con distintos lenguajes",
+     "texto": "Analizar con sentido crítico los elementos que intervienen en distintos actos de comunicación visual y audiovisual y las funciones que predominan en diferentes mensajes, realizando composiciones en las que se utilicen distintos lenguajes artísticos valorando las potencialidades de los medios digitales."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Producciones artísticas con proceso creativo justificado y estudios previos",
+     "texto": "Realizar diferentes tipos de producciones artísticas individuales o colectivas, justificando el proceso creativo, desarrollando los estudios previos necesarios para enfocar las propuestas planteadas, mostrando iniciativa y autoconfianza, integrando racionalidad, empatía y sensibilidad, y seleccionando las técnicas y los soportes adecuados al propósito."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Mensajes visuales o audiovisuales que enriquezcan el pensamiento creativo",
+     "texto": "Enriquecer su pensamiento creativo y personal, así como su imaginación, mediante la realización de diferentes tipos de mensajes visuales o audiovisuales, mostrando iniciativa en los procesos y seleccionando el soporte y la técnica adecuados a su propósito."
+    },
+    {
+     "codigo": "5.3",
+     "resumen": "Exteriorizar ideas y sentimientos experimentando con materiales y soportes",
+     "texto": "Exteriorizar sus ideas y sentimientos, con creatividad e imaginación, a través de la experimentación individual o colectiva, con todo tipo de materiales, instrumentos y soportes."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Usar referencias culturales y artísticas del entorno en producciones propias",
+     "texto": "Utilizar creativamente referencias culturales y artísticas del entorno en la elaboración de producciones propias, mostrando una visión personal, recurriendo a los recursos de su propio imaginario y a su sensibilidad."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Analizar obras del entorno próximo con respeto a otras identidades culturales",
+     "texto": "Analizar obras artísticas del entorno próximo, utilizando sus conclusiones en la elaboración de sus producciones, mostrando una actitud respetuosa hacia otras identidades y referentes culturales ajenos al entorno más cercano."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "criterios": [
+    {
+     "codigo": "7.1",
+     "resumen": "Proyecto artístico con distintas técnicas visuales o audiovisuales",
+     "texto": "Realizar un proyecto artístico con creatividad y de forma consciente, experimentando con distintas técnicas visuales o audiovisuales en la generación de mensajes propios, y mostrando iniciativa en el manejo de materiales, soportes y herramientas."
+    },
+    {
+     "codigo": "7.2",
+     "resumen": "Producciones ajustadas al objetivo con elementos formales básicos de las artes visuales",
+     "texto": "Elaborar producciones artísticas ajustadas al objetivo propuesto, utilizando las posibilidades expresivas de los elementos formales básicos en las artes visuales y audiovisuales, esforzándose en superarse y demostrando un criterio propio."
+    },
+    {
+     "codigo": "7.3",
+     "resumen": "Forma artística y geométrica: repeticiones, giros, simetrías, tangencias y enlaces",
+     "texto": "Representar la forma artística y geométrica con diferentes técnicas, aplicando repeticiones, giros, simetrías de módulos, tangencias y enlaces, en sus diseños, relacionándolo con diferentes manifestaciones artísticas."
+    },
+    {
+     "codigo": "7.4",
+     "resumen": "Sistemas de representación y perspectivas isométrica, caballera y cónica",
+     "texto": "Establecer las relaciones entre los diferentes tipos de proyección y los sistemas de representación seleccionando el más adecuado para la propuesta formulada, comprendiendo y practicando los procesos de construcción de perspectivas isométricas y caballeras aplicadas a volúmenes elementales, representando espacios interiores o exteriores mediante perspectivas cónicas."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "criterios": [
+    {
+     "codigo": "8.1",
+     "resumen": "Etapas de producciones artísticas y audiovisuales, de forma colaborativa y pensando en el público",
+     "texto": "Estimar las diferentes etapas al desarrollar producciones y manifestaciones artísticas, visuales y audiovisuales, con una intención previa, de forma individual o colectiva, organizándolas y desarrollándolas de forma colaborativa, considerando las características del público destinatario."
+    },
+    {
+     "codigo": "8.2",
+     "resumen": "Terminología, herramientas y materiales gráfico-plásticos; debate y defensa de la obra",
+     "texto": "Utilizar correctamente la terminología de las técnicas grafico-plásticas en los procesos de trabajo, así como las herramientas, soportes, materiales y procedimientos, adecuados a cada proyecto, estableciendo un debate y defensa de la obra realizada."
+    },
+    {
+     "codigo": "8.3",
+     "resumen": "Exponer procesos y resultado final con aplicaciones informáticas; reconocer errores y mejorar",
+     "texto": "Exponer los procesos de elaboración y el resultado final de producciones y manifestaciones artísticas, realizadas de forma individual o colectiva, física y virtualmente, utilizando aplicaciones informáticas específicas, reconociendo los errores, buscando las soluciones y las estrategias más adecuadas para mejorarlas, y valorando las oportunidades de desarrollo personal que ofrecen en función del público al que van dirigidas."
+    }
+   ]
+  }
+ ]
+}

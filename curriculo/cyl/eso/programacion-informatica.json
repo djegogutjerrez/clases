@@ -1,0 +1,55 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "ESO",
+ "curso": 0,
+ "materia": "Programación Informática",
+ "fuente": {
+  "norma": "Decreto 39/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de ESO)",
+  "paginas": "49397"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Elegir la solución óptima a un problema con pensamiento computacional",
+     "texto": "Identificar la solución óptima de un problema planteado, proponiendo diferentes alternativas a través del pensamiento computacional, y seleccionando de manera argumentada la mejor de ellas."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Niveles de los lenguajes de programación y sus características",
+     "texto": "Analizar los diferentes niveles de los lenguajes de programación, distinguiendo las características, necesidad, conveniencia y aplicación de cada uno de ellos."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Programación gráfica por bloques para generar aplicaciones",
+     "texto": "Utilizar con destreza un entorno de programación gráfica por bloques, enfocando sus potencialidades hacia la generación de juegos y animaciones para ordenadores y otros dispositivos digitales, seleccionando las herramientas más apropiadas para generar nuevo contenido digital de manera creativa, respetando derechos de autor y licencias."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Desarrollar y publicar apps para móviles con programación por bloques",
+     "texto": "Desarrollar, programar y publicar aplicaciones -apps- en entornos de programación por bloques para dispositivos móviles, seleccionando las herramientas más apropiadas para generar contenido digital de modo creativo, respetando derechos de autor y licencias."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Programar en lenguaje textual de código abierto Processing",
+     "texto": "Desarrollar programas en el lenguaje de programación textual de código abierto Processing, gestionando sus potencialidades multimedia, exportando sus archivos finales y depurando los posibles errores sobrevenidos en el diseño del código, atendiendo además a derechos de autor y licencias de uso."
+    }
+   ]
+  }
+ ],
+ "cursoNota": "El anexo no indica el curso: materia sin curso fijo en el anexo."
+}

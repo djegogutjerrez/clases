@@ -1,0 +1,144 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "ESO",
+ "curso": 4,
+ "materia": "Biología y Geología",
+ "fuente": {
+  "norma": "Decreto 39/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de ESO)",
+  "paginas": "48933-48935"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Analizar conceptos y procesos de Biología y Geología interpretando información en distintos formatos",
+     "texto": "Analizar conceptos y procesos relacionados con los contenidos de Biología y Geología interpretando y organizando la información en diferentes formatos (textos, modelos, gráficos, tablas, diagramas, fórmulas, esquemas, mapas conceptuales, símbolos, libros o páginas web, entre otros) y/o en idiomas diferentes, procedentes de fuentes de información fiables, manteniendo una actitud crítica, obteniendo conclusiones y formando opiniones propias fundamentadas evitando la propagación y consolidación en la sociedad de ideas sin fundamento científico relacionadas con los contenidos de Biología y Geología."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Transmitir opiniones fundamentadas e información de Biología y Geología con claridad y rigor",
+     "texto": "Transmitir opiniones propias fundamentadas e información sobre Biología y Geología de forma clara y rigurosa, facilitando su comprensión y análisis mediante el uso de la terminología y el formato adecuados (modelos, gráficos, tablas, vídeos, informes, diagramas, fórmulas, esquemas, símbolos, contenidos digitales, etc.)."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Analizar y explicar fenómenos biológicos y geológicos con modelos y diagramas y el método científico",
+     "texto": "Analizar y explicar fenómenos biológicos y geológicos representándolos mediante el diseño y la realización de modelos y diagramas y utilizando, cuando sea necesario, los pasos del diseño de ingeniería (identificación del problema, exploración, diseño, creación, evaluación y mejora) y usando adecuadamente el vocabulario."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Resolver cuestiones y profundizar en Biología y Geología seleccionando y analizando fuentes",
+     "texto": "Resolver cuestiones y profundizar en aspectos relacionados con los contenidos de la materia Biología y Geología, localizando, seleccionando, organizando y analizando críticamente la información de distintas fuentes citándolas con respeto por la propiedad intelectual, explicando los fenómenos naturales confiando en el conocimiento derivado del método científico como motor de desarrollo."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Contrastar la veracidad de la información con fuentes fiables y actitud crítica",
+     "texto": "Contrastar la veracidad de la información sobre temas relacionados con los contenidos de la materia Biología y Geología utilizando fuentes fiables adoptando una actitud crítica y escéptica hacia informaciones sin una base científica como pseudociencias, teorías conspiratorias, creencias infundadas, bulos, etc., contribuyendo de esta manera a la consecución de una sociedad democrática y comprometida con los problemas éticos y de otra índole actuales afrontando la controversia moral con actitud dialogante, argumentativa, respetuosa y opuesta a cualquier tipo de discriminación o violencia."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Valorar la contribución de la ciencia a la sociedad, destacando el papel de la mujer",
+     "texto": "Valorar la contribución de la ciencia a la sociedad y la labor de las personas dedicadas a ella destacando el papel de la mujer y entendiendo la investigación como una labor colectiva e interdisciplinar en constante evolución, no dogmática e influida por el contexto político y los recursos económicos, que es totalmente necesaria para comprender los fenómenos naturales que nos rodean y que contribuye a la mejora ética, innovadora y sostenible de nuestra sociedad, no solamente en términos económicos, sino también en una dimensión cultural, social e incluso personal."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Plantear preguntas e hipótesis contrastables con la metodología científica",
+     "texto": "Plantear preguntas e hipótesis que puedan ser respondidas o contrastadas utilizando métodos científicos mediante textos escritos o búsquedas en Internet intentando explicar fenómenos biológicos y/o geológicos y realizar predicciones sobre estos."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Diseñar la experimentación, toma de datos y análisis de fenómenos a medio y largo plazo",
+     "texto": "Diseñar la experimentación, la toma de datos y el análisis de fenómenos biológicos y/o geológicos de modo que permitan responder a preguntas concretas y contrastar una hipótesis planteada evitando sesgos."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Realizar experimentos y tomar datos con instrumentos y técnicas adecuados",
+     "texto": "Realizar experimentos y tomar datos cuantitativos o cualitativos sobre fenómenos biológicos y geológicos utilizando los instrumentos, herramientas, métodos y técnicas adecuadas con corrección y precisión, identificando variables, controles y limitaciones y valorando su posible impacto sobre el entorno."
+    },
+    {
+     "codigo": "3.4",
+     "resumen": "Interpretar y analizar los resultados de la investigación con herramientas matemáticas y tecnológicas",
+     "texto": "Interpretar y analizar los resultados obtenidos en el proyecto de investigación utilizando, cuando sea necesario, herramientas matemáticas y tecnológicas obteniendo conclusiones razonadas y fundamentadas o valorar la imposibilidad de hacerlo y proponiendo nuevos problemas a investigar, contribuyendo de esta manera a autoevaluar el propio proceso de aprendizaje."
+    },
+    {
+     "codigo": "3.5",
+     "resumen": "Establecer colaboraciones en las fases del proyecto científico, con igualdad e inclusión",
+     "texto": "Establecer colaboraciones cuando sea necesario en las distintas fases del proyecto científico trabajando así con mayor eficiencia, valorando la importancia de la cooperación en la investigación, respetando la diversidad y la igualdad de género, y favoreciendo la inclusión."
+    },
+    {
+     "codigo": "3.6",
+     "resumen": "Presentar información y conclusiones de la experimentación y la observación de campo con claridad y rigor",
+     "texto": "Presentar de forma clara y rigurosa la información y las conclusiones obtenidas mediante la experimentación y observación de campo utilizando el formato adecuado (textos, modelos, tablas, gráficos, informes, diagramas, etc.) y destacando el uso de herramientas digitales."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Resolver problemas o explicar procesos biológicos o geológicos con conocimientos aportados por el profesorado",
+     "texto": "Resolver problemas o dar explicación a procesos biológicos o geológicos utilizando con creatividad los conocimientos, datos e informaciones aportadas, el razonamiento lógico, el pensamiento computacional o los recursos digitales."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Analizar críticamente la solución a un problema biológico o geológico con información veraz",
+     "texto": "Analizar críticamente la solución a un problema sobre fenómenos biológicos y geológicos cambiando los procedimientos utilizados o conclusiones si dicha solución no fuese viable o ante nuevos datos aportados con posterioridad que puedan contradecir los métodos de trabajo empleados en la construcción de conocimiento o las conclusiones derivadas de los mismos."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Riesgos naturales potenciados por acciones humanas en una zona geográfica",
+     "texto": "Identificar los posibles riesgos naturales potenciados por determinadas acciones humanas sobre una zona geográfica, teniendo en cuenta sus características litológicas, relieve y vegetación y factores socioeconómicos."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Principales hallazgos de la evolución humana y el proceso de hominización",
+     "texto": "Analizar, tomando como referencia los principales hallazgos que permiten explicar la evolución humana y el proceso de hominización, los riesgos sobre la salud y el medio ambiente provocados por determinadas acciones humanas, valorando y potenciando los beneficios que tienen sobre los ecosistemas y la sociedad el desarrollo sostenible y los hábitos saludables."
+    },
+    {
+     "codigo": "5.3",
+     "resumen": "Pensamiento crítico y moral ante las implicaciones éticas de la manipulación genética",
+     "texto": "Desarrollar un pensamiento propio, con espíritu crítico y moral frente a las implicaciones éticas de las técnicas de manipulación genética y sus repercusiones sobre la sociedad y el entorno natural, mostrando motivación hacia el aprendizaje para gestionar los nuevos retos científicos del futuro."
+    },
+    {
+     "codigo": "5.4",
+     "resumen": "La biodiversidad como resultado de procesos genéticos y evolutivos",
+     "texto": "Entender que la biodiversidad del planeta es resultado de complejos procesos genéticos y evolutivos de enorme importancia biológica, así como la necesidad de proteger esta biodiversidad adquiriendo conciencia de los problemas ambientales que afectan a la sociedad actual y desarrollando una ciudadanía responsable y respetuosa con el medio ambiente."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Realizar cortes geológicos sencillos y deducir la historia geológica",
+     "texto": "Realizar cortes geológicos sencillos, deducir y explicar la historia geológica a partir de cortes, mapas u otros sistemas de información geológica, utilizando el razonamiento, los principios geológicos básicos (horizontalidad, superposición, actualismo, etc.) y las teorías geológicas más relevantes, así como realizar la columna estratigráfica de la zona geográfica analizada."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Interpretar la formación de los principales relieves en el marco de la tectónica de placas",
+     "texto": "Interpretar la formación de los principales relieves terrestre, localizados a través de búsquedas en Internet, dentro del gran marco de la tectónica de placas, con el pensamiento científico y crítico basado en los procesos implicados en su génesis, y valorando los riesgos asociados, así como conociendo y respetando el patrimonio artístico y cultural del que forman parte."
+    }
+   ]
+  }
+ ]
+}

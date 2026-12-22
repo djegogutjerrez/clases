@@ -1,0 +1,179 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "ESO",
+ "curso": 3,
+ "materia": "Lengua Castellana y Literatura",
+ "fuente": {
+  "norma": "Decreto 39/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de ESO)",
+  "paginas": "49234-49236"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Lenguas de España y variedades dialectales; dialectos y hablas de Castilla y León",
+     "texto": "Reconocer y valorar las lenguas de España y las variedades dialectales del español, con atención especial a los dialectos y hablas en Castilla y León, contrastando aspectos lingüísticos y discursivos de las distintas lenguas, así como rasgos de los dialectos del español, en manifestaciones orales, escritas y multimodales."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Identificar y cuestionar prejuicios y estereotipos lingüísticos",
+     "texto": "Identificar y cuestionar prejuicios y estereotipos lingüísticos, adoptando una actitud de respeto y valoración de la riqueza cultural, lingüística y dialectal, a partir del análisis de la diversidad lingüística en el entorno social próximo y de la indagación de los derechos lingüísticos individuales y colectivos."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Comprender textos orales y multimodales: sentido global, estructura e intención",
+     "texto": "Comprender el sentido global, la estructura, la información más relevante en función de las necesidades comunicativas y la intención del emisor en textos orales, escritos y multimodales de cierta complejidad de diferentes ámbitos, analizando la interacción entre los diferentes códigos."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Valorar la calidad, fiabilidad e idoneidad del canal de textos orales y multimodales de cierta complejidad",
+     "texto": "Valorar la forma y el contenido de textos orales y multimodales de cierta complejidad, evaluando su calidad, su fiabilidad y la idoneidad del canal utilizado, así como la eficacia de los procedimientos comunicativos empleados."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Narraciones y exposiciones orales de cierta extensión y complejidad",
+     "texto": "Realizar narraciones y exposiciones orales de cierta extensión y complejidad con diferente grado de planificación sobre temas de interés personal, social y educativo, ajustándose a las convenciones propias de los diversos géneros discursivos, con fluidez, coherencia, cohesión y el registro adecuado en diferentes soportes, utilizando de manera eficaz recursos verbales y no verbales."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Participar en interacciones orales informales, en equipo y en situaciones formales dialogadas",
+     "texto": "Participar de manera activa y adecuada en interacciones orales informales, en el trabajo en equipo y en situaciones orales formales de carácter dialogado, adquiriendo actitudes de escucha activa y estrategias de cooperación conversacional y cortesía lingüística y utilizándolas para la resolución de conflictos."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Comprender e interpretar textos escritos y multimodales: sentido global, estructura e intención",
+     "texto": "Comprender e interpretar el sentido global, la estructura, la información más relevante y la intención del emisor de textos escritos y multimodales de cierta complejidad de diferentes ámbitos que respondan a diferentes propósitos de lectura, realizando las inferencias necesarias."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Valorar críticamente el contenido y la forma de textos sencillos",
+     "texto": "Valorar críticamente el contenido y la forma de textos sencillos, evaluando su calidad y fiabilidad, así como la eficacia de los procedimientos lingüísticos empleados."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Planificar la redacción de textos escritos y multimodales de cierta extensión",
+     "texto": "Planificar la redacción de textos escritos y multimodales de cierta extensión, atendiendo a la situación comunicativa, destinatario, al propósito y canal; redactar borradores y revisarlos con ayuda del diálogo entre iguales e instrumentos de consulta; y presentar un texto final coherente, cohesionado y con el registro adecuado."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Enriquecer los textos con precisión léxica y corrección ortográfica y gramatical",
+     "texto": "Incorporar procedimientos para enriquecer los textos atendiendo a aspectos discursivos, lingüísticos y de estilo, con precisión léxica y corrección ortográfica y gramatical."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Localizar y seleccionar información con progresiva autonomía",
+     "texto": "Localizar y seleccionar información de manera progresivamente autónoma procedente de diferentes fuentes, calibrando su fiabilidad y pertinencia en función de los objetivos de lectura; organizarla e integrarla en esquemas propios, y reelaborarla y comunicarla adoptando un punto de vista crítico, respetando los principios de propiedad intelectual."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Trabajos de investigación con progresiva autonomía",
+     "texto": "Elaborar trabajos de investigación de manera progresivamente autónoma en diferentes soportes sobre diversos temas de interés académico, personal o social, partiendo de la información seleccionada."
+    },
+    {
+     "codigo": "6.3",
+     "resumen": "Uso crítico, seguro y saludable de las tecnologías digitales",
+     "texto": "Adoptar hábitos de uso crítico, seguro, sostenible y saludable de las tecnologías digitales con relación a la búsqueda y la comunicación de la información, evaluando su pertinencia y fiabilidad."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "criterios": [
+    {
+     "codigo": "7.1",
+     "resumen": "Leer de forma autónoma textos elegidos y dejar constancia del itinerario lector",
+     "texto": "Leer de manera autónoma textos seleccionados en función de los propios gustos, intereses y necesidades y dejar constancia en textos expositivos orales y/o escritos del progreso del propio itinerario lector y cultural, explicando los criterios de selección de las lecturas, las formas de acceso a la cultura literaria y la experiencia de lectura."
+    },
+    {
+     "codigo": "7.2",
+     "resumen": "Compartir la experiencia de lectura disfrutando de su dimensión social",
+     "texto": "Compartir la experiencia de lectura en canales diversos, prestando atención especial al disfrute de su dimensión social."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "criterios": [
+    {
+     "codigo": "8.1",
+     "resumen": "Explicar e interpretar las obras leídas: relaciones internas y contexto",
+     "texto": "Explicar y argumentar la interpretación de las obras leídas a partir del análisis de las relaciones internas de sus elementos constitutivos con el sentido de la obra y de las relaciones externas del texto con su contexto sociohistórico, atendiendo a la configuración y evolución de los géneros y subgéneros literarios."
+    },
+    {
+     "codigo": "8.2",
+     "resumen": "Vínculos con progresiva autonomía entre los textos leídos y otros textos",
+     "texto": "Establecer de manera progresivamente autónoma vínculos entre los textos leídos y otros textos escritos, orales o multimodales, mostrando la implicación y la respuesta personal del lector en la lectura."
+    },
+    {
+     "codigo": "8.3",
+     "resumen": "Crear con progresiva autonomía textos con intención literaria y conciencia de estilo",
+     "texto": "Crear de manera progresivamente autónoma textos personales o colectivos con intención literaria y conciencia de estilo, en distintos soportes y con ayuda de otros lenguajes artísticos y audiovisuales, partiendo de la lectura de obras o fragmentos significativos en los que se empleen las convenciones formales de los diversos géneros y estilos literarios."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "criterios": [
+    {
+     "codigo": "9.1",
+     "resumen": "Revisar los textos propios con progresiva autonomía y proponer mejoras",
+     "texto": "Revisar los textos propios de manera progresivamente autónoma, hacer propuestas de mejora e identificar y subsanar algunos problemas de comprensión lectora, utilizando los conocimientos explícitos sobre la lengua y su uso."
+    },
+    {
+     "codigo": "9.2",
+     "resumen": "Relación entre propósito comunicativo y elecciones lingüísticas del emisor",
+     "texto": "Explicar, analizar y argumentar la interrelación entre el propósito comunicativo y las elecciones lingüísticas del emisor, así como sus efectos en el receptor, partiendo de la reflexión metalingüística."
+    },
+    {
+     "codigo": "9.3",
+     "resumen": "Generalizaciones sobre el funcionamiento de la lengua a partir de enunciados",
+     "texto": "Formular generalizaciones sobre algunos aspectos del funcionamiento de la lengua a partir de la observación, la comparación, el análisis y la transformación de enunciados, así como de la formulación de hipótesis y la búsqueda de contraejemplos, utilizando un metalenguaje específico y consultando de manera progresivamente autónoma diccionarios, manuales y gramáticas."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "criterios": [
+    {
+     "codigo": "10.1",
+     "resumen": "Identificar y desterrar usos discriminatorios y manipuladores del lenguaje",
+     "texto": "Identificar y desterrar los usos discriminatorios de la lengua, los abusos de poder a través de la palabra y los usos manipuladores del lenguaje a partir de la reflexión y el análisis de los elementos lingüísticos y no lingüísticos de la comunicación, valorando esta como un instrumento de cohesión social."
+    },
+    {
+     "codigo": "10.2",
+     "resumen": "Resolución dialogada de conflictos y búsqueda de consensos",
+     "texto": "Utilizar estrategias para la resolución dialogada de los conflictos y búsqueda de consensos, poniéndolas en práctica tanto en el ámbito personal como educativo y social."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,530 @@
+{
+ "comunidad": "Castilla y León",
+ "materias": [
+  {
+   "etapa": "ESO",
+   "curso": 0,
+   "materia": "Economía y Emprendimiento",
+   "archivo": "eso/economia-y-emprendimiento.json",
+   "criterios": 21
+  },
+  {
+   "etapa": "ESO",
+   "curso": 0,
+   "materia": "Educación en Valores Cívicos y Éticos",
+   "archivo": "eso/educacion-en-valores-civicos-y-eticos.json",
+   "criterios": 14
+  },
+  {
+   "etapa": "ESO",
+   "curso": 0,
+   "materia": "Expresión Artística",
+   "archivo": "eso/expresion-artistica.json",
+   "criterios": 12
+  },
+  {
+   "etapa": "ESO",
+   "curso": 0,
+   "materia": "Geografía Económica",
+   "archivo": "eso/geografia-economica.json",
+   "criterios": 9
+  },
+  {
+   "etapa": "ESO",
+   "curso": 0,
+   "materia": "Laboratorio de Ciencias",
+   "archivo": "eso/laboratorio-de-ciencias.json",
+   "criterios": 16
+  },
+  {
+   "etapa": "ESO",
+   "curso": 0,
+   "materia": "Literatura Universal",
+   "archivo": "eso/literatura-universal.json",
+   "criterios": 10
+  },
+  {
+   "etapa": "ESO",
+   "curso": 0,
+   "materia": "Programación Informática",
+   "archivo": "eso/programacion-informatica.json",
+   "criterios": 5
+  },
+  {
+   "etapa": "ESO",
+   "curso": 0,
+   "materia": "Resolución de Problemas",
+   "archivo": "eso/resolucion-de-problemas.json",
+   "criterios": 19
+  },
+  {
+   "etapa": "ESO",
+   "curso": 0,
+   "materia": "Taller de Artes Escénicas",
+   "archivo": "eso/taller-de-artes-escenicas.json",
+   "criterios": 14
+  },
+  {
+   "etapa": "ESO",
+   "curso": 0,
+   "materia": "Taller de Artes Plásticas",
+   "archivo": "eso/taller-de-artes-plasticas.json",
+   "criterios": 10
+  },
+  {
+   "etapa": "ESO",
+   "curso": 0,
+   "materia": "Taller de Expresión Musical",
+   "archivo": "eso/taller-de-expresion-musical.json",
+   "criterios": 14
+  },
+  {
+   "etapa": "ESO",
+   "curso": 0,
+   "materia": "Taller de Filosofía",
+   "archivo": "eso/taller-de-filosofia.json",
+   "criterios": 12
+  },
+  {
+   "etapa": "ESO",
+   "curso": 1,
+   "materia": "Biología y Geología",
+   "archivo": "eso/biologia-y-geologia-1.json",
+   "criterios": 18
+  },
+  {
+   "etapa": "ESO",
+   "curso": 1,
+   "materia": "Conocimiento de las Matemáticas",
+   "archivo": "eso/conocimiento-de-las-matematicas-1.json",
+   "criterios": 12
+  },
+  {
+   "etapa": "ESO",
+   "curso": 1,
+   "materia": "Conocimiento del Lenguaje",
+   "archivo": "eso/conocimiento-del-lenguaje-1.json",
+   "criterios": 12
+  },
+  {
+   "etapa": "ESO",
+   "curso": 1,
+   "materia": "Educación Física",
+   "archivo": "eso/educacion-fisica-1.json",
+   "criterios": 21
+  },
+  {
+   "etapa": "ESO",
+   "curso": 1,
+   "materia": "Educación Plástica, Visual y Audiovisual",
+   "archivo": "eso/educacion-plastica-visual-y-audiovisual-1.json",
+   "criterios": 24
+  },
+  {
+   "etapa": "ESO",
+   "curso": 1,
+   "materia": "Geografía e Historia",
+   "archivo": "eso/geografia-e-historia-1.json",
+   "criterios": 16
+  },
+  {
+   "etapa": "ESO",
+   "curso": 1,
+   "materia": "Lengua Castellana y Literatura",
+   "archivo": "eso/lengua-castellana-y-literatura-1.json",
+   "criterios": 27
+  },
+  {
+   "etapa": "ESO",
+   "curso": 1,
+   "materia": "Lengua Extranjera",
+   "archivo": "eso/lengua-extranjera-1.json",
+   "criterios": 20
+  },
+  {
+   "etapa": "ESO",
+   "curso": 1,
+   "materia": "Lengua y Cultura China",
+   "archivo": "eso/lengua-y-cultura-china-1.json",
+   "criterios": 20
+  },
+  {
+   "etapa": "ESO",
+   "curso": 1,
+   "materia": "Matemáticas",
+   "archivo": "eso/matematicas-1.json",
+   "criterios": 23
+  },
+  {
+   "etapa": "ESO",
+   "curso": 1,
+   "materia": "Segunda Lengua Extranjera",
+   "archivo": "eso/segunda-lengua-extranjera-1.json",
+   "criterios": 20
+  },
+  {
+   "etapa": "ESO",
+   "curso": 1,
+   "materia": "Tecnología y Digitalización",
+   "archivo": "eso/tecnologia-y-digitalizacion-1.json",
+   "criterios": 20
+  },
+  {
+   "etapa": "ESO",
+   "curso": 2,
+   "materia": "Conocimiento de las Matemáticas",
+   "archivo": "eso/conocimiento-de-las-matematicas-2.json",
+   "criterios": 12
+  },
+  {
+   "etapa": "ESO",
+   "curso": 2,
+   "materia": "Conocimiento del Lenguaje",
+   "archivo": "eso/conocimiento-del-lenguaje-2.json",
+   "criterios": 15
+  },
+  {
+   "etapa": "ESO",
+   "curso": 2,
+   "materia": "Cultura Clásica",
+   "archivo": "eso/cultura-clasica-2.json",
+   "criterios": 18
+  },
+  {
+   "etapa": "ESO",
+   "curso": 2,
+   "materia": "Educación Física",
+   "archivo": "eso/educacion-fisica-2.json",
+   "criterios": 21
+  },
+  {
+   "etapa": "ESO",
+   "curso": 2,
+   "materia": "Física y Química",
+   "archivo": "eso/fisica-y-quimica-2.json",
+   "criterios": 15
+  },
+  {
+   "etapa": "ESO",
+   "curso": 2,
+   "materia": "Geografía e Historia",
+   "archivo": "eso/geografia-e-historia-2.json",
+   "criterios": 18
+  },
+  {
+   "etapa": "ESO",
+   "curso": 2,
+   "materia": "Lengua Castellana y Literatura",
+   "archivo": "eso/lengua-castellana-y-literatura-2.json",
+   "criterios": 27
+  },
+  {
+   "etapa": "ESO",
+   "curso": 2,
+   "materia": "Lengua Extranjera",
+   "archivo": "eso/lengua-extranjera-2.json",
+   "criterios": 20
+  },
+  {
+   "etapa": "ESO",
+   "curso": 2,
+   "materia": "Lengua y Cultura China",
+   "archivo": "eso/lengua-y-cultura-china-2.json",
+   "criterios": 20
+  },
+  {
+   "etapa": "ESO",
+   "curso": 2,
+   "materia": "Matemáticas",
+   "archivo": "eso/matematicas-2.json",
+   "criterios": 23
+  },
+  {
+   "etapa": "ESO",
+   "curso": 2,
+   "materia": "Música",
+   "archivo": "eso/musica-2.json",
+   "criterios": 19
+  },
+  {
+   "etapa": "ESO",
+   "curso": 2,
+   "materia": "Segunda Lengua Extranjera",
+   "archivo": "eso/segunda-lengua-extranjera-2.json",
+   "criterios": 20
+  },
+  {
+   "etapa": "ESO",
+   "curso": 3,
+   "materia": "Biología y Geología",
+   "archivo": "eso/biologia-y-geologia-3.json",
+   "criterios": 26
+  },
+  {
+   "etapa": "ESO",
+   "curso": 3,
+   "materia": "Conocimiento de las Matemáticas",
+   "archivo": "eso/conocimiento-de-las-matematicas-3.json",
+   "criterios": 15
+  },
+  {
+   "etapa": "ESO",
+   "curso": 3,
+   "materia": "Conocimiento del Lenguaje",
+   "archivo": "eso/conocimiento-del-lenguaje-3.json",
+   "criterios": 13
+  },
+  {
+   "etapa": "ESO",
+   "curso": 3,
+   "materia": "Control y Robótica",
+   "archivo": "eso/control-y-robotica-3.json",
+   "criterios": 12
+  },
+  {
+   "etapa": "ESO",
+   "curso": 3,
+   "materia": "Educación Física",
+   "archivo": "eso/educacion-fisica-3.json",
+   "criterios": 21
+  },
+  {
+   "etapa": "ESO",
+   "curso": 3,
+   "materia": "Educación Plástica, Visual y Audiovisual",
+   "archivo": "eso/educacion-plastica-visual-y-audiovisual-3.json",
+   "criterios": 24
+  },
+  {
+   "etapa": "ESO",
+   "curso": 3,
+   "materia": "Física y Química",
+   "archivo": "eso/fisica-y-quimica-3.json",
+   "criterios": 15
+  },
+  {
+   "etapa": "ESO",
+   "curso": 3,
+   "materia": "Geografía e Historia",
+   "archivo": "eso/geografia-e-historia-3.json",
+   "criterios": 12
+  },
+  {
+   "etapa": "ESO",
+   "curso": 3,
+   "materia": "Iniciación a la Actividad Emprendedora y Empresarial",
+   "archivo": "eso/iniciacion-a-la-actividad-emprendedora-y-empresarial-3.json",
+   "criterios": 31
+  },
+  {
+   "etapa": "ESO",
+   "curso": 3,
+   "materia": "Lengua Castellana y Literatura",
+   "archivo": "eso/lengua-castellana-y-literatura-3.json",
+   "criterios": 23
+  },
+  {
+   "etapa": "ESO",
+   "curso": 3,
+   "materia": "Lengua Extranjera",
+   "archivo": "eso/lengua-extranjera-3.json",
+   "criterios": 21
+  },
+  {
+   "etapa": "ESO",
+   "curso": 3,
+   "materia": "Lengua y Cultura China",
+   "archivo": "eso/lengua-y-cultura-china-3.json",
+   "criterios": 21
+  },
+  {
+   "etapa": "ESO",
+   "curso": 3,
+   "materia": "Matemáticas",
+   "archivo": "eso/matematicas-3.json",
+   "criterios": 23
+  },
+  {
+   "etapa": "ESO",
+   "curso": 3,
+   "materia": "Música",
+   "archivo": "eso/musica-3.json",
+   "criterios": 14
+  },
+  {
+   "etapa": "ESO",
+   "curso": 3,
+   "materia": "Segunda Lengua Extranjera",
+   "archivo": "eso/segunda-lengua-extranjera-3.json",
+   "criterios": 21
+  },
+  {
+   "etapa": "ESO",
+   "curso": 3,
+   "materia": "Tecnología y Digitalización",
+   "archivo": "eso/tecnologia-y-digitalizacion-3.json",
+   "criterios": 23
+  },
+  {
+   "etapa": "ESO",
+   "curso": 4,
+   "materia": "Biología y Geología",
+   "archivo": "eso/biologia-y-geologia-4.json",
+   "criterios": 20
+  },
+  {
+   "etapa": "ESO",
+   "curso": 4,
+   "materia": "Conocimiento de las Matemáticas",
+   "archivo": "eso/conocimiento-de-las-matematicas-4.json",
+   "criterios": 14
+  },
+  {
+   "etapa": "ESO",
+   "curso": 4,
+   "materia": "Conocimiento del Lenguaje",
+   "archivo": "eso/conocimiento-del-lenguaje-4.json",
+   "criterios": 13
+  },
+  {
+   "etapa": "ESO",
+   "curso": 4,
+   "materia": "Cultura Científica",
+   "archivo": "eso/cultura-cientifica-4.json",
+   "criterios": 20
+  },
+  {
+   "etapa": "ESO",
+   "curso": 4,
+   "materia": "Cultura Clásica",
+   "archivo": "eso/cultura-clasica-4.json",
+   "criterios": 20
+  },
+  {
+   "etapa": "ESO",
+   "curso": 4,
+   "materia": "Digitalización",
+   "archivo": "eso/digitalizacion-4.json",
+   "criterios": 19
+  },
+  {
+   "etapa": "ESO",
+   "curso": 4,
+   "materia": "Educación Financiera",
+   "archivo": "eso/educacion-financiera-4.json",
+   "criterios": 14
+  },
+  {
+   "etapa": "ESO",
+   "curso": 4,
+   "materia": "Educación Física",
+   "archivo": "eso/educacion-fisica-4.json",
+   "criterios": 21
+  },
+  {
+   "etapa": "ESO",
+   "curso": 4,
+   "materia": "Física y Química",
+   "archivo": "eso/fisica-y-quimica-4.json",
+   "criterios": 15
+  },
+  {
+   "etapa": "ESO",
+   "curso": 4,
+   "materia": "Formación para la Empresa y el Empleo",
+   "archivo": "eso/formacion-para-la-empresa-y-el-empleo-4.json",
+   "criterios": 19
+  },
+  {
+   "etapa": "ESO",
+   "curso": 4,
+   "materia": "Formación y Orientación Personal y Profesional",
+   "archivo": "eso/formacion-y-orientacion-personal-y-profesional-4.json",
+   "criterios": 23
+  },
+  {
+   "etapa": "ESO",
+   "curso": 4,
+   "materia": "Geografía e Historia",
+   "archivo": "eso/geografia-e-historia-4.json",
+   "criterios": 15
+  },
+  {
+   "etapa": "ESO",
+   "curso": 4,
+   "materia": "Latín",
+   "archivo": "eso/latin-4.json",
+   "criterios": 24
+  },
+  {
+   "etapa": "ESO",
+   "curso": 4,
+   "materia": "Lengua Castellana y Literatura",
+   "archivo": "eso/lengua-castellana-y-literatura-4.json",
+   "criterios": 23
+  },
+  {
+   "etapa": "ESO",
+   "curso": 4,
+   "materia": "Lengua Extranjera",
+   "archivo": "eso/lengua-extranjera-4.json",
+   "criterios": 21
+  },
+  {
+   "etapa": "ESO",
+   "curso": 4,
+   "materia": "Lengua y Cultura China",
+   "archivo": "eso/lengua-y-cultura-china-4.json",
+   "criterios": 21
+  },
+  {
+   "etapa": "ESO",
+   "curso": 4,
+   "materia": "Matemáticas (opción A)",
+   "archivo": "eso/matematicas-4a.json",
+   "criterios": 23
+  },
+  {
+   "etapa": "ESO",
+   "curso": 4,
+   "materia": "Matemáticas (opción B)",
+   "archivo": "eso/matematicas-4b.json",
+   "criterios": 23
+  },
+  {
+   "etapa": "ESO",
+   "curso": 4,
+   "materia": "Música",
+   "archivo": "eso/musica-4.json",
+   "criterios": 15
+  },
+  {
+   "etapa": "ESO",
+   "curso": 4,
+   "materia": "Segunda Lengua Extranjera",
+   "archivo": "eso/segunda-lengua-extranjera-4.json",
+   "criterios": 21
+  },
+  {
+   "etapa": "ESO",
+   "curso": 4,
+   "materia": "Tecnología",
+   "archivo": "eso/tecnologia-4.json",
+   "criterios": 20
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 1,
+   "materia": "Lengua Castellana y Literatura I",
+   "archivo": "bachillerato/lengua-castellana-literatura-1.json",
+   "criterios": 37
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 2,
+   "materia": "Lengua Castellana y Literatura II",
+   "archivo": "bachillerato/lengua-castellana-literatura-2.json",
+   "criterios": 24
+  }
+ ]
+}

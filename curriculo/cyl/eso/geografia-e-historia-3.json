@@ -1,0 +1,114 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "ESO",
+ "curso": 3,
+ "materia": "Geografía e Historia",
+ "fuente": {
+  "norma": "Decreto 39/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de ESO)",
+  "paginas": "49157-49158"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Conectar conocimientos y elaborar síntesis interpretativas pautadas (informes, estudios…)",
+     "texto": "Establecer conexiones y relaciones entre los conocimientos e informaciones adquiridos, elaborando de forma pautada síntesis interpretativas y explicativas, mediante informes, estudios o dossiers informativos, que reflejen un dominio y consolidación de los contenidos tratados."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Generar productos originales y creativos con herramientas de investigación",
+     "texto": "Generar productos originales y creativos mediante la reelaboración de conocimientos previos a través de herramientas de investigación que permitan explicar problemas presentes y pasados de la humanidad a distintas escalas temporales y espaciales, de lo local a lo global, utilizando conceptos, situaciones y datos relevantes."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Conocer los ODS y proponer acciones para lograrlos, con mapas y proyectos de investigación",
+     "texto": "Conocer los Objetivos de Desarrollo Sostenible, realizando propuestas que contribuyan a su logro, aplicando métodos y proyectos de investigación e incidiendo en el uso de mapas y otras representaciones gráficas, así como de medios accesibles de interpretación de imágenes."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Afrontar con enfoque ecosocial los desafíos de las sociedades contemporáneas",
+     "texto": "Entender y afrontar, desde un enfoque ecosocial, problemas y desafíos pasados, actuales o futuros de las sociedades contemporáneas, con especial incidencia en los referentes a la sociedad castellanoleonesa, teniendo en cuenta sus relaciones de interdependencia y ecodependencia."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Secuencias cronológicas complejas: simultaneidad, duración y causalidad",
+     "texto": "Utilizar secuencias cronológicas complejas en las que identificar, comparar y relacionar hechos y procesos de diferentes períodos y lugares históricos (simultaneidad, duración, causalidad), utilizando términos y conceptos específicos del ámbito de la geografía."
+    },
+    {
+     "codigo": "3.4",
+     "resumen": "Procesos de cambio histórico y casos geográficos con fuentes diversas",
+     "texto": "Analizar procesos de cambio histórico y comparar casos de la geografía a través del uso de fuentes de información diversas, teniendo en cuenta las transformaciones de corta y larga duración (coyuntura y estructura), las continuidades y permanencias en diferentes períodos y lugares."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "El entorno como sistema complejo: análisis multicausal",
+     "texto": "Identificar los elementos del entorno y comprender su funcionamiento como un sistema complejo por medio del análisis multicausal de sus relaciones naturales y humanas, presentes y pasadas, valorando el grado de conservación y de equilibrio dinámico."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Acciones para conservar y mejorar el entorno natural, rural y urbano",
+     "texto": "Idear y adoptar, cuando sea posible, comportamientos y acciones que contribuyan a la conservación y mejora del entorno natural, rural y urbano, a través del respeto a todos los seres vivos, mostrando comportamientos orientados al logro de un desarrollo sostenible de dichos entornos, y defendiendo el acceso universal, justo y equitativo a los recursos que nos ofrece el planeta."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Iniciativas para el bienestar colectivo y el compromiso con los valores comunes",
+     "texto": "Contribuir al bienestar individual y colectivo a través del diseño, exposición y puesta en práctica de iniciativas orientadas a promover un compromiso activo con los valores comunes, la mejora del entorno y el servicio a la comunidad."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "criterios": [
+    {
+     "codigo": "7.1",
+     "resumen": "Rasgos de la identidad propia y ajena; identidades múltiples",
+     "texto": "Reconocer los rasgos que van conformando la identidad propia y de los demás, la riqueza de las identidades múltiples en relación con distintas escalas espaciales, a través de la investigación y el análisis de sus fundamentos geográficos."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "criterios": [
+    {
+     "codigo": "8.1",
+     "resumen": "Papel activo ante el entorno: realidad económica, trabajo y hábitos responsables",
+     "texto": "Adoptar un papel activo y comprometido con el entorno, de acuerdo con aptitudes, aspiraciones, intereses y valores propios, a partir del análisis crítico de la realidad económica, de la distribución y gestión del trabajo, y la adopción de hábitos responsables, saludables, sostenibles y respetuosos con la dignidad humana y la de otros seres vivos, así como de la reflexión ética ante los usos de la tecnología y la gestión del tiempo libre."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "criterios": [
+    {
+     "codigo": "9.1",
+     "resumen": "Un mundo más seguro y justo: conflictos del presente e instituciones",
+     "texto": "Contribuir a la consecución de un mundo más seguro, justo, solidario y sostenible, a través del análisis de los principales conflictos del presente y el reconocimiento de las instituciones del Estado, y de las asociaciones civiles que garantizan la seguridad integral y la convivencia social, así como de los compromisos internacionales de nuestro país en favor de la paz, la seguridad, la cooperación, la sostenibilidad, los valores democráticos y los Objetivos de Desarrollo Sostenible."
+    }
+   ]
+  }
+ ]
+}

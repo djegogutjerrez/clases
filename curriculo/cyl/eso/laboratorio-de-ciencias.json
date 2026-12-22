@@ -1,0 +1,125 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "ESO",
+ "curso": 0,
+ "materia": "Laboratorio de Ciencias",
+ "fuente": {
+  "norma": "Decreto 39/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de ESO)",
+  "paginas": "49194-49195"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Fenómenos físicos, químicos, biológicos y geológicos reproducidos en el laboratorio",
+     "texto": "Comprender los fenómenos físicos, químicos, biológicos y geológicos que tienen lugar en la naturaleza y que se reproducen en el laboratorio, explicarlos con la terminología adecuada y pertinente, empleando soportes físicos y soportes digitales y proponer posibles aplicaciones de los mismos."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Relacionar leyes y teorías de Física y Química y de Biología y Geología con los fenómenos",
+     "texto": "Relacionar adecuadamente leyes y teorías concretas estudiadas en las materias Física y Química y Biología y Geología, con los fenómenos que se observan en el laboratorio."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Problemas científicos históricos y las soluciones que se les dieron",
+     "texto": "Reconocer y describir problemas de carácter científico a los que la Física, la Química, la Biología y la Geología intentaron dar solución a través de las prácticas realizadas en el laboratorio."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Analizar un fenómeno: variables, magnitudes y posible explicación",
+     "texto": "Analizar un fenómeno describiendo las variables, y sus magnitudes, que lo caracterizan y dar una posible explicación del mismo."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Formular hipótesis con rigor y terminología científica",
+     "texto": "Elaborar hipótesis como posibles respuestas a un fenómeno observado y expresarlas con rigor científico utilizando la terminología adecuada."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Buscar información útil para elaborar y comprobar hipótesis",
+     "texto": "Buscar y seleccionar información pertinente a la práctica de laboratorio realizada, y utilizarla en la elaboración y comprobación de las hipótesis planteadas."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Instrumentos de laboratorio: unidades, rango e incertidumbre",
+     "texto": "Reconocer los diferentes instrumentos de laboratorio, identificando las unidades, el rango y la incertidumbre en aquellos que sirven en la medición de una determinada magnitud."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Describir el diseño experimental previo: variables y controles",
+     "texto": "Describir el diseño experimental previo a la realización de una práctica de laboratorio concreta, identificando las variables, los controles, los materiales, los métodos, el montaje y su funcionalidad, los instrumentos de recogida de información y sus limitaciones."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Tratamiento de datos experimentales: tablas y gráficas",
+     "texto": "Realizar el tratamiento de los datos experimentales, presentar los resultados a través de tablas y gráficas, haciendo uso de soportes físicos y digitales y plantear nuevas cuestiones o problemas derivados de ellos."
+    },
+    {
+     "codigo": "3.4",
+     "resumen": "Comunicar los resultados de un experimento con lenguaje científico",
+     "texto": "Comunicar el resultado de un experimento realizado en el laboratorio, con rigor y haciendo uso del lenguaje científico apropiado, mediante textos, informes, diagramas, imágenes, dibujos e infografías, a través de soportes físicos y digitales."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Recursos físicos y digitales: fuentes primarias y secundarias",
+     "texto": "Utilizar diferentes recursos, en soporte físico y digital, accediendo a fuentes de información, tanto primarias como secundarias, y analizando la información obtenida de forma crítica y eficiente."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Plataformas digitales para comunicar resultados y conclusiones",
+     "texto": "Utilizar diferentes plataformas, de forma autónoma, y comunicar los resultados y las conclusiones obtenidas a partir de un experimento realizado en el laboratorio y compartirlos, mejorando la comunicación, el entendimiento y favoreciendo la crítica constructiva y el intercambio de opiniones."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Trabajo cooperativo y proyectos de forma colaborativa",
+     "texto": "Trabajar en grupo de forma cooperativa, aportando ideas y permitiendo a los demás que también compartan las suyas, y elaborar proyectos de forma equitativa, constructiva y respetuosa."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Importancia histórica del trabajo experimental para la salud y el progreso",
+     "texto": "Comprender la importancia del trabajo experimental a lo largo de la historia, valorando la repercusión que ha tenido en la mejora de la salud, la calidad de vida y en la conservación del medio ambiente."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Límites de la ciencia y cuestiones éticas",
+     "texto": "Reconocer los límites de la ciencia considerando las cuestiones éticas que plantea."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "El papel de la ciencia en un futuro sostenible",
+     "texto": "Valorar el papel de la ciencia en la construcción de un futuro económica y socialmente sostenible, desde el respeto al medio ambiente y la búsqueda y desarrollo de una tecnología de acuerdo a ese fin."
+    }
+   ]
+  }
+ ],
+ "cursoNota": "El anexo no indica el curso: materia sin curso fijo en el anexo."
+}

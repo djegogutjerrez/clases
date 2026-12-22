@@ -1,0 +1,90 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "ESO",
+ "curso": 0,
+ "materia": "Taller de Artes Plásticas",
+ "fuente": {
+  "norma": "Decreto 39/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de ESO)",
+  "paginas": "49473-49474"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Investigar técnicas, materiales y procesos de los creadores de obras plásticas y visuales",
+     "texto": "Investigar técnicas, materiales y procesos utilizados por los creadores en obras plásticas y visuales, valorando sus cualidades plásticas y expresivas, contextualizándolos en las corrientes artísticas correspondientes, teniendo en cuenta la evolución tecnológica de cada época histórica en el uso de las técnicas y los procesos artísticos, e incorporando la perspectiva de género."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Cómo las creaciones tradicionales sirven de base a las del mundo contemporáneo",
+     "texto": "Comprender cómo las creaciones artísticas tradicionales sirven de base a las creaciones del mundo contemporáneo en todas sus disciplinas; aportando preceptos compositivos, formales y expresivos a través del diseño, en todas sus facetas, la fotografía, el cine, entre otras, e incorporando a estos preceptos las posibilidades creativas de las tecnologías digitales."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Fases del proceso creativo en producciones individuales o de grupo",
+     "texto": "Conocer y aplicar las fases del proceso creativo en producciones individuales o de grupo, valorando su carácter procesual, para promover el desarrollo de la creatividad y la sensibilidad artística del alumno alumnado."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Trabajo cooperativo: asumir roles, planificar y repartir tareas",
+     "texto": "Trabajar de forma cooperativa, asumiendo roles, planificando y repartiendo tareas: buscando soluciones adecuadas a las necesidades planteadas, huyendo de todo tipo de representaciones discriminatorias por motivos culturales, raciales o de género."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Experimentar con técnicas y procesos en composiciones a partir de propuestas de trabajo",
+     "texto": "Experimentar con las técnicas y los procesos elegidos en composiciones que respondan a propuestas de trabajo externas o a intereses propios, utilizando diferentes lenguajes artísticos y visuales, buscando soluciones alternativas y de carácter personal."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Técnicas de representación bidimensional y tridimensional en distintos proyectos",
+     "texto": "Conocer las principales técnicas de representación bidimensional y tridimensionales y aplicarlas en diferentes proyectos o tareas, desarrollando la autoestima y aplicándolas con imaginación y sentido crítico."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Elegir materiales, soportes y procesos adecuados para cada proyecto",
+     "texto": "Elegir los materiales y/o soportes tradicionales o contemporáneos y los procesos de manipulación adecuados para cada proyecto o tarea, aplicables en el aula, mostrando interés por aprender las características fundamentales de cada uno de ellos, tomando en consideración el impacto medioambiental de los materiales usados para realizar creaciones originales."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Valorar el proceso de toma de decisiones durante el desarrollo creativo",
+     "texto": "Valorar, a lo largo de todo el desarrollo creativo, el proceso de toma de decisiones mostrando una actitud sincera y autocrítica: aceptando los errores con ánimo de superación, realizando propuestas de posibles mejoras que permitan afianzar la confianza en lo conseguido y mostrando una actitud abierta, positiva y curiosa necesaria para seguir progresando."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Experimentar con lenguajes audiovisuales para transmitir un mensaje",
+     "texto": "Experimentar, individual o colectivamente, con diferentes lenguajes audiovisuales, transmitiendo un mensaje, tanto personal como a partir de una propuesta, teniendo en cuenta las diferentes posibilidades constructivas y justificando la elección tomada."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Presentar proyectos en distintos formatos, desde los bocetos hasta el producto final",
+     "texto": "Presentar proyectos o tareas en diferentes formatos y/o soportes, desde los bocetos iniciales hasta el producto final, aplicando conceptos básicos de diseño, teniendo en cuenta a quién se quiere mostrar, valorando la repercusión del trabajo finalizado y explicando todo el proceso de trabajo llevado a cabo para estimarlo tanto como la obra acabada, argumentando las elecciones tomadas en su desarrollo."
+    }
+   ]
+  }
+ ],
+ "cursoNota": "El anexo no indica el curso: materia sin curso fijo en el anexo."
+}

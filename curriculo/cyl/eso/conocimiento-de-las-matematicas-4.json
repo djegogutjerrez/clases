@@ -1,0 +1,109 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "ESO",
+ "curso": 4,
+ "materia": "Conocimiento de las Matemáticas",
+ "fuente": {
+  "norma": "Decreto 39/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de ESO)",
+  "paginas": "48952-48953"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Reformular problemas de forma verbal y gráfica, seleccionando información de distintas fuentes",
+     "texto": "Reformular problemas matemáticos y de la vida cotidiana de forma verbal y gráfica, localizando y seleccionando información de distintas fuentes, interpretando los datos, las relaciones entre ellos y las preguntas planteadas."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Seleccionar herramientas y estrategias elaboradas, valorando su eficacia",
+     "texto": "Seleccionar herramientas y estrategias elaboradas valorando su eficacia e idoneidad en la resolución de problemas."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Obtener todas las posibles soluciones activando los conocimientos necesarios",
+     "texto": "Obtener todas las posibles soluciones matemáticas de un problema activando los conocimientos necesarios."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Seleccionar las soluciones óptimas valorando su corrección e implicaciones desde distintas perspectivas",
+     "texto": "Seleccionar las soluciones óptimas de un problema valorando tanto la corrección matemática como sus implicaciones desde diferentes perspectivas (de género, de sostenibilidad, de consumo responsable...)."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Deducir relaciones entre conocimientos y experiencias matemáticas como un todo coherente",
+     "texto": "Deducir relaciones entre los conocimientos y experiencias matemáticas, formando un todo coherente."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Proponer situaciones que pueden resolverse con herramientas matemáticas",
+     "texto": "Proponer situaciones susceptibles de ser formuladas y resueltas mediante herramientas y estrategias matemáticas, estableciendo y aplicando conexiones entre el mundo real y las matemáticas y usando los procesos inherentes a la investigación científica y matemática: inferir, medir, comunicar, clasificar y predecir."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Identificar y aplicar conexiones entre las matemáticas y otras materias en problemas contextualizados",
+     "texto": "Identificar y aplicar conexiones coherentes entre las matemáticas y otras materias resolviendo problemas contextualizados."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Representar matemáticamente la información relevante de un problema y sus resultados",
+     "texto": "Representar matemáticamente la información más relevante de un problema, conceptos, procedimientos y resultados matemáticos visualizando ideas y estructurando procesos matemáticos."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Comunicar ideas, conclusiones y razonamientos con coherencia, claridad y terminología apropiada",
+     "texto": "Comunicar ideas, conclusiones, conjeturas y razonamientos matemáticos con coherencia, claridad y terminología apropiada."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Reconocer y emplear el lenguaje matemático de la vida cotidiana y de otros contextos",
+     "texto": "Reconocer y emplear el lenguaje matemático presente en la vida cotidiana y en diversos contextos comunicando mensajes con contenido matemático con precisión y rigor."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Identificar y gestionar las emociones propias y ajenas; autoconcepto matemático",
+     "texto": "Identificar y gestionar las emociones propias y ajenas y desarrollar el autoconcepto matemático generando expectativas positivas ante nuevos retos matemáticos y valorando el error como una oportunidad de aprendizaje."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Actitud positiva y perseverante ante las situaciones de aprendizaje",
+     "texto": "Mostrar una actitud positiva y perseverante al hacer frente a las diferentes situaciones de aprendizaje de las matemáticas aceptando la crítica razonada."
+    },
+    {
+     "codigo": "5.3",
+     "resumen": "Colaborar en equipos heterogéneos respetando las opiniones",
+     "texto": "Colaborar activamente y construir relaciones trabajando con las matemáticas en equipos heterogéneos, respetando diferentes opiniones, comunicándose de manera efectiva, pensando de forma crítica y creativa, tomando decisiones y realizando juicios informados."
+    },
+    {
+     "codigo": "5.4",
+     "resumen": "Gestionar el reparto de tareas en el equipo con inclusión y responsabilidad",
+     "texto": "Gestionar el reparto de tareas en el trabajo en equipo, aportando valor, favoreciendo la inclusión, la escucha activa, responsabilizándose del rol asignado y de la propia contribución al equipo."
+    }
+   ]
+  }
+ ]
+}

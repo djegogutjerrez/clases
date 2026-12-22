@@ -1,0 +1,105 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "ESO",
+ "curso": 0,
+ "materia": "Taller de Expresión Musical",
+ "fuente": {
+  "norma": "Decreto 39/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de ESO)",
+  "paginas": "49482-49483"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Coordinación de la interpretación musical con el grupo en conjuntos vocales e instrumentales",
+     "texto": "Valorar la capacidad de coordinación de la interpretación musical con respecto al grupo en el conjunto vocal e instrumental esforzándose por respetar la disciplina de trabajo."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Participar en la interpretación como parte de una estructura musical más compleja",
+     "texto": "Participar en la interpretación como parte integrante de una estructura musical más compleja siguiendo las pautas que marca la dirección musical, adaptándose a los requerimientos del conjunto y facilitando el trabajo del resto."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Técnicas instrumentales, vocales y corporales: crear e interpretar composiciones",
+     "texto": "Conocer y practicar técnicas instrumentales, vocales y corporales, creando e interpretando diferentes composiciones musicales, tanto de manera grupal como individual, adquiriendo autoestima y conciencia global."
+    },
+    {
+     "codigo": "1.4",
+     "resumen": "Ejercitar la audición durante la emisión, controlando los parámetros del sonido",
+     "texto": "Ejercitar la audición de forma simultánea a la emisión, controlando conscientemente los parámetros y elementos básicos de la técnica vocal e instrumental, para mejorar la coordinación con respecto al grupo."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Posibilidades expresivas y creativas de la voz, los instrumentos y el cuerpo",
+     "texto": "Explorar las posibilidades expresivas y creativas de la voz, los instrumentos y el propio cuerpo trabajando con desinhibición y espíritu crítico."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Respeto a las ideas, emociones y sentimientos del grupo",
+     "texto": "Mostrar respeto a ideas, emociones y sentimientos del grupo facilitando el trabajo de sus compañeros."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Opinión crítica sobre la función de las artes escénicas",
+     "texto": "Exponer de forma crítica la opinión personal respecto a la función de las artes escénicas, apreciando su importancia como medio de expresión de sentimientos, emociones, ideas y sensaciones."
+    },
+    {
+     "codigo": "2.4",
+     "resumen": "Valorar de forma crítica todo tipo de músicas",
+     "texto": "Valorar de manera crítica todo tipo de músicas, afrontando de forma respetuosa la audición de dichas obras, para ampliar sus gustos y conocimientos y como fuente de enriquecimiento personal."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Parámetros del sonido y lenguaje musical para improvisar, interpretar y crear",
+     "texto": "Utilizar de forma creativa los parámetros del sonido y los elementos básicos del lenguaje musical para improvisar, interpretar y crear fórmulas rítmicas y estructuras musicales elementales utilizando percusiones corporales, instrumentos y voces, y el movimiento."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Capacidades orales, escritas, gestuales y mímicas mediante el movimiento y la expresión corporal",
+     "texto": "Desarrollar capacidades y destrezas orales y escritas, no verbales, gestuales y mímicas a través del movimiento y la expresión corporal, que aumenten el acervo expresivo y el repertorio comunicativo, favoreciendo el crecimiento artístico del alumnado a través del autoconocimiento."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "La improvisación en la danza: posibilidades expresivas, lúdicas y creativas",
+     "texto": "Valorar la importancia de la improvisación en la danza, explorando sus posibilidades expresivas, lúdicas y creativas."
+    },
+    {
+     "codigo": "3.4",
+     "resumen": "Asumir responsabilidades y riesgos en tareas y proyectos, con iniciativa",
+     "texto": "Asumir las responsabilidades encomendadas y los riesgos en el desarrollo de las tareas o los proyectos, mostrando iniciativa personal, gestionando el trabajo del grupo y coordinando tareas y tiempos."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Producir composiciones vocales, instrumentales, coreográficas y multidisciplinares con herramientas digitales",
+     "texto": "Producir composiciones vocales, instrumentales, coreográficas y multidisciplinares utilizando herramientas digitales, de forma individual y/o colaborativa."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Herramientas digitales como fuente de información en el aprendizaje musical",
+     "texto": "Utilizar de manera funcional y autónoma herramientas digitales como fuente de información en el aprendizaje musical facilitando el intercambio y conocimiento de experiencias."
+    }
+   ]
+  }
+ ],
+ "cursoNota": "El anexo no indica el curso: materia sin curso fijo en el anexo."
+}

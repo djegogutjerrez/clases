@@ -1,0 +1,95 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "ESO",
+ "curso": 0,
+ "materia": "Taller de Filosofía",
+ "fuente": {
+  "norma": "Decreto 39/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de ESO)",
+  "paginas": "49491-49492"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Identificar cuestiones filosóficas tratadas en distintos ámbitos y medios",
+     "texto": "Identificar las cuestiones filosóficas tratadas en distintos ámbitos y medios de expresión, seleccionando los programas adecuados (noticiarios, debates), y discerniendo los argumentos empleados."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Analizar textos (periodísticos, filosóficos, divulgativos…): problemas, tesis y argumentos",
+     "texto": "Analizar textos periodísticos, filosóficos, divulgativos, literarios… señalando los problemas tratados, las tesis y los argumentos en los que se sostienen, así como la intencionalidad de los autores y los recursos que emplean para persuadir y convencer a los lectores."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Analizar documentos audiovisuales y el lenguaje de la imagen",
+     "texto": "Analizar documentos audiovisuales identificando los elementos fundamentales del lenguaje de la imagen y su importancia en la transmisión de valores, actitudes e ideas."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Elaborar presentaciones con las ideas fundamentales de posturas y autores",
+     "texto": "Elaborar presentaciones en distintos formatos que reflejen las ideas fundamentales de las posturas y autores expuestos, mediante el uso de aplicaciones digitales."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Identificar y contrastar las posturas filosóficas ante los problemas planteados",
+     "texto": "Identificar las posturas filosóficas abordadas en las respuestas ofrecidas a los problemas planteados y contrastarlas dialécticamente para evaluar su capacidad y límites explicativos, analizando textos clásicos escritos o debates orales."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Figuras clave de la tradición filosófica como modelos de integridad intelectual y moral",
+     "texto": "Conocer la relevancia de figuras claves de la tradición filosófica como modelos de integridad intelectual y moral dignos de comprender e imitar, investigando sus aportaciones en momentos históricos relevantes."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Buscar y seleccionar información relevante en medios de comunicación",
+     "texto": "Buscar y seleccionar información relevante en distintos medios de comunicación comprendiendo y analizando los problemas planteados."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Evaluar la fiabilidad y pertinencia de las fuentes",
+     "texto": "Evaluar la fiabilidad y pertinencia de las fuentes identificando los intereses, la parcialidad o la objetividad de las mismas."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Integrar la información de una investigación en textos propios, con citas y bibliografía",
+     "texto": "Integrar la información obtenida mediante una actividad de investigación, en textos de creación propia que incluyan el uso de citas y bibliografía/webgrafía, cumpliendo los requisitos formales adecuados al tipo de texto."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Construir breves disertaciones, ensayos y discursos retóricos",
+     "texto": "Ser capaz de construir breves disertaciones, ensayos escritos y discursos retóricos sobre temas propuestos, desarrollando ideas propias y legitimándolas con las fuentes adecuadas."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Defender tesis oralmente en debates reglados con postura crítica y tolerante",
+     "texto": "Defender oralmente diversas tesis en debates reglados adoptando una postura crítica pero tolerante y abierta."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Defender la libertad de expresión y valorar el debate y la deliberación",
+     "texto": "Comprometerse con la defensa de la libertad de expresión y valorar la importancia del debate y la deliberación como elementos esenciales de una forma de vida democrática, mediante la práctica de debates relacionados con problemas de actualidad, empleando ideas tratadas en los contenidos de la materia."
+    }
+   ]
+  }
+ ],
+ "cursoNota": "El anexo no indica el curso: materia sin curso fijo en el anexo."
+}

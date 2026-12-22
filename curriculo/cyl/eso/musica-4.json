@@ -1,0 +1,109 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "ESO",
+ "curso": 4,
+ "materia": "Música",
+ "fuente": {
+  "norma": "Decreto 39/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de ESO)",
+  "paginas": "49387-49388"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Analizar obras musicales y dancísticas de distintas épocas y culturas apoyándose en la audición y documentos gráficos",
+     "texto": "Analizar obras musicales y dancísticas de diferentes épocas y culturas apoyándose en la audición y en el uso de documentos gráficos o audiovisuales, identificando sus rasgos estilísticos, explicando su relación con el contexto y evidenciando una actitud de apertura, interés y respeto en la escucha o el visionado de las mismas."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Valorar críticamente hábitos, gustos y referentes musicales y dancísticos de distintas épocas y culturas",
+     "texto": "Valorar críticamente los hábitos, los gustos y los referentes musicales y dancísticos de diferentes épocas y culturas, reflexionando sobre su evolución y sobre su relación con los del presente."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Importancia patrimonial de la música y la danza españolas y su conservación",
+     "texto": "Reconocer la importancia patrimonial de la música y la danza española, y comprender el valor de conservarla y transmitirla, apreciando su relación con el contexto en el que fue creada."
+    },
+    {
+     "codigo": "1.4",
+     "resumen": "Manifestaciones musicales y dancísticas de los siglos XX y XXI, con recepción activa y respetuosa",
+     "texto": "Valorar todo tipo de manifestaciones musicales y dancísticas de los siglos XX y XXI, a través de la recepción activa y respetuosa, entendiéndolas como reflejo de la sociedad donde fueron creadas."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Elaborar piezas musicales o dancísticas estructuradas a partir de la improvisación",
+     "texto": "Elaborar piezas musicales o dancísticas estructuradas, a partir de actividades de improvisación, seleccionando las técnicas del repertorio personal de recursos más adecuadas a la intención expresiva."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Explorar técnicas musicales y dancísticas de mayor complejidad, con iniciativa y creatividad",
+     "texto": "Participar, con iniciativa, confianza y creatividad, en la exploración de técnicas musicales y dancísticas de mayor complejidad, por medio de improvisaciones libres y pautadas, individuales o grupales, empleando las posibilidades sonoras que ofrece la voz, el cuerpo, instrumentos musicales, herramientas tecnológicas o cualquier otro objeto."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Demostrar habilidades musicales individuales y grupales mediante la improvisación",
+     "texto": "Demostrar habilidades musicales individuales y grupales, adquiriendo autoestima y conciencia global, a través de la improvisación, mostrando una actitud de respeto hacia las creaciones de los demás."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Leer partituras sencillas y analizar de forma guiada estructuras musicales",
+     "texto": "Leer partituras sencillas, identificando los elementos básicos del lenguaje musical y analizando de forma guiada las estructuras de las piezas, con o sin apoyo de la audición."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Técnicas de interpretación vocal, corporal o instrumental y estrategias de memorización",
+     "texto": "Emplear diferentes técnicas de interpretación vocal, corporal o instrumental, aplicando estrategias de memorización y valorando los ensayos como espacios de escucha y aprendizaje, potenciando la manifestación y el control de emociones y la seguridad en sí mismo."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Interpretar con corrección y expresividad piezas musicales y dancísticas, individuales y grupales",
+     "texto": "Interpretar con corrección y expresividad piezas musicales y dancísticas, individuales y grupales, dentro y fuera del aula, gestionando la ansiedad y el miedo escénico, y manteniendo la relajación y concentración."
+    },
+    {
+     "codigo": "3.4",
+     "resumen": "Demostrar habilidades musicales individuales y grupales mediante la interpretación",
+     "texto": "Demostrar habilidades musicales individuales y grupales, adquiriendo autoestima y conciencia global, a través de la interpretación."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Planificar y desarrollar propuestas artístico-musicales individuales o colaborativas con creatividad",
+     "texto": "Planificar y desarrollar, con creatividad, propuestas artístico-musicales, tanto individuales como colaborativas, seleccionando, de entre los disponibles, los medios musicales y dancísticos, así como las herramientas analógicas o digitales."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Participar en la planificación y ejecución de propuestas artístico-musicales colaborativas",
+     "texto": "Participar activamente en la planificación y en la ejecución de propuestas artístico- musicales colaborativas, dentro y fuera del centro, mostrando iniciativa y liderazgo en los procesos creativos e interpretativos, asumiendo diferentes funciones, valorando las aportaciones del resto de integrantes del grupo e identificando diversas oportunidades de desarrollo personal, social, académico y profesional."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Usar herramientas digitales con autonomía para crear propuestas artístico-musicales",
+     "texto": "Utilizar herramientas digitales con autonomía en la creación de propuestas artístico- musicales, para el desarrollo de materiales audiovisuales para grabar, reproducir, crear e interpretar música, garantizando el respeto por los derechos de autor y la propiedad intelectual."
+    },
+    {
+     "codigo": "4.4",
+     "resumen": "Reflexión crítica sobre el consumo de música en la era digital: hábitos responsables",
+     "texto": "Reflexionar críticamente sobre el consumo de la música en la era digital, valorando y promoviendo hábitos de consumo responsable en las plataformas digitales y las redes sociales musicales."
+    }
+   ]
+  }
+ ]
+}

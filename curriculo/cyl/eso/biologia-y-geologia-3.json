@@ -1,0 +1,174 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "ESO",
+ "curso": 3,
+ "materia": "Biología y Geología",
+ "fuente": {
+  "norma": "Decreto 39/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de ESO)",
+  "paginas": "48928-48931"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Analizar conceptos y procesos de Biología y Geología interpretando información en distintos formatos",
+     "texto": "Analizar conceptos y procesos relacionados con los contenidos de Biología y Geología interpretando y organizando la información en diferentes formatos (textos, modelos, gráficos, tablas, diagramas, fórmulas y páginas web de rigor científico), y en diferentes idiomas (como fragmentos de artículos científicos en inglés) manteniendo una actitud crítica y obteniendo conclusiones fundamentadas utilizando adecuadamente el lenguaje científico."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Facilitar el análisis de información de Biología y Geología, transmitiéndola con claridad y terminología adecuada",
+     "texto": "Facilitar el análisis de información relacionada con los contenidos de la materia Biología y Geología transmitiéndola de forma clara utilizando la terminología científica y el formato adecuados tales como textos, modelos, gráficos, tablas, vídeos o esquemas y además destacando aquellos como informes diagramas, fórmulas y contenidos digitales, utilizando estos formatos de manera creativa."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Analizar y explicar fenómenos biológicos y geológicos con modelos y diagramas y el método científico",
+     "texto": "Analizar y explicar fenómenos biológicos y geológicos representándolos mediante modelos y diagramas y utilizando, cuando sea necesario, los pasos del método científico, teniendo en cuenta el diseño de ingeniería (identificación del problema, exploración, diseño, creación, evaluación y mejora), usando adecuadamente el vocabulario relacionado con el pensamiento científico en un contexto preciso y adecuado a su nivel para la resolución de problemas y expresando sus opiniones e ideas."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Resolver cuestiones de Biología y Geología seleccionando y organizando información",
+     "texto": "Resolver cuestiones relacionadas con los contenidos de la materia Biología y Geología localizando, seleccionando y organizando información mediante el uso y citación correctos de distintas fuentes de veracidad científica y compartiendo contenidos, datos e información mediante herramientas virtuales."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Distinguir la información científica de pseudociencias, fake news y bulos",
+     "texto": "Reconocer la información con base científica distinguiéndola de pseudociencias, fake news, bulos, teorías conspiratorias y creencias infundadas, a través del uso del pensamiento científico y manteniendo una actitud escéptica ante estos, intentando desarrollar soluciones creativas sostenibles resolviendo problemas concretos del entorno."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Valorar la contribución de la ciencia a la sociedad, destacando el papel de la mujer",
+     "texto": "Valorar la contribución de la ciencia a la sociedad y la labor de personas dedicadas a ella destacando el papel de la mujer y entendiendo la investigación como una labor colectiva e interdisciplinar en constante evolución influida por el contexto político y los recursos económicos."
+    },
+    {
+     "codigo": "2.4",
+     "resumen": "Usar recursos científicos: manuales, guías de campo, claves dicotómicas y fuentes digitales",
+     "texto": "Utilizar de forma correcta recursos científicos como manuales, guías de campo, claves dicotómicas y fuentes digitales de información atendiendo a criterios de validez y haciendo un uso seguro de estos."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Plantear preguntas e hipótesis contrastables con la metodología científica",
+     "texto": "Plantear preguntas e hipótesis que puedan ser respondidas o contrastadas utilizando la metodología científica mediante textos escritos o búsquedas en Internet intentando explicar fenómenos biológicos y/o geológicos e intentar realizar predicciones sobre estos."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Diseñar la experimentación, toma de datos y análisis de fenómenos a medio y largo plazo",
+     "texto": "Diseñar la experimentación, la toma de datos y el análisis de fenómenos biológicos y geológicos a medio y largo plazo de modo que permitan responder a preguntas concretas y contrastar una hipótesis planteada a través de mecanismos de autoevaluación que permitan al alumnado aprender de sus errores."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Plantear y realizar experimentos y toma de datos sobre fenómenos biológicos y geológicos",
+     "texto": "Plantear y realizar experimentos y toma de datos cuantitativos o cualitativos sobre fenómenos biológicos y geológicos utilizando los instrumentos, herramientas o técnicas adecuadas con corrección y valorando los riesgos que supone su uso."
+    },
+    {
+     "codigo": "3.4",
+     "resumen": "Interpretar los resultados de un proyecto de investigación con herramientas sencillas",
+     "texto": "Interpretar los resultados obtenidos en el proyecto de investigación utilizando métodos inductivos y deductivos, herramientas matemáticas y tecnológicas."
+    },
+    {
+     "codigo": "3.5",
+     "resumen": "Participar en un proyecto científico con una función concreta y estrategias cooperativas",
+     "texto": "Participar dentro de un proyecto científico asumiendo responsablemente una función concreta, aplicando estrategias cooperativas, utilizando espacios virtuales para buscar, almacenar y compartir material u organizar tareas, demostrando respeto hacia la diversidad, la igualdad de género, equidad y empatía, y favoreciendo la inclusión."
+    },
+    {
+     "codigo": "3.6",
+     "resumen": "Presentar información y conclusiones de la experimentación y la observación de campo con formato adecuado",
+     "texto": "Presentar la información y las conclusiones obtenidas mediante la experimentación y observación de campo utilizando el formato adecuado de textos, tablas, informes o gráficos principalmente en herramientas digitales."
+    },
+    {
+     "codigo": "3.7",
+     "resumen": "Normas de seguridad en trabajos de campo o laboratorio y riesgos que suponen",
+     "texto": "Conocer las normas de seguridad a la hora de realizar un trabajo científico de campo o de laboratorio valorando los riesgos que supone el trabajo al estudiar y experimentar fenómenos biológicos y geológicos."
+    },
+    {
+     "codigo": "3.8",
+     "resumen": "Reconocer la autonomía adquirida en el trabajo científico de laboratorio",
+     "texto": "Reconocer la autonomía adquirida al desarrollar el trabajo científico en el laboratorio estudiando y experimentando fenómenos biológicos y geológicos."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Resolver problemas o explicar procesos biológicos o geológicos con conocimientos aportados por el profesorado",
+     "texto": "Resolver problemas o dar explicación a procesos biológicos o geológicos utilizando los conocimientos, datos e informaciones aportadas por el profesorado, el razonamiento lógico, el pensamiento computacional o los recursos digitales, gestionando y utilizando su entorno personal digital de aprendizaje."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Analizar críticamente la solución a un problema biológico o geológico con información veraz",
+     "texto": "Analizar críticamente la solución a un problema sobre fenómenos biológicos y geológicos utilizando información veraz y la terminología científica adecuada, aplicando la metodología científica y aplicaciones informáticas sencillas."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Preservación de la biodiversidad y conservación del medio con fundamentos científicos",
+     "texto": "Relacionar con fundamentos científicos de las ciencias biológicas y de la Tierra valorando la preservación de la biodiversidad, la conservación del medio ambiente en base al marco normativo medioambiental a nivel nacional y europeo, con la protección de los seres vivos del entorno, el desarrollo sostenible y la calidad de vida."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Proponer y adoptar hábitos sostenibles analizando críticamente las actividades propias y ajenas",
+     "texto": "Proponer y adoptar hábitos sostenibles analizando de una manera crítica las actividades propias y ajenas y basándose en los propios razonamientos, conocimientos adquiridos e información veraz disponible dentro del ámbito científico."
+    },
+    {
+     "codigo": "5.3",
+     "resumen": "Proponer y adoptar hábitos saludables conociendo la anatomía humana",
+     "texto": "Proponer y adoptar hábitos saludables conociendo la anatomía del cuerpo humano, analizando los acciones propias y ajenas (alimentación, higiene, postura corporal, actividad física, relaciones interpersonales, descanso, exposición a las pantallas, manejo del estrés, seguridad en las prácticas sexuales, consumo de sustancias u otras actividades), con actitud crítica y basándose en fundamentos de la fisiología."
+    },
+    {
+     "codigo": "5.4",
+     "resumen": "Valorar la importancia de los trasplantes y la donación de órganos",
+     "texto": "Valorar la importancia de los trasplantes y donación de órganos tomando conciencia de la repercusión positiva que proporciona a otras personas."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Conocer y valorar el patrimonio natural geológico y paisajístico de Castilla y León",
+     "texto": "Conocer, valorar y disfrutar los diferentes recursos del patrimonio natural geológico y paisajístico que ofrece la comunidad de Castilla y León, analizando la fragilidad de los elementos que lo componen e identificando las actuaciones humanas negativas ejercidas sobres ellos."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Interpretar el paisaje: elementos, impacto ambiental y riesgos naturales",
+     "texto": "Interpretar el paisaje analizando sus elementos y reflexionando sobre el impacto ambiental y los riesgos naturales derivados de determinadas acciones humanas, siendo conscientes de la importancia de su conservación."
+    },
+    {
+     "codigo": "6.3",
+     "resumen": "Reflexionar sobre los riesgos naturales a partir de los elementos de un paisaje",
+     "texto": "Reflexionar sobre los riesgos naturales mediante el análisis de los elementos de un paisaje."
+    },
+    {
+     "codigo": "6.4",
+     "resumen": "Deducir y explicar la historia geológica de un relieve",
+     "texto": "Deducir y explicar la historia geológica de un relieve identificando sus elementos más relevantes y utilizando el razonamiento y los principios geológicos básicos."
+    },
+    {
+     "codigo": "6.5",
+     "resumen": "Analizar los elementos de un ecosistema (factores bióticos y abióticos)",
+     "texto": "Analizar los elementos de un ecosistema (factores bióticos y abióticos) utilizando conocimientos de la Biología y Ciencias de la Tierra y la terminología científica adecuada, estableciendo relaciones entre ellos para explicar la realidad natural y valorar los recursos biológicos y geológicos del entorno como parte esencial para el mantenimiento de la vida y como elemento cultural."
+    }
+   ]
+  }
+ ]
+}

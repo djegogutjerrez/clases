@@ -1,0 +1,144 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "ESO",
+ "curso": 4,
+ "materia": "Tecnología",
+ "fuente": {
+  "norma": "Decreto 39/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de ESO)",
+  "paginas": "49501-49503"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Idear y planificar soluciones tecnológicas emprendedoras que generen valor para la comunidad",
+     "texto": "Idear y planificar soluciones tecnológicas emprendedoras que generen un valor para la comunidad a partir de la observación y el análisis del entorno más cercano, estudiando sus necesidades, requisitos y posibilidades de mejora."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Aplicar estrategias colaborativas de gestión de proyectos con perspectiva interdisciplinar",
+     "texto": "Aplicar con iniciativa estrategias colaborativas de gestión de proyectos con una perspectiva interdisciplinar y siguiendo un proceso iterativo de validación, desde la fase de ideación hasta la resolución de problemas."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Gestionar el proyecto de forma creativa con técnicas colaborativas y métodos de evaluación",
+     "texto": "Abordar la gestión del proyecto de forma creativa, aplicando estrategias y técnicas colaborativas adecuadas, así como métodos de investigación en la ideación de soluciones lo más eficientes, accesibles e innovadoras posibles."
+    },
+    {
+     "codigo": "1.4",
+     "resumen": "Resolver circuitos de electrónica analógica y digital aportando soluciones propias",
+     "texto": "Aplicar las diversas estrategias de resolución de circuitos de electrónica analógica y digital, aportando soluciones propias a proyectos reales planteados."
+    },
+    {
+     "codigo": "1.5",
+     "resumen": "Funcionamiento de circuitos neumáticos básicos y su papel en los sistemas robóticos",
+     "texto": "Conocer el funcionamiento de circuitos neumáticos básicos y entender su misión dentro de los sistemas robóticos, realizando montajes físicos o simulados."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Analizar el diseño de un producto que responda a una necesidad: demanda, evolución y previsión",
+     "texto": "Analizar el diseño de un producto que dé respuesta a una necesidad planteada, evaluando su demanda, evolución y previsión de fin de ciclo de vida con un criterio ético, responsable e inclusivo."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Fabricar productos y soluciones tecnológicas con diseño asistido y técnicas manuales y mecánicas",
+     "texto": "Fabricar productos y soluciones tecnológicas, aplicando herramientas de diseño asistido, técnicas de elaboración manual, mecánica y digital y utilizando los materiales y recursos mecánicos, eléctricos, electrónicos y digitales adecuadas."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Detectar necesidades en escalas territoriales diversas, de lo global a lo local, con técnicas de ideación",
+     "texto": "Detectar necesidades en escalas territoriales diversas, desde lo global a lo local, aplicando técnicas de ideación siguiendo estrategias colaborativas o cooperativas de planteamiento de proyectos."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Intercambiar información y trabajar en equipo de forma asertiva con herramientas digitales",
+     "texto": "Intercambiar información y fomentar el trabajo en equipo de manera asertiva, empleando las herramientas digitales adecuadas junto con el vocabulario técnico, símbolos y esquemas de sistemas tecnológicos apropiados."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Presentar y difundir las propuestas o soluciones tecnológicas de manera efectiva",
+     "texto": "Presentar y difundir las propuestas o soluciones tecnológicas de manera efectiva, empleando la entonación, expresión, gestión del tiempo y adaptación adecuada del discurso, así como un lenguaje inclusivo y no sexista."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Difundir las producciones conforme a la normativa sobre simbología y derechos",
+     "texto": "Difundir las producciones de acuerdo con el conocimiento de la diferente normativa relacionada con la simbología empleada, la expresión gráfica y la forma de representación de las diferentes partes de un proyecto o solución tecnológica ideada."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Diseñar, construir, controlar o simular sistemas automáticos programables y robots",
+     "texto": "Diseñar, construir, controlar y/o simular sistemas automáticos programables y robots que sean capaces de realizar tareas de forma autónoma, aplicando conocimientos de mecánica, electrónica, neumática y componentes de los sistemas de control, sensórica, así como otros conocimientos interdisciplinares."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Integrar en las máquinas aplicaciones informáticas y tecnologías digitales emergentes de control y simulación",
+     "texto": "Integrar en las máquinas y sistemas tecnológicos aplicaciones informáticas y tecnologías digitales emergentes de control y simulación como Internet de las cosas (IoT), Big Data e Inteligencia Artificial con sentido crítico y ético."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Programar con ordenadores y móviles, usando espacios compartidos y discos virtuales",
+     "texto": "Programar a través de ordenadores y dispositivos móviles, utilizando también adecuadamente espacios compartidos y discos virtuales, realizando la tarea de modo colaborativo."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Resolver tareas con eficiencia mediante aplicaciones y herramientas digitales configuradas",
+     "texto": "Resolver tareas propuestas de manera eficiente, mediante el uso y configuración de diferentes aplicaciones y herramientas digitales, aplicando conocimientos interdisciplinares con autonomía."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Emplear la fabricación digital: software de edición e impresoras 3D",
+     "texto": "Emplear artefactos propios de la fabricación digital, gestionando el software de edición y utilizando con propiedad las impresoras 3D y cortadoras láser."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Uso responsable de la tecnología con criterios de sostenibilidad y accesibilidad",
+     "texto": "Hacer un uso responsable de la tecnología, mediante el análisis y aplicación de criterios de sostenibilidad y accesibilidad en la selección de materiales y en el diseño de estos, así como en los procesos de fabricación de productos tecnológicos, minimizando el impacto negativo en la sociedad y en el planeta."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Beneficios de la arquitectura bioclimática y el ecotransporte para el entorno",
+     "texto": "Analizar los beneficios que, en el cuidado del entorno, aportan la arquitectura bioclimática y el ecotransporte, valorando la contribución de las tecnologías al desarrollo sostenible."
+    },
+    {
+     "codigo": "6.3",
+     "resumen": "Beneficios de los Sistemas de Transporte Inteligente (STI) para el entorno",
+     "texto": "Analizar los beneficios que al cuidado del entorno aporta el diseño global de Sistemas de Transporte Inteligente (STI) para movilidad urbana e interurbana, con estrategias como el fomento del transporte eléctrico, valorando la contribución de las tecnologías al desarrollo sostenible."
+    },
+    {
+     "codigo": "6.4",
+     "resumen": "Repercusión y beneficios de los proyectos tecnológicos de carácter social",
+     "texto": "Identificar y valorar la repercusión y los beneficios del desarrollo de proyectos tecnológicos de carácter social poniendo en valor elementos como comunidades abiertas, acciones de voluntariado o proyectos de servicio a la comunidad."
+    }
+   ]
+  }
+ ]
+}

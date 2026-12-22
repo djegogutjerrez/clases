@@ -1,0 +1,120 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "ESO",
+ "curso": 0,
+ "materia": "Taller de Artes Escénicas",
+ "fuente": {
+  "norma": "Decreto 39/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de ESO)",
+  "paginas": "49463-49464"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Participar en proyectos de montaje escénico colaborando en la cohesión del equipo",
+     "texto": "Participar activamente en los distintos proyectos de creación de montajes escénicos colaborando en la cohesión del equipo y la rotación de funciones."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Colaborar en la recreación y realización de la idea teniendo en cuenta al público",
+     "texto": "Colaborar en la recreación y realización de la idea analizándola, reelaborándola, mostrándola y teniendo en cuenta el público."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Investigar sobre intérpretes, músicos y escenógrafos profesionales",
+     "texto": "Realizar pequeños trabajos de investigación sobre intérpretes profesionales, músicos y escenógrafos, analizando sus producciones."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Analizar puestas en escena de autores clásicos: argumento, tema y personajes",
+     "texto": "Analizar puestas en escena de autores clásicos trabajando el argumento, el tema, los personajes y la puesta en escena en general."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Técnicas de interpretación y estrategias de memorización, juegos, imitación e improvisación",
+     "texto": "Emplear técnicas de interpretación aplicando estrategias de memorización, juegos, imitación e improvisaciones."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Técnicas de control, distensión, expresión, caracterización y guionización",
+     "texto": "Desarrollar técnicas de control, distensión, expresión, caracterización y guionización aportando ideas propias y aceptando las de otros miembros del equipo."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Recrear propuestas escénicas con temas, argumentos y personajes",
+     "texto": "Recrear propuestas escénicas proponiendo temas, desarrollando argumentos y caracterizando personales."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Realizar guiones incluyendo las improvisaciones del equipo",
+     "texto": "Realizar guiones incluyendo las improvisaciones del equipo y configurando situaciones expresadas en distintos códigos de representación."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Plantear personajes, espacio y acción en función del argumento y el tema",
+     "texto": "Plantear personajes, espacio y acción en función del argumento y tema adecuándolos a la propuesta escénica."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Recrear y mejorar una propuesta escénica con el trabajo colectivo",
+     "texto": "Recrear una propuesta escénica y mejorarla con el trabajo colectivo adecuándola a las emociones e ideas que se quiere comunicar."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Investigar propuestas escénicas contenidas en textos o visualizadas",
+     "texto": "Realizar pequeños trabajos de investigación analizando propuestas escénicas contenidas en textos y/o visualizadas en un espectáculo."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Analizar propuestas escénicas de profesionales e interpretar sus mensajes",
+     "texto": "Analizar propuestas escénicas de profesionales interpretando los mensajes que transmiten."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "criterios": [
+    {
+     "codigo": "7.1",
+     "resumen": "Comentar propuestas escénicas actuales como receptor o receptora",
+     "texto": "Comentar distintas propuestas escénicas del momento y entorno analizándolas como receptor o receptora."
+    },
+    {
+     "codigo": "7.2",
+     "resumen": "Comparar propuestas escénicas del entorno sobre temas o argumentos similares",
+     "texto": "Comparar distintas propuestas escénicas del momento y entorno sobre similares temas o argumentos analizando los distintos códigos de representación."
+    }
+   ]
+  }
+ ],
+ "cursoNota": "El anexo no indica el curso: materia sin curso fijo en el anexo."
+}

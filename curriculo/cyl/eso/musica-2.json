@@ -1,0 +1,129 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "ESO",
+ "curso": 2,
+ "materia": "Música",
+ "fuente": {
+  "norma": "Decreto 39/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de ESO)",
+  "paginas": "49380-49382"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Conservación y transmisión del patrimonio musical y dancístico internacional, nacional y autonómico",
+     "texto": "Apreciar la importancia de la conservación y transmisión del patrimonio musical y dancístico internacional, nacional y autonómico, como requisitos fundamentales para su descubrimiento y conocimiento por las generaciones futuras, teniendo en cuenta su valor artístico y su contribución al enriquecimiento personal y social."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Rasgos estilísticos de músicas y danzas de distintas épocas, géneros y culturas",
+     "texto": "Identificar los principales rasgos estilísticos de músicas y danzas de distintas épocas, géneros, estilos y culturas, con actitudes de interés, apertura y respeto en la escucha o visionado de las mismas."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Funciones de las producciones musicales y dancísticas, con actitud abierta y respetuosa",
+     "texto": "Reconocer y explicar con actitud abierta y respetuosa las funciones desempeñadas por determinadas producciones musicales y dancísticas, relacionándolas con las principales características de su contexto histórico, social y cultural."
+    },
+    {
+     "codigo": "1.4",
+     "resumen": "Conexiones entre manifestaciones musicales y dancísticas de diferentes épocas y culturas",
+     "texto": "Establecer conexiones entre manifestaciones musicales y dancísticas de diferentes épocas y culturas, valorando su influencia sobre la música y la danza actuales."
+    },
+    {
+     "codigo": "1.5",
+     "resumen": "Parámetros del sonido y elementos básicos del lenguaje musical, con lenguaje técnico apropiado",
+     "texto": "Reconocer los parámetros del sonido y los elementos básicos del lenguaje musical, utilizando un lenguaje técnico apropiado, aplicándolos en la lectura o audición de pequeñas obras o fragmentos musicales."
+    },
+    {
+     "codigo": "1.6",
+     "resumen": "Representación gráfica de la música en actividades de lectura y análisis musical",
+     "texto": "Distinguir y utilizar de manera apropiada elementos de representación gráfica de la música, en actividades de lectura y análisis musical."
+    },
+    {
+     "codigo": "1.7",
+     "resumen": "Recursos y técnicas del lenguaje de la danza en representaciones dancísticas",
+     "texto": "Reconocer los principales recursos y técnicas del lenguaje de la Danza en el visionado de representaciones dancísticas."
+    },
+    {
+     "codigo": "1.8",
+     "resumen": "El concepto de textura en audiciones y lectura de partituras",
+     "texto": "Analizar y comprender el concepto de textura, reconociéndolo en actividades de audición y lectura de partituras."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Explorar técnicas musicales y dancísticas básicas mediante improvisaciones, con iniciativa y creatividad",
+     "texto": "Participar, con iniciativa y creatividad, en la exploración de técnicas musicales y dancísticas básicas, por medio de improvisaciones pautadas, individuales o grupales, en las que se empleen la voz, el cuerpo, instrumentos musicales o herramientas tecnológicas."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Expresar ideas, sentimientos y emociones en improvisaciones pautadas",
+     "texto": "Expresar ideas, sentimientos y emociones en actividades pautadas de improvisación, seleccionando las técnicas más adecuadas de entre las que conforman el repertorio personal de recursos."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Posibilidades expresivas de fuentes y objetos sonoros mediante práctica y experimentación",
+     "texto": "Explorar las posibilidades expresivas de distintas fuentes y objetos sonoros, partiendo de la práctica y la experimentación."
+    },
+    {
+     "codigo": "2.4",
+     "resumen": "Habilidades musicales básicas, individuales y grupales, y autoestima",
+     "texto": "Demostrar habilidades musicales básicas individuales y grupales, adquiriendo y fortaleciendo la autoestima y la conciencia global, a través de la interpretación."
+    },
+    {
+     "codigo": "2.5",
+     "resumen": "Interés y actitud crítica por la música actual, los musicales y los conciertos en vivo",
+     "texto": "Mostrar interés y actitud crítica por la música actual, los musicales, los conciertos en vivo y las nuevas propuestas musicales, valorando los elementos creativos e innovadores de los mismos."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Técnicas básicas de interpretación vocal, corporal o instrumental y memorización",
+     "texto": "Emplear técnicas básicas de interpretación vocal, corporal o instrumental, adecuadas al nivel, aplicando estrategias de memorización y valorando los ensayos como espacios de escucha y aprendizaje."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Interpretar con corrección piezas musicales y dancísticas sencillas, individuales y grupales",
+     "texto": "Interpretar con corrección piezas musicales y dancísticas sencillas, individuales y grupales, dentro y fuera del aula, gestionando de forma guiada la ansiedad y el miedo escénico, manteniendo la concentración y potenciando la relajación, el control de emociones y la seguridad en sí mismos."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Participar como intérprete en actuaciones, aceptando las normas de la interpretación en grupo",
+     "texto": "Participar como intérprete en actuaciones y manifestaciones musicales y escénicas, aceptando y cumpliendo las normas que rigen la interpretación en grupo y mostrando iniciativa en los procesos creativos e interpretativos."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Planificar y desarrollar propuestas artístico-musicales con creatividad, individuales o colaborativas",
+     "texto": "Planificar y desarrollar, con creatividad, propuestas artístico-musicales, adecuadas a su nivel, tanto individuales como colaborativas, empleando medios musicales y dancísticos, así como herramientas analógicas y digitales."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Participar en la planificación y ejecución de composiciones vocales, instrumentales, coreográficas y multidisciplinares",
+     "texto": "Participar activamente en la planificación y en la ejecución de composiciones vocales, instrumentales, coreográficas y multidisciplinares sencillas de forma individual y/o colaborativa, mostrando respeto a ideas, emociones y sentimientos del grupo, valorando las aportaciones del resto de integrantes del grupo y descubriendo oportunidades de desarrollo personal, social, académico y profesional."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Usar recursos digitales para el aprendizaje y la investigación del hecho musical",
+     "texto": "Utilizar de manera funcional los recursos digitales para el aprendizaje e investigación indagando sobre el hecho musical y mostrando interés por las herramientas digitales de la música."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "ESO",
+ "curso": 1,
+ "materia": "Conocimiento de las Matemáticas",
+ "fuente": {
+  "norma": "Decreto 39/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de ESO)",
+  "paginas": "48944-48945"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Interpretar problemas matemáticos y de la vida cotidiana: datos, relaciones y preguntas",
+     "texto": "Interpretar problemas matemáticos y de la vida cotidiana extrayendo los datos dados, estableciendo las relaciones entre ellos y comprendiendo las preguntas formuladas."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Aplicar herramientas y estrategias sencillas, como descomponer un problema en partes",
+     "texto": "Aplicar algunas herramientas sencillas y estrategias apropiadas como descomponer un problema en partes más simples que contribuyan a la resolución de problemas."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Obtener soluciones matemáticas con métodos sencillos",
+     "texto": "Obtener soluciones matemáticas de un problema por métodos sencillos movilizando los conocimientos necesarios."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Comprobar de forma guiada la corrección matemática de las soluciones",
+     "texto": "Comprobar, de forma guiada, la corrección matemática de las soluciones de un problema realizando los procesos necesarios."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Comprobar de forma guiada la validez de las soluciones y su coherencia en el contexto",
+     "texto": "Comprobar, de manera guiada, la validez de las soluciones de un problema y elaborar las respuestas comprobando su coherencia en el contexto planteado."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Identificar conexiones entre diferentes procesos matemáticos",
+     "texto": "Identificar conexiones entre diferentes procesos matemáticos aplicando conocimientos y experiencias."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Conectar el mundo real y las matemáticas con procesos de investigación (conjeturar, comprobar…)",
+     "texto": "Establecer conexiones entre el mundo real y las matemáticas usando los procesos inherentes a la investigación científica y matemática: medir, comunicar y clasificar."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Representar conceptos, procedimientos y resultados con diferentes herramientas",
+     "texto": "Representar conceptos, procedimientos, información y resultados matemáticos usando diferentes herramientas y formas de representación para visualizar ideas."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Usar representaciones que ayuden a buscar estrategias de resolución",
+     "texto": "Utilizar representaciones matemáticas que ayuden en la búsqueda de estrategias de resolución de una situación problematizada, usando material manipulativo si es necesario."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Reconocer las emociones propias y valorar el autoconcepto matemático",
+     "texto": "Reconocer las emociones propias, valorar el autoconcepto matemático como herramienta generando expectativas positivas ante nuevos retos."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Actitud positiva y perseverante; aceptar la crítica razonada",
+     "texto": "Mostrar una actitud positiva y perseverante, aceptando la crítica razonada ante situaciones de aprendizaje planteadas."
+    },
+    {
+     "codigo": "5.3",
+     "resumen": "Participar en las tareas del equipo aportando valor, con inclusión y escucha activa",
+     "texto": "Participar en las tareas que deban desarrollarse en equipo, aportando valor, favoreciendo la inclusión y la escucha activa."
+    }
+   ]
+  }
+ ]
+}

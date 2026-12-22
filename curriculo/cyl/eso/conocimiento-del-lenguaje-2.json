@@ -1,0 +1,119 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "ESO",
+ "curso": 2,
+ "materia": "Conocimiento del Lenguaje",
+ "fuente": {
+  "norma": "Decreto 39/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de ESO)",
+  "paginas": "48965-48966"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Comprender el sentido global, la información relevante, la finalidad y la estructura de textos orales, escritos y multimodales",
+     "texto": "Comprender y valorar el sentido global, la información relevante, la finalidad y la estructura de textos orales, escritos y multimodales analizando la interacción entre los diferentes códigos."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Reflexionar sobre la coherencia, cohesión y adecuación de los textos y proponer mejoras",
+     "texto": "Reflexionar sobre la coherencia, cohesión y adecuación de textos orales, escritos y multimodales, proponiendo mejoras en las propias producciones."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Producir textos orales y escritos de complejidad progresiva del ámbito académico y social",
+     "texto": "Producir textos orales y escritos de complejidad progresiva del ámbito académico/escolar y social, ateniéndose a las normas ortográficas y a la norma lingüística."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Estrategias de trabajo en grupo: colaboración, cortesía y respeto",
+     "texto": "Movilizar las estrategias de trabajo en grupo, favoreciendo el espíritu de colaboración, cortesía y respeto."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Valorar la participación en interacciones orales y escritas como forma de construir conocimiento",
+     "texto": "Valorar la participación activa en interacciones orales y escritas de diverso tipo, como forma de construir conocimiento, evaluando su calidad y eficacia."
+    },
+    {
+     "codigo": "2.4",
+     "resumen": "Valorar el trabajo en grupo y desarrollar estrategias de resolución de conflictos",
+     "texto": "Valorar el trabajo en grupo como forma de enriquecimiento personal, desarrollando estrategias de resolución de conflictos."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Evaluar con progresiva autonomía la fiabilidad de las fuentes de información",
+     "texto": "Evaluar, de manera progresivamente autónoma, la fiabilidad y pertinencia de las fuentes de obtención de información en diferentes soportes, adoptando una actitud crítica y selectiva."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Integrar la consulta de fuentes como herramienta de trabajo individual y en grupo",
+     "texto": "Integrar la consulta de fuentes de información como herramienta de trabajo, tanto individual como en grupo, seleccionando las más convenientes, basándose en su rigor y fiabilidad."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Configurar un itinerario lector propio con fragmentos o textos de distintos ámbitos",
+     "texto": "Configurar un itinerario lector propio, a partir de la lectura y disfrute de fragmentos o textos de diferentes ámbitos y estilos, partiendo de preselecciones."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Valorar la lectura como forma de construir conocimiento y fuente de placer",
+     "texto": "Valorar la lectura, incorporándola como forma de construir conocimiento y como fuente de placer y disfrute."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Producir textos variados de complejidad progresiva para distintas necesidades comunicativas",
+     "texto": "Producir textos variados de complejidad progresiva de diferentes ámbitos, que respondan a diferentes necesidades comunicativas, incorporando los conocimientos adquiridos respecto a las propiedades de coherencia, cohesión y adecuación."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Aplicar la reflexión metalingüística a las producciones propias orales y escritas",
+     "texto": "Aplicar la reflexión metalingüística a las producciones propias, tanto orales como escritas, propiciando una progresiva mejora de los textos."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Iniciarse en el metalenguaje para estudiar textos orales, escritos y multimodales",
+     "texto": "Iniciarse en el uso del metalenguaje, en el estudio de textos orales, escritos y multimodales, incorporando paulatinamente los términos que se van incorporando."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Usar la lengua de manera respetuosa, eliminando los usos discriminatorios",
+     "texto": "Utilizar la lengua, tanto oral como escrita, de manera respetuosa, detectando y eliminando los usos discriminatorios."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Valorar la interacción lingüística como estrategia de convivencia democrática y resolución de conflictos",
+     "texto": "Valorar la interacción lingüística como estrategia para favorecer la convivencia democrática y para solucionar conflictos, identificando los usos discriminatorios y socialmente nocivos."
+    }
+   ]
+  }
+ ]
+}

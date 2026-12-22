@@ -1,0 +1,109 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "ESO",
+ "curso": 3,
+ "materia": "Conocimiento del Lenguaje",
+ "fuente": {
+  "norma": "Decreto 39/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de ESO)",
+  "paginas": "48967-48969"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Comprender el sentido global, la estructura, la información relevante y la intención de textos orales y multimodales",
+     "texto": "Comprender el sentido global, la estructura, la información más relevante, en función de las necesidades comunicativas, y la intención del emisor en textos orales, escritos y multimodales sencillos de diferentes ámbitos, analizando la interacción entre los diferentes códigos."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Valorar la forma y el contenido de textos orales y multimodales con opinión propia",
+     "texto": "Valorar la forma y el contenido de textos orales y multimodales, adquiriendo una opinión propia y aumentando sus posibilidades de disfrute y ocio."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Producir textos orales, escritos y multimodales con distinto grado de planificación sobre temas de interés",
+     "texto": "Producir textos orales, escritos y multimodales, con diferente grado de planificación, sobre temas de interés personal y social, incorporando procedimientos para enriquecer los textos, atendiendo a aspectos discursivos, lingüísticos y de estilo, con precisión léxica y corrección ortográfica y gramatical, así como con fluidez, coherencia, cohesión y el registro adecuado, utilizando de manera eficaz recursos verbales y no verbales."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Participar en interacciones orales en equipo con escucha activa y cooperación",
+     "texto": "Participar de manera activa y adecuada en interacciones orales en el trabajo en equipo, propiciando la escucha activa y las estrategias de cooperación conversacional y cortesía lingüística."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Localizar y seleccionar información de diversas fuentes y reelaborarla en esquemas propios",
+     "texto": "Localizar y seleccionar información procedente de diversas fuentes, organizándola e integrándola en esquemas propios, reelaborándola y comunicándola desde un punto de vista personal y crítico, respetando los principios de propiedad intelectual."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Elaborar trabajos sencillos con progresiva autonomía en distintos soportes",
+     "texto": "Elaborar trabajos sencillos, de manera progresivamente autónoma, en diferentes soportes a partir de la información seleccionada, atendiendo a criterios de corrección lingüística y ortográfica."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Uso crítico, seguro, sostenible y saludable de las tecnologías digitales",
+     "texto": "Adoptar hábitos de uso crítico, seguro, sostenible y saludable de las tecnologías digitales en relación con la búsqueda y la comunicación de la información, seleccionando las fuentes de mayor fiabilidad."
+    },
+    {
+     "codigo": "3.4",
+     "resumen": "Estrategias para la resolución dialogada de conflictos en el ámbito personal, educativo y social",
+     "texto": "Utilizar estrategias para la resolución dialogada de los conflictos, tanto en el ámbito personal como educativo y social, atendiendo a principios éticos y democráticos."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Leer textos literarios de forma guiada y autónoma y crear textos con intención literaria",
+     "texto": "Leer, de manera guiada y autónoma, textos literarios adquiriendo estrategias adecuadas para crear y transmitir textos con intención literaria, a través de diferentes soportes."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Revisar los textos propios con progresiva autonomía y mejorar su comprensión y producción",
+     "texto": "Revisar los textos propios, de manera progresivamente autónoma, haciendo propuestas de mejora y adquiriendo destrezas de comprensión y producción de textos orales y escritos."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Elaborar generalizaciones sobre el funcionamiento de la lengua",
+     "texto": "Elaborar generalizaciones sobre algunos aspectos del funcionamiento de la lengua, a partir de la manipulación, comparación, análisis y transformación de enunciados, consultando de manera autónoma diccionarios, manuales y gramáticas."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Identificar y desterrar usos discriminatorios, abusos de poder y usos manipuladores del lenguaje",
+     "texto": "Identificar y desterrar los usos discriminatorios del lenguaje, los abusos de poder a través de la palabra y los usos manipuladores del lenguaje, reflexionando sobre el uso ético de los elementos lingüísticos, textuales y discursivos, así como de los elementos no verbales de la comunicación."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Resolución dialogada de conflictos en el ámbito personal, educativo y social",
+     "texto": "Utilizar estrategias para la resolución dialogada de los conflictos, tanto en el ámbito personal como educativo y social, aplicándolos en su contexto social."
+    }
+   ]
+  }
+ ]
+}

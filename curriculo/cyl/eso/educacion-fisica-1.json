@@ -1,0 +1,144 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "ESO",
+ "curso": 1,
+ "materia": "Educación Física",
+ "fuente": {
+  "norma": "Decreto 39/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de ESO)",
+  "paginas": "49062-49063"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Secuencias sencillas de actividad física para la salud, desde el nivel inicial",
+     "texto": "Establecer y ejecutar secuencias sencillas de actividad física orientadas al concepto integral de salud, al estilo de vida activo y al desarrollo de las capacidades físicas, a partir de una valoración del nivel inicial, respetando la propia realidad e identidad corporal."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Activación corporal y dosificación del esfuerzo con progresiva autonomía",
+     "texto": "Comenzar a incorporar con progresiva autonomía procesos de activación corporal y dosificación del esfuerzo, interiorizando las rutinas propias de una práctica motriz saludable y responsable, y aplicando mecanismos subjetivos sencillos de control de la intensidad de esos procesos."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Reconocer errores en alimentación, postura y respiración en la rutina diaria",
+     "texto": "Empezar a reconocer en sus rutinas diarias errores de aplicación de una alimentación saludable, una educación postural adecuada, y actividades de respiración, respetando sus características individuales."
+    },
+    {
+     "codigo": "1.4",
+     "resumen": "Hábitos saludables e higiene tras la práctica de actividad motriz",
+     "texto": "Empezar a incorporar hábitos saludables en su vida diaria, aplicando normas de higiene después de la práctica de actividades motrices."
+    },
+    {
+     "codigo": "1.5",
+     "resumen": "Prevención de lesiones y reconocimiento de situaciones de riesgo",
+     "texto": "Comenzar a adoptar de manera responsable y con progresiva autonomía medidas generales para la prevención de lesiones antes, durante y después de la práctica de actividad física, aprendiendo a reconocer situaciones de riesgo para actuar preventivamente."
+    },
+    {
+     "codigo": "1.6",
+     "resumen": "Protocolos ante accidentes y primeros auxilios básicos",
+     "texto": "Conocer los protocolos de intervención ante accidentes derivados de la práctica de actividad física, aplicando medidas básicas de primeros auxilios."
+    },
+    {
+     "codigo": "1.7",
+     "resumen": "Analizar prácticas y comportamientos nocivos para la salud y la convivencia",
+     "texto": "Analizar la incidencia que ciertas prácticas y comportamientos tienen en la salud y en la convivencia, evitando activamente la reproducción de aquellas que sean nocivas o perjudiciales para el individuo o el colectivo."
+    },
+    {
+     "codigo": "1.8",
+     "resumen": "Explorar recursos digitales de la actividad física: potencial y riesgos",
+     "texto": "Explorar diferentes recursos digitales reconociendo su potencial, así como los riesgos para su uso en el ámbito de la actividad física y el deporte."
+    },
+    {
+     "codigo": "1.9",
+     "resumen": "Usar las TIC para buscar, seleccionar y comunicar información y elaborar documentos",
+     "texto": "Utilizar las Tecnologías de la Información y la Comunicación en el proceso de aprendizaje, analizando, seleccionando y comunicando información relevante y elaborando documentos propios."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Proyectos motores individuales o cooperativos con autoevaluación y coevaluación",
+     "texto": "Desarrollar proyectos motores de carácter individual, cooperativo o colaborativo, estableciendo mecanismos para reconducir los procesos de trabajo, incluyendo estrategias de autoevaluación y coevaluación tanto del proceso como del resultado."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Tomar decisiones en situaciones motrices con poca incertidumbre (juegos y deportes)",
+     "texto": "Interpretar y actuar correctamente en contextos motrices variados, con una limitada incertidumbre, aplicando principios básicos de toma de decisiones en situaciones lúdicas, juegos modificados y actividades deportivas a partir de la anticipación, adecuándose a las demandas motrices, a la actuación del compañero o de la compañera y de la persona oponente (si la hubiera) y a la lógica interna en contextos reales o simulados de actuación, reflexionando sobre las soluciones y los resultados obtenidos."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Control y dominio corporal de forma eficiente y creativa",
+     "texto": "Evidenciar control y dominio corporal al emplear los componentes cualitativos y cuantitativos de la motricidad de manera eficiente y creativa, haciendo frente a las demandas de resolución de problemas en situaciones motrices con progresiva autonomía."
+    },
+    {
+     "codigo": "2.4",
+     "resumen": "Participar en situaciones motrices variadas con esfuerzo y superación",
+     "texto": "Participar en una gran variedad de situaciones motrices, de diferentes características, mostrando actitudes de esfuerzo y superación personal durante el proceso de ejecución de estas."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Practicar actividades motrices con deportividad, sin competitividad desmedida",
+     "texto": "Practicar una gran variedad de actividades motrices, evitando la competitividad desmedida y actuando con deportividad al asumir los roles de público, participante u otros."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Cooperar y colaborar en producciones motrices asumiendo roles",
+     "texto": "Cooperar y colaborar en la práctica de diferentes producciones motrices para alcanzar el logro individual y grupal, asumiendo distintos roles asignados y responsabilidades."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Habilidades sociales, diálogo y respeto a la diversidad; rechazo de estereotipos y violencia",
+     "texto": "Hacer uso con progresiva autonomía de habilidades sociales, comunicación en otras lenguas, diálogo en la resolución de conflictos y respeto ante la diversidad, ya sea de género, afectivo-sexual, de origen nacional, étnica, socioeconómica o de competencia motriz, mostrando una actitud crítica frente a los estereotipos, las actuaciones discriminatorias y cualquier tipo de violencia, haciendo respetar el propio cuerpo y el de los demás."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Juegos motores y manifestaciones expresivas de la cultura castellana y leonesa y otras",
+     "texto": "Gestionar la participación en juegos motores y otras manifestaciones artístico- expresivas vinculadas tanto a la cultura castellana y leonesa como a otras, favoreciendo su conservación."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Practicar modalidades deportivas evitando estereotipos de género o capacidad",
+     "texto": "Participar en diferentes actividades y modalidades deportivas según sus características y requerimientos, evitando los posibles estereotipos de género o capacidad o los comportamientos sexistas vinculados a dichas manifestaciones."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Crear y representar composiciones de expresión corporal",
+     "texto": "Participar activamente en la creación y representación de composiciones de expresión corporal individuales o colectivas con y sin base musical, utilizando intencionadamente y con progresiva autonomía el cuerpo como herramienta de expresión y comunicación a través de diversas técnicas expresivas."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Actividades físico-deportivas en la naturaleza de forma sostenible",
+     "texto": "Participar en actividades físico-deportivas en entornos naturales, terrestres o acuáticos, disfrutando del entorno de manera sostenible, minimizando el impacto ambiental que estas puedan producir."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Iniciarse en actividades en el medio natural y urbano con normas de seguridad",
+     "texto": "Iniciar la práctica de actividades físico-deportivas en el medio natural y urbano, aplicando normas de seguridad individuales y colectivas."
+    }
+   ]
+  }
+ ]
+}
