@@ -1,0 +1,104 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Primaria",
+ "curso": 1,
+ "materia": "Lengua Extranjera",
+ "fuente": {
+  "norma": "Decreto 38/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (áreas de Educación Primaria)",
+  "paginas": "48689-48690"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Reconocer palabras y expresiones habituales en textos orales y escritos muy breves",
+     "texto": "Reconocer palabras y expresiones habituales en textos orales y multimodales breves y sencillos sobre temas frecuentes y cotidianos de relevancia personal y próximos a su experiencia, expresados de forma comprensible, clara, sencilla y directa, y en lengua estándar a través de distintos soportes."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Aplicar estrategias adecuadas, de forma guiada, para comprender el sentido general y la información esencial",
+     "texto": "Reconocer de forma guiada estrategias básicas y elementales, apoyando la comprensión en situaciones comunicativas cotidianas y de relevancia para el alumnado con el fin de captar la idea global e identificar elementos específicos con ayuda de elementos lingüísticos y no lingüísticos del contexto y el cotexto."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Expresar oralmente frases cortas para hablar de sí mismo y de su entorno",
+     "texto": "Expresar oralmente frases cortas y sencillas, para hablar de sí mismo o de su entorno más inmediato, utilizando, de forma guiada, recursos verbales y no verbales básicos, recurriendo a modelos y estructuras previamente presentados y prestando atención al ritmo, la acentuación y la entonación."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Reconocer estrategias básicas para expresar mensajes breves",
+     "texto": "Reconocer, de forma guiada, estrategias básicas para expresar mensajes breves y sencillos adecuados a las intenciones comunicativas usando, con ayuda, recursos y apoyos físicos o digitales en función de las necesidades de cada momento."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Planificar y participar en situaciones interactivas breves y sencillas sobre temas cotidianos",
+     "texto": "Participar, de forma guiada, situaciones de interacción muy elementales sobre temas cotidianos, preparadas previamente, a través de diversos soportes, apoyándose en recursos tales como la repetición, el ritmo pausado o el lenguaje no verbal, y con actitud respetuosa."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Estrategias elementales para saludar, despedirse y mantener la comunicación",
+     "texto": "Utilizar, de forma guiada, estrategias elementales para saludar, despedirse y presentarse; expresar mensajes sencillos y breves; y formular y contestar preguntas básicas para la comunicación, respondiendo a las necesidades comunicativas que surjan en situaciones y contextos próximos a su entorno."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Interpretar y explicar de forma guiada información básica de textos breves",
+     "texto": "Interpretar, de forma guiada, información básica de conceptos, comunicaciones y textos breves y sencillos en situaciones en las que atender a la diversidad, mostrando empatía e interés por los interlocutores y por los problemas de entendimiento en su entorno inmediato, apoyándose en diversos recursos y soportes."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Comparar y contrastar similitudes y diferencias entre lenguas",
+     "texto": "Identificar similitudes y diferencias evidentes entre distintas lenguas, reconociendo, de forma guiada, aspectos elementales de su funcionamiento, respetando la diversidad cognitiva, social y cultural."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Estrategias para mejorar la comunicación y el aprendizaje de lenguas",
+     "texto": "Identificar, de forma guiada, conocimientos y estrategias de mejora de su capacidad de comunicar y de aprender la lengua extranjera, apoyándose en el grupo y en soportes analógicos y digitales."
+    },
+    {
+     "codigo": "5.3",
+     "resumen": "Registrar los progresos y dificultades de aprendizaje de manera guiada",
+     "texto": "Identificar, de manera guiada, los progresos y dificultades elementales en el proceso de aprendizaje de la lengua extranjera, iniciándose en actividades de autoevaluación y coevaluación, normalizando el error y valorándolo como una fuente de aprendizaje."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Mostrar interés por la comunicación intercultural",
+     "texto": "Mostrar interés por la comunicación intercultural, identificando, de forma guiada, los estereotipos más comunes, en situaciones cotidianas y habituales."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Aceptar y respetar la diversidad lingüística, cultural y artística de los países donde se habla la lengua",
+     "texto": "Reconocer la diversidad lingüística y cultural relacionada con la lengua extranjera, mostrando interés por conocer sus elementos culturales y lingüísticos elementales."
+    }
+   ]
+  }
+ ]
+}

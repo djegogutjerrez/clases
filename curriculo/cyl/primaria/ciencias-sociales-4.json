@@ -1,0 +1,154 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Primaria",
+ "curso": 4,
+ "materia": "Ciencias Sociales",
+ "fuente": {
+  "norma": "Decreto 38/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (áreas de Educación Primaria)",
+  "paginas": "48462-48464"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Buscar, analizar y organizar información sobre las sociedades y territorios con recursos digitales",
+     "texto": "Buscar y organizar información sobre las sociedades y territorios utilizando dispositivos y recursos digitales en entornos personales y/o virtuales de aprendizaje de acuerdo con las necesidades del contexto educativo de forma segura."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Reelaborar y crear contenidos digitales sobre las sociedades y territorios",
+     "texto": "Reelaborar y crear contenidos digitales sencillos sobre las sociedades y territorios, empleando aplicaciones y recursos digitales, comunicándose y trabajando de forma individual y en equipo."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Cooperar en el uso responsable de recursos digitales para indagar sobre las sociedades y territorios",
+     "texto": "Cooperar activamente en la utilización de recursos digitales de forma responsable y respetuosa, indagando sobre las sociedades y los territorios."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Formular preguntas y predicciones sobre el medio social y cultural con curiosidad y respeto",
+     "texto": "Formular preguntas y realizar predicciones razonadas, demostrando curiosidad y respeto por el medio social y cultural cercano."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Buscar y contrastar información de fuentes fiables para investigar el medio social y cultural",
+     "texto": "Buscar y seleccionar información de diferentes fuentes seguras y fiables, utilizándola en investigaciones relacionadas con el medio social y cultural y adquiriendo léxico científico básico."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Proponer respuestas a las preguntas sobre sociedades y territorios analizando la información",
+     "texto": "Proponer posibles respuestas a las preguntas planteadas sobre las sociedades y los territorios, a través de la interpretación de la información y los resultados obtenidos, comparándolos con las predicciones realizadas."
+    },
+    {
+     "codigo": "2.4",
+     "resumen": "Comunicar los resultados de las investigaciones sobre el medio social y cultural",
+     "texto": "Presentar los resultados de las investigaciones sobre el medio social y cultural, en diferentes formatos, utilizando lenguaje científico básico y explicando los pasos seguidos."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Características, organización y propiedades de los elementos del medio social y cultural",
+     "texto": "Identificar y analizar las características, la organización y las propiedades de los elementos o sistemas del medio social y cultural a través de la indagación y utilizando las herramientas y procesos adecuados y compartiendo e intercambiando la información obtenida."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Conexiones entre los elementos o sistemas del medio social y cultural",
+     "texto": "Identificar conexiones sencillas entre diferentes elementos o sistemas del medio social y cultural mostrando respeto y comprensión de las relaciones que se establecen."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Valorar y proteger el patrimonio cultural como bien común",
+     "texto": "Proteger el patrimonio cultural y valorarlo como un bien común, adoptando conductas respetuosas para su disfrute y proponiendo acciones para su conservación y mejora en favor de la sostenibilidad."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Estilos de vida sostenible: respeto, cuidados, corresponsabilidad y protección del entorno",
+     "texto": "Poner en práctica estilos de vida sostenible, reconociendo comportamientos respetuosos de cuidado, corresponsabilidad y protección de elementos y seres del planeta y uso sostenible de los recursos naturales, y expresando los cambios positivos y negativos causados en el medio por la acción humana desde los puntos de vista social, económico, cultural y tecnológico, y contribuyendo a una conciencia individual o colectiva."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Problemas ecosociales: causas, consecuencias y propuestas de actuación",
+     "texto": "Identificar y analizar de forma individual y/o cooperativa problemas ecosociales a partir del reconocimiento de las causas y consecuencias de la intervención humana en el entorno social, económico, cultural y tecnológico y proponiendo posibles soluciones."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Hechos del entorno social y cultural de la Edad Antigua: causalidad, simultaneidad y sucesión",
+     "texto": "Identificar hechos del entorno social y cultural de la Edad Antigua, empleando las nociones de causalidad, simultaneidad y sucesión."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Personas, grupos sociales y formas de vida de la Edad Antigua, con perspectiva de género",
+     "texto": "Conocer personas, grupos sociales relevantes y formas de vida de la sociedad de la Edad Antigua, incorporando la perspectiva de género, explorando diferentes fuentes y recursos."
+    },
+    {
+     "codigo": "5.3",
+     "resumen": "Elementos culturales de la Edad Antigua: museos, monumentos y exposiciones",
+     "texto": "Comprender y valorar con actitud crítica los elementos culturales de la Edad Antigua a partir del acercamiento experiencial o virtual a museos, monumentos arquitectónicos y/o exposiciones y/u otros espacios."
+    },
+    {
+     "codigo": "5.4",
+     "resumen": "Producciones artísticas creativas y colaborativas sobre la Edad Antigua",
+     "texto": "Elaborar producciones artísticas de forma creativa y colaborativa, relacionadas con la Edad Antigua usando técnicas plásticas, sonoras, visuales y audiovisuales."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Las migraciones: importancia demográfica, cultural y económica en la actualidad",
+     "texto": "Analizar y comprender la importancia demográfica, cultural y económica de las migraciones en la actualidad, valorando con respeto y empatía el aporte de la diversidad cultural al bienestar individual y colectivo."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Igualdad de género y conductas no sexistas: analizar modelos de nuestra sociedad",
+     "texto": "Valorar positivamente las acciones que fomentan la igualdad de género y las conductas no sexistas reconociendo modelos positivos a lo largo de la historia y poniéndolas en práctica en su actividad diaria."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "criterios": [
+    {
+     "codigo": "7.1",
+     "resumen": "Actividades en la comunidad escolar: responsabilidades y acuerdos dialogados",
+     "texto": "Realizar y promover actividades en el contexto de la comunidad escolar, asumiendo responsabilidades y estableciendo acuerdos de forma dialogada y democrática y empleando un lenguaje inclusivo y no violento."
+    },
+    {
+     "codigo": "7.2",
+     "resumen": "Principales órganos de gobierno y funciones de las administraciones y servicios públicos",
+     "texto": "Conocer los principales órganos de gobierno y funciones de diversas administraciones y servicios públicos, valorando la importancia de su gestión para la seguridad integral ciudadana y la participación democrática."
+    },
+    {
+     "codigo": "7.3",
+     "resumen": "Normas básicas de convivencia en el uso de los espacios públicos",
+     "texto": "Interiorizar normas básicas para la convivencia en el uso de los espacios públicos como peatones o como usuarios de los medios de locomoción, identificando las señales de tráfico y tomando conciencia de la importancia de una movilidad segura, saludable y sostenible tanto para las personas como para el planeta."
+    }
+   ]
+  }
+ ]
+}

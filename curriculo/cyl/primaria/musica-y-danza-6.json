@@ -1,0 +1,124 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Primaria",
+ "curso": 6,
+ "materia": "Música y Danza",
+ "fuente": {
+  "norma": "Decreto 38/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (áreas de Educación Primaria)",
+  "paginas": "48552-48555"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Distinguir, comparar y valorar propuestas musicales, corporales, escénicas y performativas de distintos géneros, estilos y épocas",
+     "texto": "Distinguir, comparar y valorar propuestas musicales, de lenguaje corporal, escénico y/o performativo de diferentes géneros, estilos, estéticas, épocas y culturas, a través de la búsqueda, la recepción activa en diferentes contextos y/o la interpretación, mostrando curiosidad, placer y apertura por el descubrimiento de lo nuevo y respeto por las mismas."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Describir y debatir sobre manifestaciones musicales, corporales, escénicas y performativas",
+     "texto": "Describir y debatir acerca de las manifestaciones musicales, de lenguaje corporal, escénico y/o performativo, explorando y analizando sus características con actitud abierta e interés, estableciendo relaciones entre ellas, valorando positivamente y respetando la diversidad que las genera."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Utilizar el vocabulario específico del lenguaje musical, corporal, escénico y performativo",
+     "texto": "Utilizar el vocabulario específico del lenguaje musical, corporal, escénico y performativo, en diversos contextos de recepción, análisis, creación e interpretación planteados en el aula, expresando opiniones y valoraciones de manera fundamentada, con una actitud abierta y respetuosa hacia las manifestaciones artísticas."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Estrategias de búsqueda de información sobre manifestaciones musicales, corporales, escénicas y performativas",
+     "texto": "Seleccionar y aplicar estrategias para la búsqueda de información sobre manifestaciones musicales, de lenguaje corporal, escénico y/o performativo, a través de diversos canales y medios de acceso, tanto de forma individual como cooperativa, disfrutando tanto en las tareas de búsqueda como de las manifestaciones encontradas, reflexionando y valorando la información obtenida, mostrando interés, aprecio y respeto por las mismas."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Comparar y comunicar el significado, los elementos y la intención de distintas manifestaciones",
+     "texto": "Comparar y comunicar el significado, los elementos característicos y la intencionalidad de distintas manifestaciones musicales, de lenguaje corporal, escénico y/o performativo que forman parte del patrimonio cultural y artístico, analizando los canales, medios y técnicas vinculados a ellas, así como sus diferencias y similitudes, entendiendo su valor y desarrollando criterios de valoración propios, con actitud abierta y respetuosa."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Valorar y comunicar las sensaciones y emociones que producen las manifestaciones artísticas",
+     "texto": "Valorar y comunicar las sensaciones y emociones producidas por diferentes manifestaciones musicales, de lenguaje corporal, escénico y/o performativo, desde la recepción activa, a partir de su análisis, comprensión y disfrute, mostrando respeto por las emociones compartidas por los compañeros, reconociendo progresivamente el papel que desempeñan en el desarrollo personal y social."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Producir obras propias de carácter musical, corporal, escénico y performativo, individuales y en grupo",
+     "texto": "Producir obras propias básicas de carácter musical, de lenguaje corporal, escénico y/o performativo, de forma individual y en grupo, utilizando las posibilidades expresivas de la voz, el cuerpo, los instrumentos musicales y los medios digitales básicos, mostrando control y confianza en las capacidades creativas propias y desarrollando una visión crítica y empática de las posibilidades comunicativas y expresivas."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Expresar con creatividad ideas, sentimientos y emociones mediante la interpretación y la creación",
+     "texto": "Expresar con creatividad y de forma autónoma, ideas, sentimientos y emociones a través de la interpretación de diversas manifestaciones musicales, de lenguaje corporal, escénico y/o performativo, utilizando los diferentes lenguajes artísticos, por medio de la voz, el cuerpo, los instrumentos musicales y otros materiales, mostrando confianza en las propias capacidades y perfeccionando la ejecución."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Interpretar de forma individual o grupal manifestaciones musicales, corporales y escénicas",
+     "texto": "Interpretar de manera individual o grupal diversas manifestaciones musicales, de lenguaje corporal, escénico y/o performativo utilizando la voz, el cuerpo, los instrumentos musicales u otros materiales desarrollando una actitud cooperativa, de escucha, compromiso y coordinación con el grupo."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Planificar y diseñar producciones colectivas con interés y respeto",
+     "texto": "Planificar y diseñar producciones musicales, de lenguaje corporal, escénico y/o performativo colectivas, trabajando de forma cooperativa en la consecución de un resultado final, poniendo en valor el proceso, asumiendo diferentes funciones, desde la igualdad y el respeto a la diversidad y desarrollando el espíritu emprendedor."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Participar activamente en el proceso cooperativo de elaboración de producciones artísticas",
+     "texto": "Participar activamente en el proceso cooperativo de elaboración de producciones musicales, de lenguaje corporal, escénico y/o performativo, de forma creativa, respetuosa y comprometida, utilizando elementos de los diferentes lenguajes y técnicas artísticas, disfrutando tanto del proceso de elaboración como del resultado final, respetando la propia labor y la de los compañeros."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Compartir los proyectos creativos con recursos y soportes diversos",
+     "texto": "Compartir los proyectos creativos musicales, de lenguaje corporal, escénico y/o performativo o experiencias creativas e interpretativas, empleando diferentes estrategias comunicativas y a través de diversos medios, explicando el proceso y el resultado final obtenido, y respetando y valorando las experiencias y opiniones propias y de los demás."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Usos y propiedades de la voz y su cuidado como instrumento y medio de expresión",
+     "texto": "Comprender e identificar los diversos usos y propiedades de la voz, así como la importancia de su cuidado como instrumento y recurso expresivo y comunicativo, poniendo en práctica conocimientos de técnica vocal, de forma hablada y cantada, y adoptando en su vida cotidiana hábitos saludables para un cuidado adecuado de la misma."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Estado del propio cuerpo y posibilidades motrices: control del equilibrio y la coordinación",
+     "texto": "Observar, identificar y reconocer el estado del propio cuerpo y las posibilidades motrices, controlando el equilibrio, la coordinación y la alineación, a través de la práctica de ejercicios coreográficos, individuales y en grupo, sencillos y dirigidos, correspondientes a diferentes estilos de danza."
+    },
+    {
+     "codigo": "5.3",
+     "resumen": "Técnicas de respiración como función principal de la voz y del movimiento",
+     "texto": "Manejar correctamente diferentes técnicas de respiración, reconociéndola como una de las funciones principales del organismo y como mecanismo para el correcto uso de la voz, a través de ejercicios de interpretación vocal, instrumental y corporal, mostrando control sobre la misma, relajación y una correcta gestión de las emociones."
+    },
+    {
+     "codigo": "5.4",
+     "resumen": "Relajación del cuerpo en la interpretación vocal, instrumental y de movimiento",
+     "texto": "Evidenciar la relajación del cuerpo en la interpretación vocal, instrumental y de movimiento a través del control de la respiración adquirida mediante diferentes técnicas."
+    },
+    {
+     "codigo": "5.5",
+     "resumen": "Reconocer y analizar los estados anímicos y su expresión a través de herramientas artísticas",
+     "texto": "Reconocer y analizar los estados anímicos y su expresión a través de herramientas artísticas buscando la adecuación de la emoción con las técnicas vocales, instrumentales y de movimiento y consiguiendo la creación y la interpretación artística."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Primaria",
+ "curso": 6,
+ "materia": "Educación Física",
+ "fuente": {
+  "norma": "Decreto 38/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (áreas de Educación Primaria)",
+  "paginas": "48610-48612"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Efectos beneficiosos de la actividad física sobre la salud física y mental",
+     "texto": "Reconocer e interiorizar los efectos beneficiosos a nivel físico, mental y social de la actividad física como paso previo para su integración en la vida diaria llevando a cabo conductas responsables sobre la salud y el bienestar referidas a la higiene, la alimentación y los hábitos posturales."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Activación corporal, dosificación del esfuerzo, relajación e higiene en la práctica",
+     "texto": "Integrar los procesos de activación corporal, dosificación del esfuerzo, relajación e higiene en la práctica de actividades motrices, interiorizando las rutinas propias de una práctica motriz saludable y responsable."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Medidas de seguridad antes, durante y después de la práctica",
+     "texto": "Adoptar medidas de seguridad antes, durante y después de la práctica de actividad física, reconociendo los contextos de riesgo y actuando con precaución ante ellos."
+    },
+    {
+     "codigo": "1.4",
+     "resumen": "Observar conductas inapropiadas en el ámbito corporal y deportivo que afectan a la convivencia",
+     "texto": "Identificar y abordar conductas vinculadas al ámbito corporal, la actividad física y el deporte, que afectan negativamente a la convivencia, adoptando posturas de rechazo a la violencia, a la discriminación y a los estereotipos de género y evitando activamente su reproducción."
+    },
+    {
+     "codigo": "1.5",
+     "resumen": "Observar conductas inapropiadas en el ámbito corporal y deportivo que resultan perjudiciales",
+     "texto": "Identificar y abordar conductas vinculadas al ámbito corporal, la actividad física y el deporte, que resultan perjudiciales para la salud propia o colectiva, adoptando posturas de rechazo hacia las mismas y evitando activamente su reproducción."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Elaborar proyectos motores definiendo metas, secuenciando acciones y evaluando el resultado",
+     "texto": "Desarrollar proyectos motores de carácter individual, cooperativo o colaborativo, definiendo metas, secuenciando acciones, introduciendo cambios, si es preciso, durante el proceso y generando producciones motrices de calidad, valorando el grado de ajuste al proceso seguido y al resultado obtenido."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Resolver, analizar y valorar la propia actuación en juegos y deportes",
+     "texto": "Aplicar principios básicos de toma de decisiones en situaciones lúdicas, juegos modificados, deportes alternativos y actividades deportivas a partir de la anticipación, ajustándolos a las demandas derivadas de los objetivos motores y a la lógica interna de situaciones individuales, de cooperación, de oposición y de colaboración-oposición, en contextos reales o simulados de actuación, reflexionando sobre las soluciones obtenidas."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Mejorar el control y dominio corporal con los componentes cualitativos y cuantitativos de la motricidad",
+     "texto": "Adquirir un progresivo control y dominio corporal, empleando los componentes cualitativos y cuantitativos de la motricidad de manera eficiente y creativa, y haciendo frente a las demandas de resolución de problemas en situaciones motrices transferibles a su espacio vivencial."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Actividades motrices con autorregulación, predisposición, esfuerzo y perseverancia",
+     "texto": "Participar en actividades motrices, desde la autorregulación de su actuación, con predisposición, esfuerzo, perseverancia y mentalidad de crecimiento, controlando la impulsividad, gestionando las emociones y expresándolas de forma asertiva."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Respetar las normas consensuadas y las reglas de juego, con deportividad y juego limpio",
+     "texto": "Respetar las normas consensuadas, así como las reglas de juego, y actuar desde los parámetros de la deportividad y el juego limpio, reconociendo las actuaciones de compañeros y rivales."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Habilidades sociales y diálogo en la resolución de conflictos en las prácticas motrices",
+     "texto": "Convivir mostrando en el contexto de las prácticas motrices habilidades sociales, diálogo en la resolución de conflictos y respeto a la diversidad, ya sea de género, afectivo-sexual, de origen nacional, étnica, socio-económica o de competencia motriz, así como una actitud crítica y un compromiso activo frente a los estereotipos, las actuaciones discriminatorias y la violencia, haciendo especial hincapié en el fenómeno de la igualdad de género."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Participar en juegos motores y manifestaciones artístico-expresivas de la cultura tradicional",
+     "texto": "Participar activamente en juegos motores y otras manifestaciones artístico- expresivas con arraigo en la cultura propia, tradicional o actual castellano leonesa, así como otros procedentes de diversas culturas y distintas épocas, reconociendo y transmitiendo su valor cultural y su potencial como espacio generador de interacciones constructivas entre personas con orígenes diferentes y entendiendo las ventajas de su conservación."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Valorar el deporte como fenómeno cultural y analizar estereotipos de género o capacidad",
+     "texto": "Valorar el deporte como fenómeno cultural analizando críticamente los estereotipos de género o capacidad y los comportamientos sexistas que a veces suceden en su contexto, rechazándolos y adoptando actitudes que eviten su reproducción en el futuro."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Reproducir y crear composiciones corporales, con o sin soporte musical, comunicando sensaciones",
+     "texto": "Reproducir y crear composiciones con o sin soporte musical y comunicar diferentes sensaciones, emociones e ideas, de forma estética y creativa, desde el uso de los recursos rítmicos y expresivos de la motricidad."
+    },
+    {
+     "codigo": "4.4",
+     "resumen": "Valorar, aceptar y respetar la propia realidad corporal y la de los demás",
+     "texto": "Valorar, respetar y construir la propia realidad corporal y la de los demás, mostrando una actitud reflexiva y crítica."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Adaptar las acciones motrices a la incertidumbre del medio natural y urbano",
+     "texto": "Adaptar las acciones motrices a la incertidumbre propia del medio natural y urbano en contextos terrestres o acuáticos de forma eficiente y segura, valorando sus posibilidades para la práctica de actividad física y actuando desde una perspectiva ecosostenible del entorno y comunitaria."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Respeto hacia el entorno y el medio natural en juegos y actividades al aire libre",
+     "texto": "Desarrollar capacidades de respeto hacia el entorno y el medio natural en los juegos y actividades al aire libre, identificando y experimentando acciones concretas para su preservación."
+    },
+    {
+     "codigo": "5.3",
+     "resumen": "Crear soluciones para situaciones motrices con diversidad de estímulos y condicionantes espacio-temporales",
+     "texto": "Crear soluciones para situaciones motrices con diversidad de estímulos y condicionantes espacio-temporales, seleccionando y combinando las habilidades motrices básicas y adaptándolas a las condiciones establecidas de forma eficaz."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Buscar, seleccionar y contrastar información sobre la motricidad de distintas fuentes",
+     "texto": "Buscar, seleccionar y, contrastar información relacionada con la motricidad, a partir de distintas fuentes fiables y seguras, utilizándola mediante adaptaciones creativas propias del área, citando las fuentes consultadas, adquiriendo el léxico básico y reflexionando sobre la transmisión de bulos."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Usar dispositivos digitales como apoyo al área con hábitos de uso seguro y responsable",
+     "texto": "Utilizar dispositivos digitales como recurso de apoyo al área, adoptando hábitos de uso seguro, responsable, crítico, sostenible, eficiente y saludable."
+    },
+    {
+     "codigo": "6.3",
+     "resumen": "Compartir los resultados de investigaciones o proyectos vinculados a la actividad física",
+     "texto": "Compartir los resultados de investigaciones o proyectos individuales y grupales vinculados a la actividad físico-deportiva, explicando y valorando el proceso llevado a cabo, empleando diferentes estrategias comunicativas y a través de diferentes formatos y medios."
+    }
+   ]
+  }
+ ]
+}

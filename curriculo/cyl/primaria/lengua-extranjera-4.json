@@ -1,0 +1,119 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Primaria",
+ "curso": 4,
+ "materia": "Lengua Extranjera",
+ "fuente": {
+  "norma": "Decreto 38/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (áreas de Educación Primaria)",
+  "paginas": "48705-48707"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Reconocer e interpretar el sentido global y la información esencial de textos orales, escritos y multimodales breves",
+     "texto": "Reconocer e interpretar el sentido global y la información esencial, así como palabras y frases previamente indicadas, en textos orales, escritos y multimodales, breves y sencillos sobre temas frecuentes y cotidianos de relevancia personal y próximos a su experiencia, así como de textos de ficción adecuados al nivel de desarrollo del alumnado, expresados de forma comprensible, clara y en lengua estándar a través de distintos soportes."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Aplicar estrategias adecuadas, de forma guiada, para comprender el sentido general y la información esencial",
+     "texto": "Seleccionar y aplicar, de forma guiada, estrategias adecuadas en situaciones comunicativas cotidianas y de relevancia para el alumnado, captando el sentido global y procesando informaciones explícitas en textos orales, escritos y multimodales breves y sencillos sobre temas familiares."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Expresar oralmente textos breves y sencillos sobre asuntos cotidianos",
+     "texto": "Expresar oralmente frases cortas y textos breves y sencillos con información básica sobre asuntos cotidianos y de relevancia para el alumnado, utilizando, de forma guiada, recursos verbales y no verbales, prestando atención al ritmo, la acentuación y la entonación."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Organizar y redactar textos breves y sencillos",
+     "texto": "Redactar textos muy breves y sencillos, con adecuación a la situación comunicativa propuesta, a partir de modelos y a través de herramientas analógicas y digitales, usando estructuras y léxico elemental sobre asuntos cotidianos y de relevancia personal para el alumnado."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Aplicar de forma guiada estrategias para preparar y producir textos",
+     "texto": "Seleccionar, organizar y aplicar, de forma guiada, estrategias para expresar mensajes breves y sencillos adecuados a las intenciones comunicativas, usando, con ayuda, recursos y apoyos físicos o digitales en función de las necesidades de cada momento."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Planificar y participar en situaciones interactivas breves y sencillas sobre temas cotidianos",
+     "texto": "Participar en situaciones interactivas breves y sencillas sobre temas cotidianos, de relevancia personal y próximos a su experiencia, preparadas previamente, a través de diversos soportes, apoyándose en recursos tales como la repetición, el ritmo pausado o el lenguaje no verbal, y mostrando empatía y respeto por la cortesía lingüística y la etiqueta digital."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Estrategias elementales para saludar, despedirse y mantener la comunicación",
+     "texto": "Seleccionar y utilizar, de forma guiada, estrategias elementales para saludar, despedirse y presentarse; expresar mensajes breves; y formular y contestar preguntas sencillas, respondiendo a las necesidades comunicativas que surjan en distintas situaciones y contextos."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Inferir y explicar textos y comunicaciones breves y sencillas, de forma guiada",
+     "texto": "Interpretar y explicar textos, conceptos y comunicaciones breves y sencillas, de forma guiada, en situaciones en las que atender a la diversidad, mostrando empatía e interés por los interlocutores y por los problemas de entendimiento en su entorno más próximo, apoyándose en diversos recursos y soportes."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Estrategias básicas que ayuden a crear puentes y faciliten la comunicación",
+     "texto": "Seleccionar y aplicar, de forma guiada, estrategias elementales que ayuden a crear puentes y faciliten la comprensión y expresión de información y la comunicación, usando, con ayuda, recursos y apoyos físicos o digitales en función de las necesidades de cada momento."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Comparar y contrastar similitudes y diferencias entre lenguas",
+     "texto": "Comparar y contrastar las similitudes y diferencias entre distintas lenguas reflexionando, de forma guiada, sobre aspectos básicos de su funcionamiento, respetando la diversidad cognitiva, social y cultural."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Estrategias para mejorar la comunicación y el aprendizaje de lenguas",
+     "texto": "Utilizar y diferenciar, de forma guiada, los conocimientos y estrategias de mejora de su capacidad de comunicar y de aprender la lengua extranjera, apoyándose en el grupo y en soportes analógicos y digitales."
+    },
+    {
+     "codigo": "5.3",
+     "resumen": "Registrar los progresos y dificultades de aprendizaje de manera guiada",
+     "texto": "Registrar y aplicar, de manera guiada, los progresos y dificultades elementales en el proceso de aprendizaje de la lengua extranjera, reconociendo los aspectos que ayudan a mejorar y participando en actividades de autoevaluación y coevaluación, como las propuestas en el Portfolio Europeo de las Lenguas (PEL) normalizando el error y valorándolo como una fuente de aprendizaje."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Actuar con respeto en situaciones interculturales",
+     "texto": "Actuar con respeto en situaciones interculturales, identificando y comparando semejanzas y diferencias elementales entre lenguas y culturas, y mostrando rechazo frente a discriminaciones, prejuicios y estereotipos de cualquier tipo en contextos comunicativos cotidianos y habituales."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Aceptar y respetar la diversidad lingüística, cultural y artística de los países donde se habla la lengua",
+     "texto": "Reconocer y apreciar la diversidad lingüística, cultural y artística propia de países donde se habla la lengua extranjera como fuente de aprendizaje y enriquecimiento personal, mostrando interés por comprender elementos culturales y lingüísticos elementales y habituales que fomenten la convivencia pacífica y el respeto por los demás."
+    },
+    {
+     "codigo": "6.3",
+     "resumen": "Estrategias para entender y apreciar la diversidad lingüística y cultural",
+     "texto": "Seleccionar y aplicar, de forma guiada, estrategias básicas para entender y apreciar los aspectos más relevantes de la diversidad lingüística, cultural y artística, aceptando y respetando su valor y mostrando una actitud de apertura."
+    }
+   ]
+  }
+ ]
+}

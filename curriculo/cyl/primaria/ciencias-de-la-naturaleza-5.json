@@ -1,0 +1,144 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Primaria",
+ "curso": 5,
+ "materia": "Ciencias de la Naturaleza",
+ "fuente": {
+  "norma": "Decreto 38/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (áreas de Educación Primaria)",
+  "paginas": "48419-48421"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Buscar y organizar información del medio natural con dispositivos y recursos digitales",
+     "texto": "Buscar, analizar y organizar información sobre el medio natural utilizando recursos digitales de acuerdo con las necesidades del contexto educativo, en entornos personales y/o virtuales de aprendizaje, de forma segura y eficiente."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Reelaborar y crear contenidos digitales sobre el medio natural",
+     "texto": "Reelaborar y crear contenidos digitales sencillos sobre el medio natural a través de aplicaciones y recursos digitales, comunicándose y trabajando de forma individual, en equipo y/o en red."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Cooperar en el uso responsable de recursos digitales para indagar sobre el medio natural",
+     "texto": "Cooperar y colaborar activamente en la utilización de recursos digitales de forma responsable, respetuosa y cívica, indagando sobre el medio natural."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Formular preguntas y predicciones sobre el medio natural con curiosidad y respeto",
+     "texto": "Formular preguntas y realizar predicciones razonadas sobre el medio natural, mostrando y manteniendo curiosidad, respeto y sentido crítico."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Buscar y contrastar información de fuentes fiables para investigar el medio natural",
+     "texto": "Buscar, seleccionar y contrastar información, de diferentes fuentes seguras y fiables, utilizándola en investigaciones relacionadas con el medio natural y adquiriendo léxico científico básico."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Realizar experimentos con técnicas de indagación y uso seguro de instrumentos",
+     "texto": "Diseñar y realizar experimentos guiados, cuando la investigación lo requiera, utilizando diferentes técnicas de indagación y modelos, empleando de forma segura los instrumentos y dispositivos, realizando observaciones, y mediciones precisas y registrándolas correctamente."
+    },
+    {
+     "codigo": "2.4",
+     "resumen": "Proponer respuestas a las preguntas comparando la información y los resultados obtenidos",
+     "texto": "Proponer posibles respuestas a las preguntas planteadas sobre el medio natural, a través del análisis y la interpretación de la información y los resultados obtenidos, comparándolos con las predicciones realizadas."
+    },
+    {
+     "codigo": "2.5",
+     "resumen": "Comunicar los resultados de las investigaciones explicando los pasos seguidos",
+     "texto": "Comunicar los resultados de las investigaciones sobre el medio natural, en diferentes formatos, adaptando el mensaje a la audiencia a la que va dirigido, utilizando el lenguaje científico y explicando los pasos seguidos."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Desarrollar en equipo un producto final que dé solución a un problema de diseño",
+     "texto": "Desarrollar en equipo un producto final sencillo que dé solución a un problema de diseño, probando diferentes prototipos o soluciones y utilizando de forma segura las herramientas, técnicas y materiales adecuados."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Presentar el producto final de los proyectos de diseño explicando los pasos seguidos",
+     "texto": "Comunicar el diseño de un producto final, adaptando el mensaje y el formato a la audiencia, explicando los pasos seguidos, justificando por qué ese prototipo o solución digital cumple con los requisitos del proyecto."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Resolver problemas sencillos de programación con pensamiento computacional",
+     "texto": "Proponer posibles soluciones a los problemas planteados de acuerdo con técnicas sencillas de pensamiento computacional, mediante estrategias básicas de gestión de proyectos cooperativos, teniendo en cuenta los recursos necesarios y estableciendo criterios concretos para evaluar el proyecto."
+    },
+    {
+     "codigo": "3.4",
+     "resumen": "Identificar problemas de diseño que se resuelvan con un prototipo o solución digital",
+     "texto": "Identificar problemas de diseño que se resuelvan con la creación de un prototipo o solución digital, reconociendo necesidades del entorno y proponiendo posibles objetivos."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Actitudes que fomenten el bienestar emocional y social: gestionar las emociones propias y respetar las ajenas",
+     "texto": "Desarrollar actitudes que fomenten el bienestar emocional y social gestionando las emociones propias y respetando las de los demás, desarrollando habilidades intra e interpersonales, fomentando relaciones afectivas saludables y analizando los usos de la tecnología y la gestión del tiempo libre."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Estilos de vida saludables: alimentación, higiene, ejercicio y descanso",
+     "texto": "Adoptar estilos de vida saludables valorando la importancia de una alimentación variada, equilibrada y sostenible, el ejercicio físico, el contacto con la naturaleza, el descanso, la higiene, la prevención de enfermedades y el uso adecuado de nuevas tecnologías."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Cambios físicos, emocionales y sociales de la pubertad y la adolescencia",
+     "texto": "Reconocer de forma positiva los cambios físicos, emocionales y sociales que conlleva la pubertad y la adolescencia, tanto en uno mismo como en los demás, mostrando respeto y desarrollando la personalidad y la autoconfianza."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Características, organización y propiedades de los elementos o sistemas del medio natural",
+     "texto": "Identificar y analizar críticamente las características, la organización y las propiedades de los elementos o sistemas del medio natural a través de la indagación utilizando las herramientas y procesos adecuados y compartiendo e intercambiando la información obtenida."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Conexiones entre los elementos o sistemas del medio natural",
+     "texto": "Establecer conexiones sencillas entre diferentes elementos o sistemas del medio natural mostrando respeto y comprensión de las relaciones que se establecen."
+    },
+    {
+     "codigo": "5.3",
+     "resumen": "Valorar y proteger el patrimonio natural como bien común",
+     "texto": "Valorar, proteger y mostrar actitudes de conservación y mejora del patrimonio natural a través de propuestas y acciones que reflejen compromisos y conductas en favor de la sostenibilidad."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Estilos de vida sostenible: respeto, cuidados, corresponsabilidad y protección del entorno",
+     "texto": "Poner en práctica estilos de vida sostenible y consecuentes con el respeto, los cuidados, la corresponsabilidad y la protección de las personas y del planeta y el uso sostenible de los recursos naturales, a partir del análisis de la intervención humana en el entorno desde los puntos de vista tecnológico y ambiental, y contribuyendo a una conciencia individual o colectiva."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Problemas ecosociales: causas, consecuencias y propuestas de actuación",
+     "texto": "Participar con actitud emprendedora de forma individual y/o cooperativa en la búsqueda de propuestas para afrontar problemas ecosociales y actuar para su resolución, a partir del análisis de las causas y consecuencias de la intervención humana en el entorno tecnológico y ambiental."
+    }
+   ]
+  }
+ ]
+}

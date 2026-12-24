@@ -1,0 +1,144 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Primaria",
+ "curso": 5,
+ "materia": "Matemáticas",
+ "fuente": {
+  "norma": "Decreto 38/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (áreas de Educación Primaria)",
+  "paginas": "48773-48775"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Comprender problemas de la vida cotidiana reformulando la pregunta",
+     "texto": "Interpretar, de forma verbal o gráfica, problemas de la vida cotidiana, comprendiendo y reformulando las preguntas planteadas a través de diferentes estrategias o herramientas, incluidas las tecnológicas."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Elaborar y contrastar representaciones matemáticas que ayuden a buscar estrategias",
+     "texto": "Elaborar representaciones matemáticas en distintos formatos que ayuden en la búsqueda e identificación de estrategias y herramientas, incluidas las tecnológicas, para la resolución de una situación problematizada."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Seleccionar y justificar estrategias para resolver un problema",
+     "texto": "Seleccionar entre diferentes estrategias para resolver un problema, justificando la elección."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Obtener posibles soluciones de un problema con estrategias conocidas",
+     "texto": "Obtener posibles soluciones de un problema, seleccionando entre varias estrategias conocidas."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Comprobar la corrección matemática de las soluciones y su coherencia en el contexto",
+     "texto": "Comprobar la corrección matemática de las soluciones de un problema y su coherencia en el contexto planteado interpretando los resultados y los procedimientos realizados desarrollando el pensamiento crítico."
+    },
+    {
+     "codigo": "2.4",
+     "resumen": "Utilizar, analizar y elaborar estrategias de cálculo mental",
+     "texto": "Utilizar y analizar estrategias de cálculo mental aplicándolas a la resolución de problemas."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Formular y comprobar conjeturas sencillas: patrones, propiedades y relaciones",
+     "texto": "Formular conjeturas matemáticas sencillas investigando patrones, propiedades y relaciones de forma guiada."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Plantear nuevos problemas sobre situaciones cotidianas",
+     "texto": "Plantear nuevos problemas sobre situaciones cotidianas que se resuelvan matemáticamente, de manera razonada."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Modelizar situaciones cotidianas con principios básicos del razonamiento computacional",
+     "texto": "Automatizar situaciones de la vida cotidiana utilizando, de forma pautada, principios básicos del pensamiento computacional, organizando y descomponiendo información en partes y reconociendo patrones."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Usar herramientas tecnológicas en la creación, investigación y resolución de problemas",
+     "texto": "Emplear herramientas tecnológicas adecuadas en el proceso de creación, la investigación y la resolución de problemas."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Utilizar conexiones entre diferentes elementos matemáticos",
+     "texto": "Analizar conexiones entre diferentes elementos matemáticos movilizando conocimientos y experiencias propios."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Conexiones entre las matemáticas, otras áreas y la vida cotidiana",
+     "texto": "Interpretar y comprender situaciones en contextos diversos, aplicando las conexiones entre las matemáticas y la vida cotidiana."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Interpretar y valorar el lenguaje matemático presente en la vida cotidiana",
+     "texto": "Analizar el lenguaje matemático sencillo presente en la vida cotidiana en diferentes formatos, adquiriendo vocabulario específico y mostrando la comprensión del mensaje."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Comunicar y representar conjeturas y procesos matemáticos en distintos formatos",
+     "texto": "Comunicar y representar en diferentes formatos las conjeturas y procesos matemáticos, utilizando lenguaje matemático sencillo."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "criterios": [
+    {
+     "codigo": "7.1",
+     "resumen": "Autorregular las emociones propias y reconocer fortalezas y debilidades",
+     "texto": "Autorregular las emociones propias, desarrollando así la autoconfianza al abordar retos matemáticos."
+    },
+    {
+     "codigo": "7.2",
+     "resumen": "Actitudes positivas ante retos matemáticos: perseverancia, flexibilidad y responsabilidad",
+     "texto": "Elegir actitudes positivas ante retos matemáticos, tales como el esfuerzo, la flexibilidad y la responsabilidad, valorando el error como una oportunidad de aprendizaje y adaptándose a las situaciones de incertidumbre."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "criterios": [
+    {
+     "codigo": "8.1",
+     "resumen": "Trabajar en equipo de forma activa, respetuosa y responsable",
+     "texto": "Trabajar en equipo activa, respetuosa y responsablemente, mostrando iniciativa, comunicándose adecuadamente, la diversidad del grupo y estableciendo relaciones saludables basadas en el respeto, la tolerancia, la igualdad y la resolución pacífica de conflictos."
+    },
+    {
+     "codigo": "8.2",
+     "resumen": "Participar y colaborar en el reparto de tareas del equipo",
+     "texto": "Participar activamente en el reparto de tareas, asumiendo y respetando las responsabilidades individuales asignadas y empleando estrategias de trabajo en equipo sencillas dirigidas a la consecución de objetivos compartidos."
+    }
+   ]
+  }
+ ]
+}

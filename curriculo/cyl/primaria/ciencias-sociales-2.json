@@ -1,0 +1,139 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Primaria",
+ "curso": 2,
+ "materia": "Ciencias Sociales",
+ "fuente": {
+  "norma": "Decreto 38/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (áreas de Educación Primaria)",
+  "paginas": "48452-48454"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Buscar, analizar y organizar información sobre las sociedades y territorios con recursos digitales",
+     "texto": "Utilizar dispositivos y recursos digitales de forma segura y responsable, de acuerdo con las necesidades del contexto educativo, descubriendo las sociedades y los territorios."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Curiosidad por hechos y fenómenos cercanos del medio social y cultural: preguntas y predicciones",
+     "texto": "Mostrar curiosidad por objetos, hechos y fenómenos cercanos del medio social y cultural, formulando preguntas y realizando predicciones."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Buscar y contrastar información de fuentes fiables para investigar el medio social y cultural",
+     "texto": "Buscar información sencilla de diferentes fuentes seguras y fiables de forma guiada, utilizándola en investigaciones relacionadas con el medio social y cultural."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Proponer respuestas a las preguntas sobre sociedades y territorios analizando la información",
+     "texto": "Proponer respuestas a las preguntas planteadas sobre las sociedades y los territorios, comparando la información y los resultados obtenidos con las predicciones realizadas."
+    },
+    {
+     "codigo": "2.4",
+     "resumen": "Comunicar los resultados de las investigaciones sobre el medio social y cultural",
+     "texto": "Comunicar de forma oral y/o gráfica el resultado de las investigaciones sobre el medio social y cultural, explicando los pasos seguidos con ayuda de un guion."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Características, organización y propiedades de los elementos del medio social y cultural",
+     "texto": "Reconocer las características, la organización y las propiedades de los elementos del medio social y cultural a través de la indagación y utilizando las herramientas y procesos adecuados."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Conexiones entre los elementos o sistemas del medio social y cultural",
+     "texto": "Reconocer conexiones sencillas y directas entre diferentes elementos del medio social y cultural por medio de la observación, la manipulación y la experimentación."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Valorar y proteger el patrimonio cultural como bien común",
+     "texto": "Mostrar actitudes de respeto ante el patrimonio cultural, reconociéndolo como un bien común identificando acciones para su conservación y mejora."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Estilos de vida sostenible: respeto, cuidados, corresponsabilidad y protección del entorno",
+     "texto": "Mostrar estilos de vida sostenible y valorar la importancia del respeto, los cuidados, la corresponsabilidad y la protección de los elementos y seres del planeta, identificando la relación de la vida de las personas con sus acciones sobre los elementos y recursos del medio social, económico, cultural y tecnológico, y contribuyendo a una conciencia individual o colectiva."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Ordenar temporalmente hechos elementales del entorno cercano",
+     "texto": "Ordenar temporalmente hechos del entorno social y cultural cercano, empleando nociones básicas de medida y sucesión."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Personas relevantes y formas de vida del pasado, con perspectiva de género",
+     "texto": "Conocer personas y grupos sociales relevantes de la historia, así como formas de vida del pasado, incorporando la perspectiva de género explorando diferentes fuentes y recursos."
+    },
+    {
+     "codigo": "5.3",
+     "resumen": "Interés por los elementos culturales del pasado: museos, monumentos…",
+     "texto": "Comprender y mostrar interés por los elementos culturales del pasado a partir del acercamiento experiencial o virtual a museos, monumentos arquitectónicos y/o exposiciones y/u otros espacios."
+    },
+    {
+     "codigo": "5.4",
+     "resumen": "Producciones artísticas sencillas sobre la vida en el pasado",
+     "texto": "Realizar producciones artísticas sencillas de forma creativa y colaborativa relacionadas con la vida en el pasado usando técnicas plásticas, sonoras y visuales."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Manifestaciones culturales del propio entorno: respeto, diversidad y riqueza",
+     "texto": "Recoger información acerca de manifestaciones culturales del propio entorno, mostrando respeto, valorando su diversidad y riqueza, y apreciándolas como fuente de aprendizaje."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Igualdad de género y conductas no sexistas: modelos positivos en el entorno",
+     "texto": "Mostrar actitudes que fomenten la igualdad de género y las conductas no sexistas reconociendo modelos positivos en el entorno cercano."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "criterios": [
+    {
+     "codigo": "7.1",
+     "resumen": "Acuerdos dialogados y democráticos en grupos próximos",
+     "texto": "Establecer acuerdos de forma dialógica y democrática como parte de grupos próximos a su entorno, identificando las responsabilidades individuales y empleando un lenguaje inclusivo y no violento."
+    },
+    {
+     "codigo": "7.2",
+     "resumen": "Instituciones cercanas y sus funciones para la convivencia",
+     "texto": "Identificar instituciones cercanas, señalando y valorando las funciones que realizan en pro de una buena convivencia."
+    },
+    {
+     "codigo": "7.3",
+     "resumen": "Normas elementales de convivencia en los espacios públicos",
+     "texto": "Conocer e interiorizar normas básicas para la convivencia en el uso de los espacios públicos, especialmente como peatones o como usuarios de los medios de locomoción, tomando conciencia de la importancia de la movilidad segura, saludable y sostenible tanto para las personas como para el planeta."
+    }
+   ]
+  }
+ ]
+}

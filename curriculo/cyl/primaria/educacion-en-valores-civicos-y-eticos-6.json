@@ -1,0 +1,119 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Primaria",
+ "curso": 6,
+ "materia": "Educación en Valores Cívicos y Éticos",
+ "fuente": {
+  "norma": "Decreto 38/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (áreas de Educación Primaria)",
+  "paginas": "48805-48808"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Construir un concepto ajustado de sí mismo en relación con los demás y la naturaleza",
+     "texto": "Construir un adecuado concepto de sí mismo o sí misma en relación con los demás y la naturaleza, organizando y generando, de forma segura y crítica, información analógica y digital acerca de los rasgos relativos a la identidad, diferencia y dignidad de las personas, analizando las fortalezas y debilidades propias y promoviendo una posición moral autónoma."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Identificar, expresar, aceptar y gestionar emociones, afectos y deseos con confianza",
+     "texto": "Identificar, expresar, aceptar y gestionar emociones, afectos y deseos, mostrando confianza en las propias capacidades y valorando el esfuerzo personal al servicio de la consecución motivada de fines personales y colectivos."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Generar una posición moral autónoma mediante la deliberación racional y el diálogo",
+     "texto": "Generar una posición moral autónoma mediante el ejercicio de la deliberación racional, el uso de conceptos éticos y el dialogo respetuoso con otros, examinando y contrastando de manera respetuosa distintos valores y modos de vida, así como a problemas relacionados con el uso responsable, seguro y crítico de las redes y medios de comunicación, las conductas adictivas, la prevención del abuso y el acoso y ciberacoso escolar, y el respeto a la intimidad personal."
+    },
+    {
+     "codigo": "1.4",
+     "resumen": "Desarrollar la autoestima y la autonomía personal a partir del autoconocimiento",
+     "texto": "Desarrollar la autoestima y autonomía personal a partir del autoconocimiento, contribuyendo al crecimiento personal y al establecimiento de relaciones sociales positivas."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Promover una convivencia democrática, justa, inclusiva, respetuosa y pacífica",
+     "texto": "Promover y demostrar un modo de convivencia democrática, justa, inclusiva, respetuosa y pacífica, a partir de la investigación en diferentes fuentes de información y comprensión de la naturaleza social y política del ser humano y mediante el uso crítico de los conceptos de ley, ética, civismo, democracia, justicia, dignidad, derechos humanos y paz y el análisis de la problemática del entorno, desarrollando una actitud de apertura."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Interactuar con conductas cívicas y éticas orientadas por valores",
+     "texto": "Interactuar con otros adoptando, de forma motivada y autónoma, conductas cívicas y éticas orientadas por valores comunes, a partir del conocimiento de los derechos humanos y de los principios constitucionales fundamentales, en relación con contextos y problemas concretos, así como por una consideración crítica y dialogada acerca de cómo debemos relacionarnos con los demás."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Compromiso activo y crítico con la solidaridad y el respeto a las minorías",
+     "texto": "Reflexionar y asumir un compromiso activo y crítico con valores relativos a la solidaridad y el respeto a las minorías y las identidades etnoculturales y de género, analizando desde un punto de vista ético cuestiones relacionadas con la desigualdad y la pobreza, el hecho multicultural, la diversidad humana y los fenómenos migratorios."
+    },
+    {
+     "codigo": "2.4",
+     "resumen": "Convivencia respetuosa, no sexista y comprometida con la igualdad y la corresponsabilidad",
+     "texto": "Contribuir a generar una convivencia respetuosa, no sexista y comprometida con el logro de la igualdad y la corresponsabilidad efectivas, y con la erradicación de la violencia de género, a partir del conocimiento y análisis crítico de la situación secular de desigualdad entre mujeres y hombres."
+    },
+    {
+     "codigo": "2.5",
+     "resumen": "Principios de justicia, solidaridad, seguridad y paz, y respeto a las libertades",
+     "texto": "Comprender y valorar los principios de justicia, solidaridad, seguridad y paz, a la vez que el respeto a las libertades básicas, a partir del análisis y la ponderación de las políticas y acciones de ayuda y cooperación internacional, de defensa para la paz y de seguridad integral ciudadana, ejercidas por el Estado y sus instituciones, los organismos internacionales, las ONG y ONGD y la propia ciudadanía."
+    },
+    {
+     "codigo": "2.6",
+     "resumen": "Analizar de forma crítica y dialogada cómo nos relacionamos con los demás",
+     "texto": "Valorar y analizar, de forma crítica y dialogada, la manera en la que nos relacionamos con los demás promoviendo una convivencia pacífica y respeto por los demás."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Alternativas para frenar el cambio climático y lograr los Objetivos de Desarrollo Sostenible",
+     "texto": "Evaluar, seleccionar y aplicar diferentes alternativas con que frenar el cambio climático y lograr los Objetivos de Desarrollo Sostenible, identificando causas y problemas ecosociales, y justificando argumentalmente y de modo crítico y constructivo el deber ético de proteger y cuidar la naturaleza."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Respetar, cuidar y proteger a las personas, los animales y el planeta",
+     "texto": "Respetar, cuidar y proteger a las personas, los animales y el planeta, desarrollando activamente valores, prácticas y actitudes afectivas de manera comprometida y reconociendo el papel de las personas, colectivos, y entidades implicadas con la protección del entorno."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Consumo responsable y uso sostenible del suelo, el aire, el agua y la energía",
+     "texto": "Promover y comprometerse con el consumo responsable y con el uso sostenible del suelo, el aire, el agua, la energía, la movilidad segura, saludable y sostenible y la prevención y gestión de residuos, a través de la implicación en actividades escolares y/o de su entorno que los fomenten."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Gestionar equilibradamente pensamientos, sentimientos y emociones con un proceso guiado",
+     "texto": "Gestionar equilibradamente pensamientos, sentimientos y emociones a través de un proceso guiado de aprendizaje para la adecuada toma de conciencia, identificación, análisis, etiquetado y regulación emocional en diferentes situaciones o contextos."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Expresar y comunicar pensamientos, sentimientos y afectos de manera asertiva",
+     "texto": "Expresar y comunicar pensamientos, sentimientos, emociones y afectos de manera asertiva en distintos contextos y en relación con actividades creativas y de reflexión individual o dialogada sobre cuestiones éticas y cívicas."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Actitud de estima y cuidado de sí mismo a partir del autoconocimiento",
+     "texto": "Desarrollar una actitud de estima y cuidado de sí mismo o sí misma, apoyándose en el autoconocimiento forjado sobre la base de sus propias experiencias y a través de la introspección que contribuya a su bienestar emocional."
+    },
+    {
+     "codigo": "4.4",
+     "resumen": "Reconocer y valorar las emociones y afectos de otras personas",
+     "texto": "Reconocer y valorar las emociones y afectos de otras personas desarrollando una actitud de estima y cuidado de los demás y del entorno mostrando respeto y empatía."
+    }
+   ]
+  }
+ ]
+}

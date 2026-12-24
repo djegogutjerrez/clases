@@ -1,0 +1,144 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Primaria",
+ "curso": 2,
+ "materia": "Educación Física",
+ "fuente": {
+  "norma": "Decreto 38/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (áreas de Educación Primaria)",
+  "paginas": "48580-48582"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Identificar el ejercicio físico como práctica saludable y algunos de sus efectos",
+     "texto": "Identificar el ejercicio físico como práctica saludable, reconociendo sus efectos beneficiosos a nivel físico para el establecimiento de un estilo de vida activo."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Posibilidades de la propia motricidad a través del juego",
+     "texto": "Explorar las posibilidades de la propia motricidad a través del juego, aplicando en distintas situaciones cotidianas medidas básicas de cuidado de la salud personal a través de la higiene corporal y la educación postural."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Juegos de activación y vuelta a la calma",
+     "texto": "Participar en juegos de activación y vuelta a la calma reconociendo su utilidad para adaptar el cuerpo a la actividad física y evitar lesiones, manteniendo la calma y sabiendo cómo actuar en caso de que se produzca algún accidente en contextos de práctica motriz."
+    },
+    {
+     "codigo": "1.4",
+     "resumen": "Valores positivos de la práctica motriz compartida",
+     "texto": "Conocer los valores positivos que fomenta la práctica motriz compartida reconociendo, vivenciando y disfrutando sus beneficios en contextos variados e inclusivos y respetando a todos los participantes con independencia de sus diferencias individuales."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Importancia de establecer metas en proyectos motores",
+     "texto": "Reconocer la importancia de establecer metas claras a la hora de desarrollar proyectos motores de carácter individual, cooperativo o colaborativo, valorando su consecución a partir de un análisis de los resultados obtenidos."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Explorar y realizar acciones motrices ajustando los movimientos corporales",
+     "texto": "Adoptar decisiones en contextos de práctica motriz ajustando los movimientos corporales según las circunstancias de la actividad."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Explorar los componentes de la motricidad de manera lúdica",
+     "texto": "Descubrir, reconocer y emplear los componentes cualitativos y cuantitativos de la motricidad de manera lúdica e integrada en diferentes situaciones y contextos, mejorando progresivamente su control y su dominio corporal."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Identificar las emociones durante el juego y disfrutar de la actividad física",
+     "texto": "Identificar las emociones positivas y negativas que se producen durante el juego, intentando diferenciarlas y gestionarlas y disfrutando de la actividad física."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Respetar las normas consensuadas y las reglas de juego, con deportividad y juego limpio",
+     "texto": "Respetar las normas consensuadas, así como las reglas de juego y actuar desde los parámetros de la deportividad y el juego limpio, aceptando las características y niveles de los participantes."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Participar en prácticas motrices con habilidades sociales de acogida e inclusión",
+     "texto": "Participar en las prácticas motrices cotidianas, comenzando a desarrollar habilidades sociales de acogida, inclusión, ayuda y cooperación, iniciándose en la resolución de conflictos personales de forma dialógica y justa, y mostrando un compromiso activo frente a las actuaciones contrarias a la convivencia."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Participar en juegos motores y manifestaciones artístico-expresivas de la cultura tradicional",
+     "texto": "Participar activamente en juegos y otras manifestaciones artístico-expresivas de carácter cultural y tradicional propias de su entorno, valorando su componente lúdico- festivo y disfrutando de su puesta en práctica."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Logros de referentes del deporte de ambos géneros: esfuerzo y dedicación",
+     "texto": "Conocer y valorar los logros de distintos referentes del deporte de ambos géneros, reconociendo el esfuerzo, la dedicación y los sacrificios requeridos para alcanzar dichos éxitos."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Recursos comunicativos de la corporalidad de forma creativa",
+     "texto": "Adecuar los distintos usos comunicativos de la corporalidad y sus manifestaciones realizándose a diferentes ritmos y contextos expresivos."
+    },
+    {
+     "codigo": "4.4",
+     "resumen": "Respetar la propia realidad corporal y la de los demás practicando juegos",
+     "texto": "Respetar la propia realidad corporal y la de los demás practicando diferentes juegos."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Disfrutar de forma segura en los entornos natural y urbano",
+     "texto": "Participar en actividades lúdico-recreativas de forma segura en los entornos natural y urbano y en contextos terrestres o acuáticos conociendo otros usos desde la motricidad y adoptando actitudes de respeto, cuidado y conservación de dichos entornos."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Valorar el entorno y el medio natural practicando juegos al aire libre",
+     "texto": "Valorar la importancia del entorno y el medio natural practicando juegos y actividades al aire libre."
+    },
+    {
+     "codigo": "5.3",
+     "resumen": "Realizar situaciones motrices con diversidad de estímulos y condicionantes espacio-temporales",
+     "texto": "Comprender y resolver, con la ayuda docente, situaciones motrices con diversidad de estímulos y condicionantes espacio-temporales, seleccionando y combinando las habilidades motrices básicas y adaptándolas a las condiciones establecidas de forma eficaz."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Buscar, seleccionar y contrastar información sobre la motricidad de distintas fuentes",
+     "texto": "Buscar información sencilla relacionada con la motricidad, a partir de distintas fuentes, valorando su fiabilidad."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Usar dispositivos digitales como apoyo al área con hábitos de uso seguro y responsable",
+     "texto": "Utilizar dispositivos digitales como recurso de apoyo al área, de forma guiada, adoptando hábitos de uso seguro y responsable."
+    },
+    {
+     "codigo": "6.3",
+     "resumen": "Compartir los resultados de investigaciones o proyectos vinculados a la actividad física",
+     "texto": "Intercambiar información con el grupo de iguales, compartiendo experiencias propias vinculadas a la actividad físico-deportiva, respetando y valorando las intervenciones de los demás."
+    }
+   ]
+  }
+ ]
+}

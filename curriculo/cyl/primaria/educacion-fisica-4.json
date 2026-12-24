@@ -1,0 +1,144 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Primaria",
+ "curso": 4,
+ "materia": "Educación Física",
+ "fuente": {
+  "norma": "Decreto 38/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (áreas de Educación Primaria)",
+  "paginas": "48594-48596"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "La actividad física como alternativa de ocio saludable: desplazamientos activos y sostenibles",
+     "texto": "Reconocer e interiorizar la actividad física como alternativa de ocio saludable, identificando desplazamientos activos y sostenibles y conociendo los efectos beneficiosos a nivel físico y mental que posee adoptar un estilo de vida activo."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Medidas de educación postural, alimentación saludable, higiene y preparación de la práctica",
+     "texto": "Aplicar medidas de educación postural, alimentación saludable, higiene corporal y preparación de la práctica motriz, asumiendo responsabilidades y generando hábitos y rutinas en situaciones cotidianas."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Medidas de precaución y prevención de lesiones",
+     "texto": "Tomar medidas de precaución y prevención de lesiones en relación con la conservación y el mantenimiento del material en el marco de distintas prácticas físico- deportivas, conociendo protocolos básicos de actuación ante accidentes que se puedan producir en este contexto."
+    },
+    {
+     "codigo": "1.4",
+     "resumen": "Aceptar la propia imagen corporal y la de los demás, respetando las diferencias",
+     "texto": "Reconocer la propia imagen corporal y la de los demás, aceptando y respetando las diferencias individuales que puedan existir, superando y rechazando las conductas discriminatorias que se puedan producir en contextos de práctica motriz."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Participar en proyectos motores con estrategias de seguimiento",
+     "texto": "Llevar a cabo proyectos motores de carácter individual, cooperativo o colaborativo, empleando estrategias de monitorización y seguimiento que permitan analizar los resultados obtenidos y reconocer y mejorar el repertorio motriz."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Comprender y resolver situaciones lúdicas, juegos y deportes ajustándose a sus demandas",
+     "texto": "Adoptar decisiones y encadenar acciones en situaciones lúdicas, juegos y actividades deportivas, ajustándose a las demandas derivadas de los objetivos motores, de las características del grupo y de la lógica interna de situaciones individuales, de cooperación, de oposición y de colaboración-oposición, en contextos simulados de actuación."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Emplear y comprender los componentes de la motricidad de manera eficiente",
+     "texto": "Emplear e integrar los componentes cualitativos y cuantitativos de la motricidad de manera eficiente y creativa en distintos contextos y situaciones motrices, adquiriendo un progresivo control y dominio corporal sobre ellos."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Aspectos que dan lugar a una disposición positiva hacia la práctica física y el esfuerzo",
+     "texto": "Mostrar una disposición positiva hacia la práctica física y hacia el esfuerzo, controlando la impulsividad y las emociones negativas que surjan en contextos de actividad motriz."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Respetar las normas consensuadas y las reglas de juego, con deportividad y juego limpio",
+     "texto": "Respetar las normas consensuadas en clase, así como las reglas de juego y actuar desde los parámetros de la deportividad y el juego limpio, valorando la aportación de los participantes."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Reconocer habilidades sociales de acogida, inclusión, ayuda y cooperación",
+     "texto": "Desarrollar habilidades sociales de acogida, inclusión, ayuda y cooperación al participar en prácticas motrices variadas, resolviendo los conflictos individuales y colectivos de forma dialógica y justa, y mostrando un compromiso activo frente a los estereotipos, las actuaciones discriminatorias y cualquier tipo de violencia."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Participar en juegos motores y manifestaciones artístico-expresivas de la cultura tradicional",
+     "texto": "Participar activamente en juegos motores y otras manifestaciones artístico- expresivas con arraigo en la cultura propia, tradicional o actual castellano leonesa, así como otros procedentes de diversas culturas y distintas épocas, contextualizando su origen, su aparición y su transmisión a lo largo del tiempo y valorando su importancia, repercusión e influencia en las sociedades pasadas y presentes."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Visión abierta del deporte: ligas femeninas, masculinas y mixtas",
+     "texto": "Asumir una visión crítica y abierta del deporte a partir del conocimiento de distintas ligas femeninas, masculinas o mixtas, acercándose al deporte federado e identificando y rechazando comportamientos contrarios a la convivencia independientemente del contexto en el que tengan lugar."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Reproducir combinaciones de movimientos y coreografías, individuales y grupales",
+     "texto": "Reproducir distintas combinaciones de movimientos o coreografías individuales y grupales que incorporen prácticas comunicativas que transmitan sentimientos, emociones o ideas a través del cuerpo, empleando los distintos recursos expresivos y rítmicos de la corporalidad."
+    },
+    {
+     "codigo": "4.4",
+     "resumen": "Respetar la propia realidad corporal y la de los demás con actitud crítica",
+     "texto": "Respetar la propia realidad corporal y la de los demás, mostrando una actitud reflexiva y crítica."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Práctica motriz segura en contextos naturales y urbanos, terrestres o acuáticos",
+     "texto": "Desarrollar una práctica motriz segura en contextos naturales y urbanos de carácter terrestre o acuático, adecuando las acciones al análisis de cada situación y aplicando medidas de conservación ambiental."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Respeto hacia el entorno y el medio natural en juegos y actividades al aire libre",
+     "texto": "Manifestar respeto hacia el entorno y el medio natural en los juegos y actividades al aire libre, identificando acciones concretas dirigidas a su preservación."
+    },
+    {
+     "codigo": "5.3",
+     "resumen": "Comprender y resolver situaciones motrices con diversidad de estímulos",
+     "texto": "Combinar, con ayuda docente, situaciones motrices con diversidad de estímulos y condicionantes espacio-temporales, seleccionando las habilidades motrices básicas y adaptándolas a las condiciones establecidas de forma eficaz."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Buscar, seleccionar y contrastar información sobre la motricidad de distintas fuentes",
+     "texto": "Buscar, seleccionar y contrastar información relacionada con la motricidad, a partir de distintas fuentes fiables y seguras, utilizándola en investigaciones propias del área y adquiriendo el léxico básico."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Usar dispositivos digitales como apoyo al área con hábitos de uso seguro y responsable",
+     "texto": "Utilizar dispositivos digitales como recurso de apoyo al área, adoptando hábitos de uso seguro, responsable, crítico y sostenible."
+    },
+    {
+     "codigo": "6.3",
+     "resumen": "Compartir los resultados de investigaciones o proyectos vinculados a la actividad física",
+     "texto": "Compartir los resultados de investigaciones o proyectos individuales vinculados a la actividad físico-deportiva, explicando y valorando el proceso llevado a cabo."
+    }
+   ]
+  }
+ ]
+}

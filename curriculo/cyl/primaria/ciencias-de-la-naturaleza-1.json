@@ -1,0 +1,119 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Primaria",
+ "curso": 1,
+ "materia": "Ciencias de la Naturaleza",
+ "fuente": {
+  "norma": "Decreto 38/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (áreas de Educación Primaria)",
+  "paginas": "48401-48402"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Utilizar dispositivos y recursos digitales de forma segura y responsable",
+     "texto": "Iniciarse en la utilización de dispositivos y recursos digitales, con ayuda, de forma segura y responsable, de acuerdo con las necesidades del contexto educativo, descubriendo el medio natural."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Curiosidad por fenómenos cercanos del medio natural: preguntas y predicciones sencillas",
+     "texto": "Mostrar curiosidad por objetos, hechos y fenómenos cercanos del medio natural, formulando preguntas y realizando predicciones sencillas."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Buscar y contrastar información de fuentes fiables para investigar el medio natural",
+     "texto": "Iniciarse en la búsqueda de información sencilla de diferentes fuentes seguras y fiables de forma guiada, utilizándola en experimentaciones relacionadas con el medio natural."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Realizar experimentos con técnicas de indagación y uso seguro de instrumentos",
+     "texto": "Participar en experimentos pautados o guiados, cuando la investigación lo requiera, empleando de forma segura los instrumentos y registrando las observaciones."
+    },
+    {
+     "codigo": "2.4",
+     "resumen": "Proponer respuestas a las preguntas comparando la información y los resultados obtenidos",
+     "texto": "Proponer respuestas a preguntas sencillas planteadas sobre el medio natural, comparando de forma guiada los resultados obtenidos con las predicciones realizadas."
+    },
+    {
+     "codigo": "2.5",
+     "resumen": "Comunicar los resultados de las investigaciones explicando los pasos seguidos",
+     "texto": "Comunicar de forma oral el resultado de las investigaciones sobre el medio natural próximo, explicando los pasos seguidos con ayuda de un guion."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Desarrollar en equipo un producto final que dé solución a un problema de diseño",
+     "texto": "Iniciarse en la realización, de forma guiada y en equipo, de un producto final sencillo que dé solución a un problema de diseño, experimentando con diferentes prototipos y utilizando de forma segura los materiales adecuados."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Presentar el producto final de los proyectos de diseño explicando los pasos seguidos",
+     "texto": "Presentar de forma oral el producto final de los proyectos de diseño, explicando los pasos seguidos con ayuda de un guion."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Resolver problemas sencillos de programación con pensamiento computacional",
+     "texto": "Mostrar interés por el pensamiento computacional, descubriendo la resolución de problemas sencillos de programación."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Identificar las emociones propias y ajenas en el entorno familiar y escolar",
+     "texto": "Identificar las emociones propias y las de los demás en el entorno familiar y escolar, reconociendo de manera guiada, las acciones que favorezcan el bienestar emocional y social."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Estilos de vida saludables: alimentación, higiene, ejercicio y descanso",
+     "texto": "Identificar estilos de vida saludables valorando la importancia de una alimentación variada, equilibrada y sostenible, la higiene, el ejercicio físico, el contacto con la naturaleza y el descanso."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Características, organización y propiedades de los elementos o sistemas del medio natural",
+     "texto": "Reconocer las principales características, la organización y las propiedades básicas de los elementos del medio natural a través de la exploración y utilizando las herramientas y procesos adecuados de forma pautada."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Conexiones entre los elementos o sistemas del medio natural",
+     "texto": "Reconocer de manera guiada conexiones sencillas y directas entre diferentes elementos del medio natural por medio de la observación, la manipulación y la experimentación."
+    },
+    {
+     "codigo": "5.3",
+     "resumen": "Valorar y proteger el patrimonio natural como bien común",
+     "texto": "Mostrar actitudes de respeto ante el patrimonio natural, reconociéndolo como un bien común."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Estilos de vida sostenible: respeto, cuidados, corresponsabilidad y protección del entorno",
+     "texto": "Descubrir estilos de vida sostenible y valorar la importancia del respeto, los cuidados, la corresponsabilidad y la protección de los elementos y seres del planeta, explorando de forma guiada la relación de la vida de las personas con sus acciones sobre los elementos y recursos del medio tecnológico y ambiental, y contribuyendo a una conciencia individual o colectiva."
+    }
+   ]
+  }
+ ]
+}

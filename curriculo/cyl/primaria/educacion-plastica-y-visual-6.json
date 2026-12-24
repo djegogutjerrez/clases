@@ -1,0 +1,94 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Primaria",
+ "curso": 6,
+ "materia": "Educación Plástica y Visual",
+ "fuente": {
+  "norma": "Decreto 38/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (áreas de Educación Primaria)",
+  "paginas": "48507-48509"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Distinguir, comparar y valorar propuestas plásticas, visuales y audiovisuales de distintos géneros, estilos y épocas",
+     "texto": "Distinguir, comparar y valorar propuestas plásticas, visuales y audiovisuales de diferentes géneros, estilos, estéticas, épocas y culturas, a través de la búsqueda, la recepción activa en diferentes contextos, mostrando curiosidad, placer y apertura por el descubrimiento de lo nuevo y respeto por las mismas e incorporando la perspectiva de género."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Describir y debatir sobre manifestaciones plásticas, visuales y audiovisuales",
+     "texto": "Describir y debatir acerca de las manifestaciones plásticas, visuales y audiovisuales, explorando y analizando sus características con actitud abierta e interés, estableciendo relaciones entre ellas, valorando positivamente y respetando la diversidad que las genera."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Utilizar el vocabulario específico del lenguaje plástico, visual y audiovisual",
+     "texto": "Utilizar el vocabulario específico del lenguaje plástico, visual y audiovisual, en diversos contextos de recepción, análisis y creación planteados en el aula, expresando opiniones y valoraciones de manera fundamentada, con una actitud abierta y respetuosa hacia las manifestaciones artísticas."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Estrategias de búsqueda de información sobre manifestaciones plásticas, visuales y audiovisuales",
+     "texto": "Seleccionar y aplicar estrategias para la búsqueda de información sobre manifestaciones plásticas, visuales y audiovisuales, a través de diversos canales y medios de acceso, tanto de forma individual como cooperativa, disfrutando tanto en las tareas de búsqueda como de las manifestaciones encontradas, reflexionando y valorando la información obtenida, mostrando interés, aprecio y respeto por las mismas."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Comparar y comunicar el significado, los elementos y la intención de distintas manifestaciones artísticas",
+     "texto": "Comparar y comunicar el significado, los elementos característicos y la intencionalidad de distintas manifestaciones plásticas, visuales y audiovisuales que forman parte del patrimonio cultural y artístico, analizando los canales, medios y técnicas vinculados a ellas, así como sus diferencias y similitudes, entendiendo su valor y desarrollando criterios de valoración propios, con actitud abierta, respetuosa y de conservación."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Valorar y comunicar las sensaciones y emociones que producen las manifestaciones artísticas",
+     "texto": "Valorar y comunicar las sensaciones y emociones producidas por diferentes manifestaciones musicales, de lenguaje plástico, visual y audiovisual, desde la recepción activa, a partir de su análisis, comprensión y disfrute, mostrando respeto por las emociones compartidas por los compañeros, reconociendo progresivamente el papel que desempeñan en el desarrollo personal y social."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Producir obras propias de carácter plástico, visual y audiovisual, individuales y en grupo",
+     "texto": "Producir obras propias básicas de carácter plástico, visual y audiovisual, de forma individual y en grupo, utilizando las posibilidades expresivas de la imagen, los medios digitales y multimodales básicos y otros materiales, instrumentos y herramientas, mostrando control y confianza en las capacidades creativas propias y desarrollando una visión crítica y empática de las posibilidades comunicativas y expresivas."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Expresar con creatividad ideas, sentimientos y emociones mediante creaciones plásticas, visuales y audiovisuales",
+     "texto": "Expresar con creatividad y de forma autónoma, ideas, sentimientos y emociones a través de la creación de diversas manifestaciones plásticas, visuales y audiovisuales, utilizando los diferentes lenguajes artísticos, por medio de la imagen y los medios digitales y multimodales, instrumentos y otros materiales y herramientas, mostrando confianza en las propias capacidades y perfeccionando la ejecución."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Interpretar de forma individual o grupal manifestaciones plásticas, visuales y audiovisuales",
+     "texto": "Interpretar de manera individual o grupal diversas manifestaciones plásticas, visuales y audiovisuales utilizando imagen, las herramientas, los medios digitales y multimodales básicos, los instrumentos u otros materiales desarrollando una actitud cooperativa, de atención, compromiso y coordinación con el grupo."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Planificar y diseñar producciones colectivas con interés y respeto",
+     "texto": "Planificar y diseñar producciones plásticas, visuales y audiovisuales colectivas, trabajando con interés y esfuerzo de forma cooperativa en la consecución de un resultado final, poniendo en valor el proceso, asumiendo diferentes funciones, desde la igualdad y el respeto a la diversidad y desarrollando el espíritu emprendedor."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Participar activamente en el proceso cooperativo de elaboración de producciones artísticas",
+     "texto": "Participar activamente en el proceso cooperativo de elaboración de producciones plásticas, visuales y audiovisuales, de forma creativa, respetuosa y comprometida, utilizando elementos de los diferentes lenguajes y técnicas artísticas, disfrutando tanto del proceso de elaboración como del resultado final, respetando la propia labor y la de los compañeros."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Compartir los proyectos creativos con recursos y soportes diversos",
+     "texto": "Compartir los proyectos creativos plásticos, visuales y audiovisuales o experiencias creativas, empleando diferentes estrategias comunicativas y a través de diversos medios, explicando el proceso y el resultado final obtenido, y respetando y valorando las experiencias y opiniones propias y de los demás."
+    }
+   ]
+  }
+ ]
+}

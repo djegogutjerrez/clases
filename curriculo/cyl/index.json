@@ -2,6 +2,363 @@
  "comunidad": "Castilla y León",
  "materias": [
   {
+   "etapa": "Primaria",
+   "curso": 1,
+   "materia": "Ciencias de la Naturaleza",
+   "archivo": "primaria/ciencias-de-la-naturaleza-1.json",
+   "criterios": 15
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 1,
+   "materia": "Ciencias Sociales",
+   "archivo": "primaria/ciencias-sociales-1.json",
+   "criterios": 18
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 1,
+   "materia": "Educación Física",
+   "archivo": "primaria/educacion-fisica-1.json",
+   "criterios": 20
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 1,
+   "materia": "Educación Plástica y Visual",
+   "archivo": "primaria/educacion-plastica-y-visual-1.json",
+   "criterios": 12
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 1,
+   "materia": "Lengua Castellana y Literatura",
+   "archivo": "primaria/lengua-castellana-y-literatura-1.json",
+   "criterios": 25
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 1,
+   "materia": "Lengua Extranjera",
+   "archivo": "primaria/lengua-extranjera-1.json",
+   "criterios": 12
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 1,
+   "materia": "Matemáticas",
+   "archivo": "primaria/matematicas-1.json",
+   "criterios": 18
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 1,
+   "materia": "Música y Danza",
+   "archivo": "primaria/musica-y-danza-1.json",
+   "criterios": 17
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 2,
+   "materia": "Ciencias de la Naturaleza",
+   "archivo": "primaria/ciencias-de-la-naturaleza-2.json",
+   "criterios": 15
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 2,
+   "materia": "Ciencias Sociales",
+   "archivo": "primaria/ciencias-sociales-2.json",
+   "criterios": 18
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 2,
+   "materia": "Educación Física",
+   "archivo": "primaria/educacion-fisica-2.json",
+   "criterios": 20
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 2,
+   "materia": "Educación Plástica y Visual",
+   "archivo": "primaria/educacion-plastica-y-visual-2.json",
+   "criterios": 12
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 2,
+   "materia": "Lengua Castellana y Literatura",
+   "archivo": "primaria/lengua-castellana-y-literatura-2.json",
+   "criterios": 25
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 2,
+   "materia": "Lengua Extranjera",
+   "archivo": "primaria/lengua-extranjera-2.json",
+   "criterios": 13
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 2,
+   "materia": "Matemáticas",
+   "archivo": "primaria/matematicas-2.json",
+   "criterios": 18
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 2,
+   "materia": "Música y Danza",
+   "archivo": "primaria/musica-y-danza-2.json",
+   "criterios": 17
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 3,
+   "materia": "Ciencias de la Naturaleza",
+   "archivo": "primaria/ciencias-de-la-naturaleza-3.json",
+   "criterios": 18
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 3,
+   "materia": "Ciencias Sociales",
+   "archivo": "primaria/ciencias-sociales-3.json",
+   "criterios": 21
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 3,
+   "materia": "Educación Física",
+   "archivo": "primaria/educacion-fisica-3.json",
+   "criterios": 20
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 3,
+   "materia": "Educación Plástica y Visual",
+   "archivo": "primaria/educacion-plastica-y-visual-3.json",
+   "criterios": 12
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 3,
+   "materia": "Lengua Castellana y Literatura",
+   "archivo": "primaria/lengua-castellana-y-literatura-3.json",
+   "criterios": 26
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 3,
+   "materia": "Lengua Extranjera",
+   "archivo": "primaria/lengua-extranjera-3.json",
+   "criterios": 15
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 3,
+   "materia": "Matemáticas",
+   "archivo": "primaria/matematicas-3.json",
+   "criterios": 18
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 3,
+   "materia": "Música y Danza",
+   "archivo": "primaria/musica-y-danza-3.json",
+   "criterios": 17
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 4,
+   "materia": "Ciencias de la Naturaleza",
+   "archivo": "primaria/ciencias-de-la-naturaleza-4.json",
+   "criterios": 18
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 4,
+   "materia": "Ciencias Sociales",
+   "archivo": "primaria/ciencias-sociales-4.json",
+   "criterios": 21
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 4,
+   "materia": "Educación Física",
+   "archivo": "primaria/educacion-fisica-4.json",
+   "criterios": 20
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 4,
+   "materia": "Educación Plástica y Visual",
+   "archivo": "primaria/educacion-plastica-y-visual-4.json",
+   "criterios": 12
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 4,
+   "materia": "Lengua Castellana y Literatura",
+   "archivo": "primaria/lengua-castellana-y-literatura-4.json",
+   "criterios": 26
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 4,
+   "materia": "Lengua Extranjera",
+   "archivo": "primaria/lengua-extranjera-4.json",
+   "criterios": 15
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 4,
+   "materia": "Matemáticas",
+   "archivo": "primaria/matematicas-4.json",
+   "criterios": 18
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 4,
+   "materia": "Música y Danza",
+   "archivo": "primaria/musica-y-danza-4.json",
+   "criterios": 17
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 5,
+   "materia": "Ciencias de la Naturaleza",
+   "archivo": "primaria/ciencias-de-la-naturaleza-5.json",
+   "criterios": 20
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 5,
+   "materia": "Ciencias Sociales",
+   "archivo": "primaria/ciencias-sociales-5.json",
+   "criterios": 22
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 5,
+   "materia": "Educación Física",
+   "archivo": "primaria/educacion-fisica-5.json",
+   "criterios": 21
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 5,
+   "materia": "Educación Plástica y Visual",
+   "archivo": "primaria/educacion-plastica-y-visual-5.json",
+   "criterios": 12
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 5,
+   "materia": "Lengua Castellana y Literatura",
+   "archivo": "primaria/lengua-castellana-y-literatura-5.json",
+   "criterios": 27
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 5,
+   "materia": "Lengua Extranjera",
+   "archivo": "primaria/lengua-extranjera-5.json",
+   "criterios": 15
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 5,
+   "materia": "Matemáticas",
+   "archivo": "primaria/matematicas-5.json",
+   "criterios": 18
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 5,
+   "materia": "Música y Danza",
+   "archivo": "primaria/musica-y-danza-5.json",
+   "criterios": 17
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 5,
+   "materia": "Segunda Lengua Extranjera",
+   "archivo": "primaria/segunda-lengua-extranjera-5.json",
+   "criterios": 15
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 6,
+   "materia": "Ciencias de la Naturaleza",
+   "archivo": "primaria/ciencias-de-la-naturaleza-6.json",
+   "criterios": 20
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 6,
+   "materia": "Ciencias Sociales",
+   "archivo": "primaria/ciencias-sociales-6.json",
+   "criterios": 22
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 6,
+   "materia": "Educación en Valores Cívicos y Éticos",
+   "archivo": "primaria/educacion-en-valores-civicos-y-eticos-6.json",
+   "criterios": 17
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 6,
+   "materia": "Educación Física",
+   "archivo": "primaria/educacion-fisica-6.json",
+   "criterios": 21
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 6,
+   "materia": "Educación Plástica y Visual",
+   "archivo": "primaria/educacion-plastica-y-visual-6.json",
+   "criterios": 12
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 6,
+   "materia": "Lengua Castellana y Literatura",
+   "archivo": "primaria/lengua-castellana-y-literatura-6.json",
+   "criterios": 27
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 6,
+   "materia": "Lengua Extranjera",
+   "archivo": "primaria/lengua-extranjera-6.json",
+   "criterios": 15
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 6,
+   "materia": "Matemáticas",
+   "archivo": "primaria/matematicas-6.json",
+   "criterios": 18
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 6,
+   "materia": "Música y Danza",
+   "archivo": "primaria/musica-y-danza-6.json",
+   "criterios": 17
+  },
+  {
+   "etapa": "Primaria",
+   "curso": 6,
+   "materia": "Segunda Lengua Extranjera",
+   "archivo": "primaria/segunda-lengua-extranjera-6.json",
+   "criterios": 15
+  },
+  {
    "etapa": "ESO",
    "curso": 0,
    "materia": "Economía y Emprendimiento",

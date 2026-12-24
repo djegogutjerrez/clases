@@ -1,0 +1,144 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Primaria",
+ "curso": 1,
+ "materia": "Matemáticas",
+ "fuente": {
+  "norma": "Decreto 38/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (áreas de Educación Primaria)",
+  "paginas": "48743-48745"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Comprender problemas de la vida cotidiana reformulando la pregunta",
+     "texto": "Interpretar preguntas sencillas a través de diferentes estrategias o herramientas, descubriendo la información contenida en problemas de la vida cotidiana."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Elaborar y contrastar representaciones matemáticas que ayuden a buscar estrategias",
+     "texto": "Identificar representaciones de situaciones problematizadas sencillas, con recursos manipulativos y gráficos que ayuden en la resolución de un problema de la vida cotidiana."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Seleccionar y justificar estrategias para resolver un problema",
+     "texto": "Identificar algunas estrategias adecuadas en la resolución de problemas sencillos."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Obtener posibles soluciones de un problema con estrategias conocidas",
+     "texto": "Obtener soluciones a problemas sencillos, de forma guiada, explorando estrategias básicas de resolución."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Comprobar la corrección matemática de las soluciones y su coherencia en el contexto",
+     "texto": "Describir verbalmente la idoneidad de las soluciones de problemas sencillos a partir de las preguntas previamente planteadas examinando los resultados y los procedimientos realizados."
+    },
+    {
+     "codigo": "2.4",
+     "resumen": "Utilizar, analizar y elaborar estrategias de cálculo mental",
+     "texto": "Identificar estrategias básicas de cálculo mental, aplicándolas a la resolución de problemas sencillos."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Formular y comprobar conjeturas sencillas: patrones, propiedades y relaciones",
+     "texto": "Identificar conjeturas matemáticas sencillas descubriendo patrones y relaciones de forma guiada."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Plantear nuevos problemas sobre situaciones cotidianas",
+     "texto": "Dar ejemplos de problemas sencillos a partir de situaciones cotidianas que se resuelven matemáticamente."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Modelizar situaciones cotidianas con principios básicos del razonamiento computacional",
+     "texto": "Identificar rutinas y actividades sencillas de la vida cotidiana que se realicen paso a paso, descubriendo principios básicos del pensamiento computacional de forma guiada."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Usar herramientas tecnológicas en la creación, investigación y resolución de problemas",
+     "texto": "Emplear herramientas tecnológicas adecuadas sencillas, de forma guiada, en el proceso de resolución de problemas."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Utilizar conexiones entre diferentes elementos matemáticos",
+     "texto": "Identificar conexiones sencillas entre los diferentes elementos matemáticos experimentando las matemáticas en diferentes contextos."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Reconocer las matemáticas presentes en la vida cotidiana y en otras áreas",
+     "texto": "Reconocer las matemáticas presentes en la vida cotidiana, identificando aspectos matemáticos en situaciones de la vida real."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Interpretar y valorar el lenguaje matemático presente en la vida cotidiana",
+     "texto": "Identificar, con ayuda, lenguaje matemático sencillo presente en la vida cotidiana, utilizando vocabulario básico."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Explicar los procesos e ideas matemáticas y los pasos seguidos en la resolución",
+     "texto": "Explicar ideas y procesos matemáticos básicos y sencillos, de forma verbal o gráfica."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "criterios": [
+    {
+     "codigo": "7.1",
+     "resumen": "Identificar las emociones propias al abordar retos matemáticos",
+     "texto": "Reconocer, de manera guiada, las emociones básicas propias al abordar retos matemáticos sencillos, pidiendo ayuda solo cuando sea necesario."
+    },
+    {
+     "codigo": "7.2",
+     "resumen": "Actitudes positivas ante retos matemáticos: perseverancia, flexibilidad y responsabilidad",
+     "texto": "Experimentar actitudes positivas ante retos matemáticos, aceptando el error como herramienta de aprendizaje."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "criterios": [
+    {
+     "codigo": "8.1",
+     "resumen": "Trabajar en equipo de forma activa, respetuosa y responsable",
+     "texto": "Participar respetuosamente en el trabajo en equipo, desarrollando actitudes de respeto, tolerancia, igualdad y fomentando la resolución pacífica de conflictos."
+    },
+    {
+     "codigo": "8.2",
+     "resumen": "Participar y colaborar en el reparto de tareas del equipo",
+     "texto": "Aceptar la tarea y rol asignado en el trabajo en equipo, contribuyendo a la consecución de los objetivos del grupo."
+    }
+   ]
+  }
+ ]
+}
