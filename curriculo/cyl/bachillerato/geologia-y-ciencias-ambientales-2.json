@@ -1,0 +1,129 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 2,
+ "materia": "Geología y Ciencias Ambientales",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "49905-49907"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Entender y analizar críticamente conceptos y procesos de geología y ciencias ambientales con pensamiento científico",
+     "texto": "Utilizar el pensamiento científico para entender y analizar críticamente conceptos y procesos, relacionados con los contenidos de la materia seleccionando, filtrando y contrastando información científica fidedigna e interpretando información en diversos formatos como mapas (topográficos, hidrográficos, geológicos, de vegetación, etc.), cortes, modelos, diagramas de flujo u otros, utilizando métodos inductivos y deductivos."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Comunicar informaciones y opiniones razonadas sobre los contenidos de la materia",
+     "texto": "Comunicar informaciones u opiniones razonadas relacionadas con los contenidos de la materia, transmitiéndolas de forma clara y rigurosa y utilizando el vocabulario y los formatos adecuados como mapas (topográficos, hidrográficos, geológicos, de vegetación, etc.), cortes, modelos, diagramas de flujo, u otros y respondiendo con precisión a las cuestiones que puedan surgir durante la exposición."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Realizar discusiones científicas con sentido crítico",
+     "texto": "Realizar discusiones científicas sobre aspectos relacionados con los contenidos de la materia aplicando, con sentido crítico y ético, los conocimientos técnicos de ésta, considerando los puntos fuertes y débiles de diferentes posturas de forma razonada y con actitud, receptiva y respetuosa ante la opinión de los demás."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Plantear y resolver cuestiones y crear contenidos, incluidos los digitales",
+     "texto": "Plantear y resolver cuestiones y crear contenidos, incluidos aquellos en formato digital, relacionados con los contenidos de la materia, innovadores, y sostenibles para dar respuesta a necesidades concretas con pensamiento científico, sentido crítico y ético, localizando y citando fuentes de forma adecuada, seleccionando, organizando y analizando críticamente la información."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Contrastar y justificar la veracidad de la información con fuentes fiables",
+     "texto": "Contrastar y justificar la veracidad de la información relacionada con los contenidos de la materia utilizando fuentes fiables, aportando datos y adoptando una actitud crítica y escéptica, fundada en los principios y procedimientos democráticos, el compromiso ético con la igualdad y la cohesión social hacia informaciones sin una base científica como pseudociencias, teorías conspiratorias, creencias infundadas, bulos, fake news etc. para así consolidar un juicio propio sobre los aspectos éticos y de actualidad en el campo de la Geología y las Ciencias Ambientales."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Evaluar la fiabilidad de las conclusiones de un trabajo de investigación o divulgación científica",
+     "texto": "Evaluar la fiabilidad de las conclusiones de un trabajo de investigación o divulgación científica relacionado con los contenidos de la materia Geología y Ciencias Ambientales de acuerdo a la interpretación de los resultados obtenidos, analizando críticamente las citadas conclusiones y reformulando el procedimiento, si fuera necesario."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Identificar publicaciones científicas fiables y seleccionar bases de datos veraces",
+     "texto": "Identificar las publicaciones científicas dignas de confianza, seleccionando las bases de datos fiables, veraces y que recogen los artículos correctamente revisados, evaluando los riesgos de usar las tecnologías para dichas búsquedas."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Interpretar, transmitir y argumentar la contribución de la ciencia al desarrollo social",
+     "texto": "Utilizar el pensamiento científico para interpretar, transmitir y argumentar los elementos más relevantes de la contribución de la ciencia a la sociedad y la labor de las personas dedicadas a ella destacando el papel de la mujer y entendiendo la investigación como una labor colectiva e interdisciplinar en constante evolución influida por el contexto político y los recursos económicos, valorando la existencia de una lengua vehicular en la que compartir la ciencia y que esta se entienda a nivel universal."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Explicar fenómenos de la materia planteando y resolviendo problemas",
+     "texto": "Explicar fenómenos relacionados con los contenidos de la materia a través del planteamiento y resolución de problemas buscando y utilizando criterios de validez, calidad, actualidad y fiabilidad y las estrategias y recursos adecuados, transmitiendo los elementos más relevantes de forma clara y precisa, en diferentes formatos (textos, gráficos, tablas, diagramas, esquemas, etc.) aprovechando las posibilidades que ofrecen las tecnologías de la información y la comunicación."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Analizar críticamente la solución a un problema y reformular los procedimientos",
+     "texto": "Analizar críticamente la solución a un problema relacionado con los contenidos de la materia y reformular los procedimientos utilizados o conclusiones si dicha solución no fuese viable o ante nuevos datos aportados o encontrados con posterioridad, desarrollando una personalidad autónoma y gestionando constructivamente los cambios."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Promover hábitos sostenibles a partir del análisis de los recursos geológicos y de la biosfera",
+     "texto": "Promover y adoptar hábitos sostenibles a partir del análisis de los diferentes tipos de recursos geológicos y de la biosfera y sus posibles usos, realizando un análisis crítico de la huella ecológica de las acciones humanas."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Relacionar el impacto de la explotación de recursos con el deterioro medioambiental",
+     "texto": "Relacionar el impacto de la explotación de determinados recursos con el deterioro medioambiental argumentando sobre la importancia de su consumo y aprovechamiento responsables, para así adquirir una conciencia ciudadana mediante la interacción pacífica y respetuosa con los demás y con el entorno."
+    },
+    {
+     "codigo": "5.3",
+     "resumen": "Plan grupal de mejora en el uso responsable de los recursos",
+     "texto": "Elaborar un plan de mejora en el uso responsable de los recursos a nivel grupal, aportando ideas creativas, soluciones innovadoras con sentido crítico y ético, distribuyendo las tareas, recursos y responsabilidades para lograr dicho objetivo y evaluando el logro de los propósitos a la hora de resolver un problema de actualidad con autonomía."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Deducir y explicar la historia geológica de un área identificando sus elementos geológicos",
+     "texto": "Deducir y explicar la historia geológica de un área determinada identificando y analizando sus elementos geológicos a partir de información en diferentes formatos (fotografías, cortes, mapas geológicos, etc.)."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Predecir fenómenos geológicos y riesgos naturales en un área determinada",
+     "texto": "Realizar predicciones sobre fenómenos geológicos y riesgos naturales en un área determinada analizando la influencia de diferentes factores sobre ellos (actividades humanas, climatología, relieve, vegetación, localización, procesos geológicos internos, etc.) y proponer acciones para prevenir o minimizar sus efectos negativos."
+    },
+    {
+     "codigo": "6.3",
+     "resumen": "Geología histórica y su relación con el relieve actual de Castilla y León",
+     "texto": "Conocer los aspectos más relevantes de la Geología histórica y relacionarlos con el relieve actual de Castilla y León y de la Península Ibérica en general."
+    },
+    {
+     "codigo": "6.4",
+     "resumen": "Historia geológica y evolución biológica con cortes geológicos y paleontología",
+     "texto": "Comprender la historia geológica y evolución biológica a través de la interpretación y elaboración de cortes geológicos."
+    }
+   ]
+  }
+ ]
+}

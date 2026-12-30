@@ -1,0 +1,115 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 0,
+ "materia": "Movimientos Culturales y Artísticos",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "50136-50137"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Aspectos singulares de manifestaciones culturales y artísticas desde las vanguardias",
+     "texto": "Identificar los aspectos singulares de diversas manifestaciones culturales y artísticas desde las vanguardias hasta la actualidad, relacionándolos con el sentido de dichas obras, con los contextos en los que han sido producidas y con la tradición artística, de forma abierta, crítica y respetuosa."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Relaciones entre manifestaciones culturales de distintos campos creativos de los principales movimientos",
+     "texto": "Establecer relaciones entre manifestaciones culturales de distintos campos creativos de los principales movimientos culturales y artísticos contemporáneos, identificando elementos comunes que configuran el espíritu de su época."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "El papel de los movimientos culturales y artísticos como motores de cambio",
+     "texto": "Investigar acerca del papel de los movimientos culturales y artísticos como motores de cambio y evolución de la sociedad, recurriendo a fuentes fiables."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Promoción, conservación y puesta en valor del patrimonio artístico y cultural",
+     "texto": "Explicar la importancia de la promoción, conservación y puesta en valor del patrimonio artístico y cultural."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Repercusión y compromiso social del arte con ejemplos",
+     "texto": "Explicar la repercusión y el compromiso social del arte, analizando ejemplos que muestren la implicación de las personas creadoras y los efectos generados en la sociedad."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Diversidad cultural y libre expresión en el arte",
+     "texto": "Analizar la importancia de la diversidad cultural y de la libre expresión en el arte a partir del estudio de manifestaciones culturales y artísticas diversas, incluyendo las realizadas por mujeres o las procedentes de ámbitos diferentes a la cultura occidental."
+    },
+    {
+     "codigo": "2.4",
+     "resumen": "Proyectos de investigación sobre la respuesta del arte a problemas sociales",
+     "texto": "Desarrollar proyectos de investigación individuales o colectivos que muestren una implicación y una respuesta personales en torno a la libre expresión artística y sus posibles límites, partiendo del análisis de casos concretos."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Características de producciones culturales y artísticas a partir del análisis",
+     "texto": "Identificar y explicar las características de diversas producciones culturales y artísticas a partir del análisis de sus lenguajes y códigos propios."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Referentes comunes en distintas manifestaciones culturales y artísticas",
+     "texto": "Investigar y analizar la presencia de referentes comunes en distintas manifestaciones culturales y artísticas, comparando sus temas, lenguajes o intencionalidades."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Debatir sobre propuestas culturales y artísticas intercambiando opiniones y sentimientos",
+     "texto": "Debatir sobre diferentes propuestas culturales y artísticas, intercambiando las opiniones y los sentimientos experimentados, e incorporando juicios de valor vinculados a la apreciación estética de las obras de manera argumentada, constructiva y respetuosa."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Influencia de los nuevos lenguajes y tecnologías en la cultura y el arte",
+     "texto": "Argumentar la influencia y aportaciones que los nuevos lenguajes y tecnologías han incorporado en la cultura y el arte recientes, a partir del análisis crítico de diferentes producciones, valorando la actitud innovadora de las personas creadoras."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Repercusión social y económica de manifestaciones culturales y artísticas",
+     "texto": "Explorar, explicar y valorar la repercusión social y económica de diferentes manifestaciones culturales y artísticas, reflexionando sobre las oportunidades personales y profesionales que ofrecen."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Ámbitos y espacios de la práctica cultural y artística actual",
+     "texto": "Identificar una variedad de ámbitos y espacios en los que se desarrolla la práctica cultural y artística en la actualidad, analizando de qué modo condicionan las manifestaciones que acogen."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Explorar manifestaciones culturales y artísticas actuales con interés y respeto",
+     "texto": "Explorar diferentes manifestaciones culturales y artísticas actuales con interés, curiosidad y respeto, identificando su valor expresivo y comunicativo tanto de la individualidad de las personas creadoras, como de la sociedad en la que se producen."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Repercusiones medioambientales, sociales y económicas de la cultura y el arte",
+     "texto": "Explicar algunas de las repercusiones medioambientales, sociales y económicas de la cultura y el arte sobre la sociedad actual, explorando alternativas que favorezcan la consecución de los objetivos de desarrollo sostenible."
+    }
+   ]
+  }
+ ],
+ "cursoNota": "El anexo no indica el curso: materia sin curso fijo en el anexo."
+}

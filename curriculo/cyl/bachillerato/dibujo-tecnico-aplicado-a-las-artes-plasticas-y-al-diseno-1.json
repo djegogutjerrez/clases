@@ -1,0 +1,139 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 1,
+ "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño I",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "49760-49761"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Reconocer estructuras, formas y relaciones geométricas en la naturaleza, el entorno y el arte",
+     "texto": "Reconocer diferentes tipos de estructuras, formas y relaciones geométricas en la naturaleza, el entorno, el arte, en la arquitectura y el diseño, analizando su función y valorando la importancia dentro del contexto histórico."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Analizar las principales formas y construcciones geométricas del entorno",
+     "texto": "Analizar las principales formas y construcciones geométricas del entorno, comprendiendo las estructuras que los articulan y ordenan."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Conocer el mundo exterior y desarrollar la inteligencia espacial con el dibujo",
+     "texto": "Conocer el mundo exterior y beneficiarse en su desarrollo cognitivo y personal, ejercitando la inteligencia y la observación."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Dibujar formas poligonales, tangencias básicas y simetrías aplicadas al diseño",
+     "texto": "Dibujar formas poligonales sencillas en el plano y resolver tangencias básicas y simetrías aplicadas al diseño de formas, analizando las tangencias valorando la importancia de la limpieza y la precisión en el trazado."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Construir escalas y utilizarlas en ejercicios concretos",
+     "texto": "Construir escalas y utilizarlas en la ejecución de ejercicios concretos, comprendiendo el fundamento de las escalas, no sólo como concepto abstracto matemático sino para su aplicación en situaciones de la vida cotidiana, interpretando medidas reales sobre planos ya dibujados y elaborando dibujos tomados de la realidad."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Transmitir ideas y emociones con estudios, esbozos y apuntes del natural",
+     "texto": "Transmitir ideas, sentimientos y emociones mediante la realización de estudios, esbozos y apuntes del natural a mano alzada, identificando la geometría interna y externa de las formas, apreciando su importancia en el dibujo y respetando la proporción, el orden y el equilibrio entre los elementos que la forman."
+    },
+    {
+     "codigo": "2.4",
+     "resumen": "Transformaciones geométricas elementales: giro, traslación, homotecia y afinidad",
+     "texto": "Comprender las características de las transformaciones geométricas elementales (giro, traslación homotecia y afinidad), y aplicarlas en la resolución de problemas geométricos, analizando en distintos diseños de módulos los diferentes movimientos en el plano."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Características de los distintos sistemas de representación",
+     "texto": "Diferenciar las características de los distintos sistemas de representación, distinguiendo los sistemas de medida de los sistemas perspectivos, seleccionando en cada caso el sistema más apropiado a la finalidad de la representación."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Representar formas tridimensionales sencillas a partir de perspectivas, fotografías o piezas reales",
+     "texto": "Representar formas tridimensionales sencillas a partir de perspectivas, fotografías, piezas reales o espacios del entorno próximo, utilizando el sistema diédrico o, en su caso, el sistema de planos acotados, disponiendo de acuerdo con la norma las proyecciones suficientes para su definición e identificando sus elementos de manera inequívoca."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Representar objetos sencillos mediante sus vistas diédricas",
+     "texto": "Representar objetos sencillos mediante sus vistas diédricas, aplicando las relaciones espaciales de los elementos del sistema, evaluando el grado de abstracción adquirido y por tanto el dominio del sistema diédrico para representar en el plano elementos situados en el espacio."
+    },
+    {
+     "codigo": "3.4",
+     "resumen": "Perspectivas de formas tridimensionales a partir de piezas reales o de sus proyecciones",
+     "texto": "Representar perspectivas de formas tridimensionales a partir de piezas reales o definidas por sus proyecciones ortogonales, seleccionando la axonometría adecuada al propósito de la representación, disponiendo la posición de los ejes en función de la importancia relativa de las caras que se deseen mostrar y utilizando, en su caso, los coeficientes de reducción determinados."
+    },
+    {
+     "codigo": "3.5",
+     "resumen": "Diseñar envases sencillos en perspectiva isométrica o caballera",
+     "texto": "Diseñar envases sencillos, representándolos en perspectiva isométrica o caballera aplicando diferentes recursos gráficos o informáticos en función del tipo de producto que se quiere realizar y de las finalidades del mismo, reflexionando sobre el proceso realizado y el resultado obtenido."
+    },
+    {
+     "codigo": "3.6",
+     "resumen": "Representar perspectivas cónicas de formas tridimensionales y espacios del entorno",
+     "texto": "Representar perspectivas cónicas de formas tridimensionales a partir de espacios del entorno o definidas por sus proyecciones ortogonales, valorando el método seleccionado, considerando la orientación de las caras principales respecto al plano de cuadro y la repercusión de la posición del punto de vista sobre el resultado final."
+    },
+    {
+     "codigo": "3.7",
+     "resumen": "Dibujar ilustraciones o viñetas con perspectiva cónica",
+     "texto": "Dibujar ilustraciones o viñetas aplicando las técnicas de la perspectiva cónica en la representación de espacios, objetos o personas desde distintos puntos de vista, desarrollando la visión espacial y el trazado a mano alzada."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Bocetos y croquis como elementos de reflexión y búsqueda de alternativas",
+     "texto": "Realizar bocetos y croquis como elementos de reflexión e indagación de alternativas a las necesidades del proyecto, conforme a la norma UNE ISO, comunicando la forma y dimensiones de objetos, proponiendo ideas creativas y resolviendo problemas con autonomía."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Aplicar las normas nacionales, europeas e internacionales de representación",
+     "texto": "Aplicar las normas nacionales, europeas e internacionales, relacionándolas con los principios generales de representación, formatos, escalas, acotación y métodos de proyección ortográficos y axonométricos."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Documentar gráficamente objetos sencillos mediante vistas acotadas (normas UNE e ISO)",
+     "texto": "Documentar gráficamente objetos sencillos mediante sus vistas acotadas aplicando la normativa UNE e ISO en la utilización de sintaxis, escalas y formatos, valorando la importancia de usar un lenguaje técnico común."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Manejo de herramientas de dibujo vectorial 2D aplicadas a diseños",
+     "texto": "Adquirir destrezas en el manejo de herramientas y técnicas de dibujo vectorial en 2D, aplicándolos a la realización de proyectos de diseño."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Iniciarse en el modelado 3D con esculturas o instalaciones",
+     "texto": "Iniciarse en el modelado en 3D mediante el diseño de esculturas o instalaciones, valorando su potencial como herramienta de creación."
+    },
+    {
+     "codigo": "5.3",
+     "resumen": "Exportar e importar archivos de diseños personales y prepararlos para su impresión",
+     "texto": "Realizar la exportación e importación de archivos de diseños personales, preparándolos adecuadamente para su impresión."
+    }
+   ]
+  }
+ ]
+}

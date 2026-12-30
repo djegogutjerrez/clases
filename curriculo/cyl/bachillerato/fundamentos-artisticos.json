@@ -1,0 +1,155 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 0,
+ "materia": "Fundamentos Artísticos",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "49872-49874"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Valorar la diversidad en el arte: obras de épocas y culturas distintas",
+     "texto": "Explicar de forma respetuosa el enriquecimiento que supone la diversidad en el arte, estudiando obras de épocas y culturas distintas a partir de la vinculación con su contexto y analizando el concepto de arte al que responden."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Evolución de la concepción del arte en la historia",
+     "texto": "Argumentar la evolución de la concepción del arte en la historia, comparando con iniciativa sus significados en periodos y culturas diferentes y analizando sus semejanzas y diferencias."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Reflexión personal sobre el fenómeno artístico actual",
+     "texto": "Reflexionar y alcanzar una conclusión personal sobre el fenómeno artístico de la actualidad, analizando la diversidad de lenguajes, formatos y producciones del arte contemporáneo."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Funciones del arte a lo largo de la historia",
+     "texto": "Distinguir las funciones del arte a lo largo de la historia, analizando sin prejuicios su evolución a partir del estudio de diversas producciones artísticas de distintos estilos y épocas."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Singularidades de las manifestaciones culturales y artísticas y su función de identidad",
+     "texto": "Explicar las singularidades de diversas manifestaciones culturales y artísticas, relacionándolas con su función de forma abierta, crítica y respetuosa."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Elementos constituyentes de manifestaciones artísticas de distintos periodos y estilos",
+     "texto": "Identificar los elementos constituyentes de manifestaciones artísticas de diversos periodos y estilos, reconociendo las claves de sus lenguajes y justificando su relación con la época, artista o movimiento correspondiente."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Análisis formal, funcional y semántico de manifestaciones artísticas",
+     "texto": "Analizar formal, funcional y semánticamente, con criterio y sensibilidad, diferentes manifestaciones artísticas, haciendo uso de la terminología específica asociada a sus lenguajes."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "La obra de arte como testimonio cultural, desde distintas metodologías",
+     "texto": "Entender la obra de arte como un testimonio cultural, analizándola desde distintas metodologías y enriqueciendo así el disfrute de la misma."
+    },
+    {
+     "codigo": "3.4",
+     "resumen": "Reconocer las obras más representativas de los movimientos artísticos",
+     "texto": "Reconocer las obras más representativas de los distintos movimientos artísticos, identificando las características propias del estilo al que pertenece."
+    },
+    {
+     "codigo": "3.5",
+     "resumen": "Códigos visuales de las manifestaciones surgidas de los medios de comunicación de masas",
+     "texto": "Distinguir los códigos visuales empleados en las manifestaciones surgidas a partir de los medios de comunicación de masas, detectando las similitudes y particularidades con otras manifestaciones plásticas."
+    },
+    {
+     "codigo": "3.6",
+     "resumen": "Contemplar y analizar obras de arte en instituciones culturales",
+     "texto": "Contemplar y analizar directamente obras de arte expuestas en instituciones culturales, favoreciendo la sensibilización hacia la producción artística a través de la observación directa."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Analizar producciones artísticas de diversos estilos, épocas, medios y soportes",
+     "texto": "Analizar producciones artísticas de diversos estilos y épocas y realizadas en distintos medios y soportes, relacionándolas con su contexto social, geográfico e histórico de creación y explicando las posibles relaciones con obras de otras épocas y culturas."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Compartir las conclusiones de investigaciones sobre producciones artísticas",
+     "texto": "Compartir las conclusiones de investigaciones sobre producciones artísticas de diversos estilos y épocas y las relaciones con su contexto, usando los medios analógicos y digitales más adecuados."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Conservación del patrimonio cultural como fenómeno heterogéneo",
+     "texto": "Promover el interés y la necesidad de conservación del patrimonio cultural, entendiéndolo como un fenómeno heterogéneo y dinámico, destacando su papel como fuente de riqueza."
+    },
+    {
+     "codigo": "4.4",
+     "resumen": "Mujeres que han destacado en el campo artístico y su legado",
+     "texto": "Indagar e identificar a aquellas mujeres que hayan destacado en el campo artístico, valorando objetivamente su legado y comparando su proyección en la sociedad coetánea con la de hombres coetáneos a ellas."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Posibilidades expresivas del arte y su poder de transmisión de ideas y sentimientos",
+     "texto": "Explicar las diferentes posibilidades expresivas del arte y su poder de transmisión de ideas, conceptos, sentimientos y emociones a partir de obras de artistas de distintas épocas y estilos, analizando las distintas interpretaciones que se han dado de ellas."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Vincular producciones artísticas con experiencias vitales propias",
+     "texto": "Analizar producciones artísticas de diversos periodos y estilos, vinculándolas creativamente con experiencias vitales propias y ajenas y valorándolas como herramientas potenciadoras de la creatividad, la imaginación, la autoestima y el crecimiento personal."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Interpretar creaciones artísticas: forma, significado y contexto",
+     "texto": "Interpretar creaciones artísticas de distintos periodos y estilos, analizando su forma, su significado y su contexto de creación e incorporando las ideas, conocimientos, emociones y sentimientos propios."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Comparar interpretaciones de manifestaciones artísticas",
+     "texto": "Comparar las interpretaciones que se han dado de diversas manifestaciones artísticas, analizando los diferentes puntos de vista y proponiendo una valoración personal."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "criterios": [
+    {
+     "codigo": "7.1",
+     "resumen": "Plantear proyectos artísticos seleccionando estilos, técnicas y lenguajes",
+     "texto": "Plantear proyectos artísticos, individuales o colectivos, seleccionando los estilos, técnicas y lenguajes más adecuados de diversas disciplinas, y organizando y distribuyendo las tareas de manera razonada."
+    },
+    {
+     "codigo": "7.2",
+     "resumen": "Llevar a cabo con creatividad proyectos artísticos individuales o colectivos",
+     "texto": "Llevar a cabo con creatividad proyectos artísticos individuales o colectivos, materializando las ideas y objetivos planteados, aplicando los aprendizajes adquiridos, asumiendo los roles asignados y respetando, en su caso, las aportaciones de los demás."
+    }
+   ]
+  }
+ ],
+ "cursoNota": "El anexo no indica el curso: materia sin curso fijo en el anexo."
+}

@@ -1,0 +1,139 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 1,
+ "materia": "Griego I",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "49919-49921"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Aspectos fonológicos, morfosintácticos y léxicos básicos de la lengua griega",
+     "texto": "Comprender y asimilar, los aspectos fonológicos, morfosintácticos y léxicos básicos de la lengua griega, a través de una lectura directa de textos, identificando unidades lingüísticas regulares de la lengua y apreciando por comparación variantes y coincidencias con el castellano y otras lenguas conocidas por el alumnado, utilizando la retroversión como herramienta para la fijación de las estructuras lingüísticas elementales."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Traducciones directas o inversas de textos originales de dificultad progresiva",
+     "texto": "Realizar traducciones directas o inversas de dificultad adecuada y progresiva de textos o fragmentos originales sencillos, o convenientemente adaptados o anotados, con coherencia, corrección ortográfica, de puntuación y expresiva, seleccionando los equivalentes más adecuados en castellano o en griego."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Seleccionar con autonomía el significado apropiado de las palabras en la traducción",
+     "texto": "Seleccionar con progresiva autonomía y seguridad en la traducción de textos de dificultad creciente el significado más adecuado de palabras polisémicas, justificar la elección de acuerdo con la información cotextual o contextual, utilizando apropiadamente las herramientas de apoyo a la traducción en distintos soportes, tales como listas de vocabulario, glosarios, diccionarios, mapas o atlas, correctores ortográficos, gramáticas y libros de estilo."
+    },
+    {
+     "codigo": "1.4",
+     "resumen": "Revisar y corregir las traducciones propias y las de los compañeros",
+     "texto": "Revisar, y corregir de forma autónoma y consciente las traducciones propias y las de los compañeros y compañeras, y realizar propuestas razonables de mejora, argumentando los cambios sugeridos y empleando para ello terminología especializada a partir de la reflexión lingüística."
+    },
+    {
+     "codigo": "1.5",
+     "resumen": "Registrar progresos y dificultades de aprendizaje del griego y elegir estrategias",
+     "texto": "Registrar los progresos y dificultades de aprendizaje de la lengua griega, y conocer y seleccionar las estrategias más adecuadas y eficaces para superar las dificultades y afianzar los progresos, realizando actividades dirigidas a la planificación consolidación del propio aprendizaje, autoevaluación y coevaluación, como las propuestas en el Portfolio Europeo de las Lenguas (PEL) o en un diario de aprendizaje, haciéndolas explícitas y compartiéndolas."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Bases léxicas, sufijos y prefijos griegos más frecuentes y productivos",
+     "texto": "Identificar y conocer el significado de las bases léxicas más frecuentes y productivas, y de los principales sufijos y prefijos del griego clásico presentes en los procesos de derivación y composición en el castellano y otras lenguas de uso del alumno a partir de la lectura de textos en castellano y en griego."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Deducir el significado etimológico de términos de uso común o técnico",
+     "texto": "Deducir el significado etimológico de un término de uso común o técnico del vocabulario habitual, e inferir el significado de términos de nueva aparición o procedentes de léxico especializado aplicando, de manera guiada, estrategias de reconocimiento de étimos y formantes griegos atendiendo a los cambios fonéticos, morfológicos o semánticos que hayan tenido lugar, y usando de forma correcta las reglas de transliteración del griego al castellano y otras lenguas."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Influencia del griego en las lenguas modernas, de forma guiada",
+     "texto": "Reconocer y explicar de manera guiada la influencia del griego en la conformación de las lenguas modernas, identificando, analizando y comparando en estas los elementos lingüísticos comunes de origen griego, utilizando estrategias y conocimientos de las lenguas y lenguajes que conforman el repertorio del alumnado."
+    },
+    {
+     "codigo": "2.4",
+     "resumen": "Identificar prejuicios y estereotipos lingüísticos con actitud de respeto",
+     "texto": "Identificar prejuicios y estereotipos lingüísticos, adoptando una actitud de respeto y valoración positiva, a partir de criterios dados, de la diversidad lingüística y dialectal como parte fundamental de la riqueza y patrimonio culturales."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Leer, comprender y comentar de forma guiada textos de la literatura griega",
+     "texto": "Leer, comprender, interpretar y comentar de forma guiada textos y fragmentos de la literatura griega de géneros y temática diversos y de complejidad creciente, aplicando estrategias de análisis y reflexión que impliquen movilizar la propia experiencia, la comprensión del mundo y de la condición humana, y desarrollar la capacidad crítica, la sensibilidad estética y el hábito lector."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Características de los géneros y la literatura griega antigua en obras o fragmentos",
+     "texto": "Detectar, analizar y explicar en obras o fragmentos de la literatura griega antigua las principales características formales de los géneros, sus temas y tópicos, y los valores éticos y estéticos que transmiten, comparándolos con obras o fragmentos literarios de épocas posteriores desde un enfoque intertextual guiado."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Términos griegos que designan ideas fundamentales de la cultura",
+     "texto": "Identificar de forma aislada o sobre textos de diferentes formatos términos griegos que designan ideas fundamentales para el estudio y comprensión de la civilización helena, en los que se combinan conocimientos léxicos y culturales, tales como ἀρχή, δῆμος, μῦθος, λόγος, asimilando su significado, apreciando su relevancia y definiéndolos en su contexto (si lo hay) de manera guiada."
+    },
+    {
+     "codigo": "3.4",
+     "resumen": "Crear textos originales con intención literaria y conciencia de estilo",
+     "texto": "Crear, de manera individual o en grupo, textos originales con intención literaria y conciencia de estilo, en distintos soportes y con ayuda de otros lenguajes artísticos y audiovisuales, inspirados en la lectura de obras o fragmentos significativos de la civilización y cultura griega antiguas o que se refieran a ellas."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Hechos y procesos históricos y políticos de la sociedad griega antigua",
+     "texto": "Conocer, analizar y explicar, a partir de criterios dados, los hechos y procesos históricos y políticos de la sociedad helena, así como las principales líneas de pensamiento, religión, instituciones, modos de vida y costumbres más características del mundo griego, y acercarse de forma crítica a los personajes históricos más relevantes, utilizando elementos visuales y textuales."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Comparar y valorar críticamente semejanzas y diferencias entre el mundo griego antiguo y el actual",
+     "texto": "Comparar, explicar y valorar de forma crítica semejanzas y diferencias entre el mundo griego antiguo y el actual, incidiendo en las adaptaciones y cambios experimentados a la luz de la evolución de las sociedades y los derechos humanos, y favoreciendo el desarrollo de una cultura compartida y una ciudadanía comprometida con la memoria colectiva y los valores democráticos."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Importancia del legado griego en nuestra sociedad y su evolución",
+     "texto": "Reflexionar acerca de la importancia de los diferentes aspectos del legado griego en nuestra sociedad, de su evolución y asimilación, y debatir sobre ellos, cuestionándolos si fuera preciso, utilizando estrategias retóricas y oratorias de manera guiada, mediando entre posturas cuando sea necesario, seleccionando y contrastando información y experiencias veraces y mostrando interés, respeto y empatía por otras opiniones y argumentaciones."
+    },
+    {
+     "codigo": "4.4",
+     "resumen": "Planificar y elaborar trabajos de investigación de creciente complejidad",
+     "texto": "Planificar y elaborar trabajos de investigación de forma autónoma y de creciente complejidad en diferentes soportes sobre aspectos del legado de la civilización griega en el ámbito personal, religioso y sociopolítico localizando, seleccionando, contrastando y reelaborando información procedente de diferentes fuentes, valorando de forma crítica su fiabilidad y pertinencia, y respetando los principios de rigor y propiedad intelectual."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Legado material e inmaterial de la civilización griega antigua",
+     "texto": "Conocer e identificar el legado material e inmaterial de la civilización griega antigua, explicarlo y reconocerlo como fuente de inspiración de producciones culturales y artísticas posteriores, mediante el análisis de estas a partir de criterios dados."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Investigaciones guiadas sobre el patrimonio arqueológico, artístico y cultural griego",
+     "texto": "Planificar y llevar a cabo investigaciones guiadas sobre el patrimonio arqueológico, artístico y cultural heredado de la civilización griega, manifestando corrección, empatía, respeto e interés por los procesos de preservación y por aquellas actitudes cívicas que aseguran su sostenibilidad, y presentar los resultados a través de diferentes soportes."
+    },
+    {
+     "codigo": "5.3",
+     "resumen": "Explorar el legado griego en el entorno próximo",
+     "texto": "Planificar y llevar a cabo, tareas de exploración del legado griego en el entorno próximo del, a partir de criterios dados, en que se apliquen los conocimientos adquiridos, se reflexione sobre su relevancia y donde se muestren ejemplos de la pervivencia de la Antigüedad Clásica en su vida cotidiana, presentando los resultados a través de diferentes soportes."
+    }
+   ]
+  }
+ ]
+}

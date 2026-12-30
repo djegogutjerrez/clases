@@ -1,0 +1,139 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 2,
+ "materia": "Griego II",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "49925-49927"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Aspectos fonológicos, morfosintácticos y léxicos de la lengua griega a través de textos",
+     "texto": "Comprender y asimilar los aspectos fonológicos, morfosintácticos y léxicos de la lengua griega, a través de la lectura directa de textos, identificando tanto las unidades lingüísticas regulares y básicas, como las más complejas, especialmente las estructuras subordinadas, apreciando por comparación variantes y coincidencias con el castellano y otras lenguas conocidas por el alumnado y utilizando la retroversión como herramienta de aprendizaje."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Traducciones directas o inversas de textos literarios de dificultad media",
+     "texto": "Realizar traducciones directas o inversas de textos o fragmentos literarios de dificultad media, con coherencia, corrección ortográfica, de puntuación y expresiva, seleccionando equivalentes en castellano o en griego fieles al texto y próximos a su nivel literario."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Seleccionar el significado apropiado de palabras polisémicas y justificarlo",
+     "texto": "Seleccionar el significado apropiado de palabras polisémicas y justificar la decisión, con atención a la información cotextual, contextual o temática, utilizando de manera consciente y eficaz herramientas de apoyo al proceso de traducción en distintos soportes, tales como listas de vocabulario, léxicos de frecuencia, glosarios, diccionarios, mapas o atlas, correctores ortográficos, gramáticas y libros de estilo."
+    },
+    {
+     "codigo": "1.4",
+     "resumen": "Revisar críticamente las traducciones propias y las de los compañeros",
+     "texto": "Revisar de manera crítica las propias traducciones y las de los compañeros y compañeras, realizando propuestas de corrección y mejora, argumentando y explicando los cambios propuestos mediante el empleo de terminología especializada a partir de la reflexión lingüística sobre los elementos textuales y de contenido."
+    },
+    {
+     "codigo": "1.5",
+     "resumen": "Autoevaluación y coevaluación con el Portfolio Europeo de las Lenguas",
+     "texto": "Planificar de manera consciente actividades de autoevaluación y coevaluación como las propuestas en el Portfolio Europeo de las Lenguas (PEL), registrando de manera explícita en un diario de aprendizaje las dificultades y progresos en el aprendizaje de la lengua griega, seleccionando para ello las estrategias y herramientas más adecuadas y eficaces, a fin de compartirlas con el resto de compañeros."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Bases léxicas, prefijos y sufijos menos frecuentes a partir de textos",
+     "texto": "Identificar bases léxicas, prefijos y sufijos significativos pero menos frecuentes a partir de la lectura de textos en castellano y en griego."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Deducir y explicar el significado etimológico de términos de uso común y técnico",
+     "texto": "Deducir y explicar el significado etimológico de términos de uso común e inferir el significado de términos de nueva aparición o procedentes de léxico especializado de las distintas ramas del saber, aplicando con seguridad estrategias para el reconocimiento de étimos y formantes griegos, atendiendo a los cambios fonéticos, morfológicos o semánticos que hayan tenido lugar, empleando para ello la terminología lingüística más correcta y precisa."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Relación del griego con las lenguas modernas",
+     "texto": "Explicar la relación del griego con las lenguas modernas, identificando y analizando de manera segura y progresivamente autónoma los elementos léxicos comunes de origen griego y empleando con iniciativa las estrategias y conocimientos de otras lenguas y lenguajes que conforman el repertorio del alumnado."
+    },
+    {
+     "codigo": "2.4",
+     "resumen": "Análisis crítico de prejuicios y estereotipos lingüísticos",
+     "texto": "Profundizar en el análisis crítico de prejuicios y estereotipos lingüísticos, adoptando y promoviendo una actitud de conocimiento, respeto y valoración positiva de la diversidad lingüística y dialectal como parte esencial de la riqueza y patrimonio culturales."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Interpretar y comentar de forma autónoma textos de la literatura griega tras una lectura profunda",
+     "texto": "Interpretar y comentar, de manera progresivamente autónoma, a partir de una lectura profunda, comprensiva y crítica, obras completas y fragmentos literarios griegos seleccionados de diversos géneros y temáticas, y de complejidad creciente, aplicando estrategias de análisis y reflexión que impliquen movilizar la propia experiencia, comprender el mundo y la condición humana, y que permitan desarrollar la sensibilidad estética y el hábito lector."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Temas, tópicos y valores de obras completas o fragmentos literarios griegos",
+     "texto": "Analizar y explicar los temas, tópicos y valores presentes en obras completas o fragmentos literarios griegos de distintos géneros, comparándolos con producciones literarias de épocas posteriores y valorando su continuidad temática y su influencia ética y estética desde un enfoque intertextual."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Identificar y definir términos griegos presentes en textos literarios originales",
+     "texto": "Identificar y definir de manera progresivamente autónoma términos griegos presentes en textos literarios originales que designan ideas fundamentales para el estudio y comprensión de la civilización helena y cuyo aprendizaje combina conocimientos léxicos y culturales, asimilando su significado o significados precisos, así como su evolución y adaptación en la conformación del pensamiento europeo y occidental."
+    },
+    {
+     "codigo": "3.4",
+     "resumen": "Componer textos individuales o colectivos con intención literaria y conciencia de estilo",
+     "texto": "Componer textos individuales o colectivos con intención literaria y conciencia de estilo, en distintos soportes y con ayuda de otros lenguajes artísticos y audiovisuales, a partir de la lectura de obras o fragmentos significativos de cualquier época en los que se haya partido de la civilización y cultura griega como fuente de inspiración, compartiendo y comentando las creaciones con el resto del alumnado."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Procesos históricos, políticos e ideológicos, instituciones y modos de vida del mundo griego",
+     "texto": "Explicar los procesos históricos, políticos e ideológicos, las instituciones, los modos de vida y las costumbres de la sociedad helena, comparándolos con los de las sociedades actuales."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Valorar críticamente la evolución de los elementos heredados del mundo clásico",
+     "texto": "Valorar de manera crítica el desarrollo y los cambios experimentados en los elementos heredados del mundo clásico a la luz de la evolución de las sociedades y los derechos humanos, favoreciendo el desarrollo de una cultura compartida y una ciudadanía comprometida con la memoria colectiva y los valores democráticos."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Debatir sobre la importancia y la pervivencia de aspectos del legado griego",
+     "texto": "Debatir acerca de la importancia, pervivencia, evolución, asimilación o cuestionamiento de diferentes aspectos del legado griego en nuestra sociedad, utilizando estrategias retóricas y oratorias de manera consciente y progresivamente autónoma, mediando entre posturas cuando sea necesario, seleccionando y contrastando información y experiencias fiables y veraces, y mostrando interés, respeto y empatía por otras opiniones y argumentaciones."
+    },
+    {
+     "codigo": "4.4",
+     "resumen": "Trabajos de investigación sobre el legado de la civilización griega",
+     "texto": "Elaborar trabajos de investigación en diferentes soportes sobre aspectos del legado de la civilización griega en el ámbito personal, religioso y sociopolítico localizando, seleccionando, contrastando y reelaborando información procedente de diferentes fuentes, calibrando su fiabilidad y pertinencia y respetando los principios de rigor y propiedad intelectual."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Pervivencia del legado material e inmaterial de la civilización griega",
+     "texto": "Identificar y explicar de manera consciente y autónoma la pervivencia de elementos del legado material e inmaterial de la civilización griega antigua, mediante el análisis de producciones literarias, filosóficas y plásticas de épocas posteriores, reconociéndolos como fuente de inspiración."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Investigar de forma autónoma el patrimonio histórico, arqueológico, artístico y cultural heredado",
+     "texto": "Investigar de manera autónoma sobre el patrimonio histórico, arqueológico, artístico y cultural heredado de la civilización griega, mostrando actitudes empáticas y respetuosas, e interés por los procesos de preservación y por aquellas actitudes cívicas que aseguran su sostenibilidad."
+    },
+    {
+     "codigo": "5.3",
+     "resumen": "Explorar el legado griego en el entorno del alumnado",
+     "texto": "Explorar el legado griego en el entorno del alumnado, a partir de los conocimientos adquiridos, presentando ejemplos de la pervivencia de la Antigüedad Clásica en la vida cotidiana y reflexionando sobre su repercusión en la actividad social y formativa de las personas, mostrando y compartiendo los resultados a través de diferentes soportes."
+    }
+   ]
+  }
+ ]
+}

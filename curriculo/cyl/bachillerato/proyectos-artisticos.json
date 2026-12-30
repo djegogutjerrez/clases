@@ -1,0 +1,120 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 0,
+ "materia": "Proyectos Artísticos",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "50182-50184"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Generar y perfeccionar ideas de proyecto con bocetos y maquetas",
+     "texto": "Generar y perfeccionar ideas de proyecto, consultando distintas fuentes, elaborando bocetos y maquetas, y experimentando con las técnicas y estrategias artísticas más adecuadas en cada caso."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Seleccionar una propuesta justificando su relevancia artística, viabilidad y recursos",
+     "texto": "Seleccionar una propuesta concreta para un proyecto, justificando su relevancia artística, su viabilidad, su sostenibilidad y su adecuación a la intención con la que fue concebida y a las características del marco de recepción previsto."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Iniciarse en el trabajo de campo de disciplinas de gestión y difusión del patrimonio",
+     "texto": "Iniciarse en el trabajo de campo de diferentes disciplinas que intervienen en la gestión, y difusión del patrimonio más cercano favoreciendo la reflexión sobre el valor, las posibilidades de intervención, la conservación, difusión, respeto y futuro del mismo."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Plan de trabajo de un proyecto artístico: fases y soluciones",
+     "texto": "Establecer el plan de trabajo de un proyecto artístico, organizando correctamente sus fases, evaluando su sostenibilidad y ajustándolo a los plazos, a las características del espacio y, en su caso, al presupuesto previsto."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Soluciones creativas en la organización de un proyecto artístico",
+     "texto": "Proponer soluciones creativas en la organización de un proyecto artístico, buscando el máximo aprovechamiento de los recursos disponibles y el patrimonio cercano como elemento de intervención."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Participar en proyectos artísticos individuales o colectivos asumiendo funciones",
+     "texto": "Participar activamente en la realización de proyectos artísticos, individuales o colectivos, asumiendo diferentes funciones y seleccionando los espacios, las técnicas, los medios y los soportes más adecuados."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Explicar la intención expresiva o funcional del proyecto y sus efectos",
+     "texto": "Explicar, de forma razonada, la intención expresiva o funcional de un proyecto artístico, detallando los efectos que se espera que este tenga en el entorno, sus limitaciones y sus posibilidades."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Argumentar las decisiones de ejecución del proyecto",
+     "texto": "Argumentar las decisiones relativas a la ejecución del proyecto, asegurando la coherencia de estas decisiones con la intención expresiva o funcional y con los efectos esperados."
+    },
+    {
+     "codigo": "3.4",
+     "resumen": "Oportunidades de desarrollo personal, social, académico o profesional en el ámbito artístico",
+     "texto": "Identificar oportunidades de desarrollo personal, social, académico o profesional relacionadas con el ámbito artístico, comprendiendo su valor añadido y expresando la opinión personal de forma crítica y respetuosa."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Compartir las fases del proyecto con diversos medios y soportes",
+     "texto": "Compartir, a través de diversos medios y soportes, las distintas fases del proyecto, poniéndolo en relación con el resultado final esperado y recabando, de manera abierta y respetuosa, las críticas, los comentarios y las aportaciones de mejora formuladas por distintas personas, incluido el público receptor."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Valorar las críticas y aportaciones de mejora recibidas",
+     "texto": "Valorar las críticas, los comentarios y las aportaciones de mejora recibidas, incorporando de manera justificada aquellas que redunden en beneficio del proyecto y de su repercusión en el entorno."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Evaluar la repercusión del proyecto en el entorno",
+     "texto": "Evaluar la repercusión que el proyecto ha tenido en el entorno, considerando las valoraciones del público receptor y analizando el logro de la intención inicial planteada, así como la pertinencia de las soluciones puestas en práctica ante las dificultades afrontadas a lo largo del proceso."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Seleccionar fuentes para el proyecto justificando su utilidad",
+     "texto": "Seleccionar diversas fuentes para la elaboración del proyecto, justificando su utilidad teórica, informativa o inspiradora y sus referencias históricas."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Elaborar la documentación necesaria para desarrollar el proyecto",
+     "texto": "Elaborar la documentación necesaria para desarrollar un proyecto artístico, considerando las posibilidades de aplicación y ajustándose a los modelos más adecuados."
+    },
+    {
+     "codigo": "5.3",
+     "resumen": "Registrar las fases del proyecto con enfoque reflexivo y de autoevaluación",
+     "texto": "Registrar las distintas fases del proyecto, adoptando un enfoque reflexivo y de autoevaluación."
+    },
+    {
+     "codigo": "5.4",
+     "resumen": "Archivar la documentación garantizando su accesibilidad",
+     "texto": "Archivar correctamente la documentación, garantizando la accesibilidad y la facilidad de su recuperación."
+    }
+   ]
+  }
+ ],
+ "cursoNota": "El anexo no indica el curso: materia sin curso fijo en el anexo."
+}

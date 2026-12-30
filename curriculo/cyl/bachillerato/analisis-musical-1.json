@@ -1,0 +1,119 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 1,
+ "materia": "Análisis Musical I",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "49612-49613"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Identificar los elementos de una obra musical y su función en la composición",
+     "texto": "Identificar los elementos que constituyen una obra musical y su función dentro de la composición a través de la escucha activa y con apoyo de la partitura."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Describir las características musicales básicas de una obra mediante la escucha activa y la partitura",
+     "texto": "Describir las características musicales básicas de una obra a partir de la escucha activa y el estudio de partituras, analizando sus elementos constitutivos y estructurando el discurso musical."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Analizar de forma guiada obras musicales: estructura formal y procedimientos compositivos",
+     "texto": "Analizar, de forma guiada, obras musicales, identificando la estructura formal y los procedimientos compositivos utilizados."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Asociar las obras analizadas con su contexto de creación, autor y época",
+     "texto": "Asociar las obras analizadas con su contexto de creación, investigando sobre su autor o autora y su época."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Trabajos de investigación sobre análisis y contextualización estilística de obras",
+     "texto": "Elaborar trabajos de investigación, individuales o en grupo, sobre análisis y contextualización estilística de obras musicales, utilizando una terminología adecuada, consultando las fuentes de información precisas para su elaboración."
+    },
+    {
+     "codigo": "2.4",
+     "resumen": "Reconocer el estilo de una obra mediante la partitura y explicar cómo está construida",
+     "texto": "Reconocer el estilo de una obra mediante la partitura y explicar el modo en que está construida, entendiendo la relación entre la estructura y los elementos y procedimientos utilizados."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Expresar una opinión propia, informada y fundamentada sobre las obras analizadas",
+     "texto": "Expresar una opinión propia, informada y fundamentada, sobre las obras analizadas, utilizando un vocabulario musical adecuado."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Publicar reseñas musicales en medios analógicos y digitales respetando los derechos de autor",
+     "texto": "Publicar reseñas musicales en los medios disponibles, analógicos y digitales, respetando los derechos de autor y la propiedad intelectual."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Participar en la difusión cultural colaborando como analistas críticos en actividades musicales",
+     "texto": "Participar activamente en los procesos de difusión cultural, colaborando como analistas críticos en los proyectos musicales del centro."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Reproducir patrones melódicos, rítmicos, armónicos y formales de las obras analizadas",
+     "texto": "Reproducir patrones melódicos, rítmicos, armónicos y formales de obras analizadas, aplicando estrategias de memorización y utilizando la interpretación vocal, corporal o instrumental en proyectos musicales grupales."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Improvisar breves estructuras y creaciones musicales partiendo del conocimiento de sus elementos",
+     "texto": "Improvisar breves estructuras y creaciones musicales partiendo del conocimiento de sus elementos fundamentales y del establecimiento de relaciones entre los mismos."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Generar nuevas ideas musicales combinando patrones melódicos, rítmicos, armónicos y formales",
+     "texto": "Generar nuevas ideas musicales, combinando patrones melódicos, rítmicos, armónicos y formales previamente analizados e interiorizados."
+    },
+    {
+     "codigo": "4.4",
+     "resumen": "Utilizar de forma guiada las tecnologías digitales en la composición musical",
+     "texto": "Utilizar, de forma guiada, las tecnologías digitales en la composición musical."
+    },
+    {
+     "codigo": "4.5",
+     "resumen": "Mantener correctos hábitos de escucha, audición e interpretación musical",
+     "texto": "Mantener unos correctos hábitos de escucha, de audición y e interpretación musical, respetando el valor del silencio y fomentando la escucha activa."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Identificar las funciones de la música cuando se asocia con otras formas de expresión (cine, publicidad…)",
+     "texto": "Identificar las funciones que cumple la música cuando se asocia con otras formas de expresión (cine, teatro, danza…), analizando sus características y el efecto que genera en el espectador."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Expresar libremente las emociones y sentimientos producidos por la música escuchada",
+     "texto": "Expresar libremente y con actitud abierta las emociones y sentimientos producidos por la música escuchada, utilizando argumentos que muestren el desarrollo del pensamiento crítico, y estableciendo un vínculo con otras manifestaciones artísticas."
+    }
+   ]
+  }
+ ]
+}

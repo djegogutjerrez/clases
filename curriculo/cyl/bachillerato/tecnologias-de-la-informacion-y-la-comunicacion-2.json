@@ -1,0 +1,74 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 2,
+ "materia": "Tecnologías de la Información y la Comunicación II",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "50269-50270"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Generar sitios web de nivel avanzado con contenido multimedia (HTML, CSS, JavaScript)",
+     "texto": "Generar sitios web de un nivel avanzado con contenido multimedia, usando edición de código HTML, CSS y JavaScript, depurando errores, integrando widgets externos, optimizando la experiencia de usuario y alojando el contenido en servidores web utilizando sistemas de transferencia de archivos."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Publicar contenidos web breves (textos, fotos, vídeo, música…) de forma eficaz",
+     "texto": "Publicar contenidos web breves (textos, fotos, diálogos, links, citaciones, vídeo y música) de forma rápida, visual y comunicativamente eficaz, usando plataformas online de microblogging, optimizando la experiencia de usuario y ofreciendo la posibilidad de interactuar con otras plataformas y redes sociales."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Crear contenidos multimedia en entornos colaborativos (Cloud Computing)",
+     "texto": "Crear contenidos multimedia a través de entornos colaborativos (Cloud Computing), usando de modo eficaz plataformas online que permitan la edición multiusuario, la revisión, el control de cambios y los comentarios de retroalimentación."
+    },
+    {
+     "codigo": "1.4",
+     "resumen": "Insertar geolocalizaciones en webs creadas con HTML",
+     "texto": "Insertar eficazmente geolocalizaciones en webs creadas con lenguaje HTML, empleando interfaces de programación de aplicaciones que faciliten la generación de código y ofrezcan una adecuada experiencia de usuario."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Crear una base de datos previamente diseñada con herramientas adecuadas",
+     "texto": "Crear una base de datos previamente diseñada, usando herramientas adecuadas, y prestando atención a la entrada, la salida, la integridad y la seguridad de los datos, respetando, además, las licencias y derechos de autor."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Maquetar documentos eficientes en capacidad comunicativa",
+     "texto": "Maquetar documentos eficientes en lo que a su capacidad comunicativa se refiere, haciendo uso de programas adecuados, y respetando las licencias y los derechos de autor."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Crear aplicaciones de realidad aumentada a partir de marcadores, activadores y conexiones a Internet",
+     "texto": "Crear aplicaciones de realidad aumentada a partir de marcadores, activadores y conexiones a Internet, incorporando elementos propios de la realidad virtual, discriminando los diversos usos de estas aplicaciones, optimizando la experiencia de usuario, y respetando las licencias y los derechos de autor."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Desarrollar programas en un lenguaje de programación textual con diversos entornos",
+     "texto": "Desarrollar programas en un lenguaje de programación textual, empleando diversos entornos integrados de desarrollo, respetando su sintaxis y depurando los posibles errores, prestando especial atención a los derechos de autor y a las licencias."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Desarrollar aplicaciones de aprendizaje automático (machine learning)",
+     "texto": "Desarrollar aplicaciones propias del aprendizaje automático (machine learning), reconociendo patrones en textos, números, imágenes y sonidos, utilizando las herramientas adecuadas y exportando el modelo final a aplicaciones."
+    }
+   ]
+  }
+ ]
+}

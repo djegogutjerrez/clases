@@ -1,0 +1,120 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 0,
+ "materia": "Empresa y Diseño de Modelos de Negocio",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "49823-49824"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Importancia de la actividad empresarial y el emprendimiento en la economía actual",
+     "texto": "Comprender la importancia de la actividad empresarial y el emprendimiento dentro de la economía actual, reconociendo el poder de transformación que ejercen en la sociedad y reflexionando sobre el valor de la innovación y la digitalización."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Papel de la I+D+i en el desarrollo social y empresarial",
+     "texto": "Analizar el papel de la I+D+i en el desarrollo social y empresarial, identificando nuevas tendencias y tecnologías que tienen un alto impacto en la economía."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Capacidad de adaptación de las empresas a los cambios del entorno",
+     "texto": "Valorar la capacidad de adaptación ágil, responsable y sostenible de las empresas a los cambios del entorno y a las exigencias del mercado, investigando el entorno económico y social y su influencia en la actividad empresarial."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Tipos de empresa, elementos, funciones y formas jurídicas",
+     "texto": "Conocer los distintos tipos de empresa, sus elementos y funciones, así como las formas jurídicas que adoptan, relacionando con cada una de ellas las responsabilidades legales de sus propietarios y gestores y las exigencias de capital."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Características del entorno en el que la empresa desarrolla su actividad",
+     "texto": "Identificar y analizar las características del entorno en el que la empresa desarrolla su actividad, explicando, a partir de ellas, las distintas estrategias y decisiones adoptadas y las posibles implicaciones sociales y medioambientales de su actividad."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Proponer un modelo de negocio diferenciado para las necesidades actuales",
+     "texto": "Proponer un modelo de negocio o de gestión diferenciado que permita dar respuesta a las necesidades actuales, comparando distintos modelos y utilizando estrategias y herramientas de diseño creativo."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Características organizativas y funcionales de la empresa y sus decisiones",
+     "texto": "Analizar las características organizativas y funcionales de la empresa, analizando a partir de ellas, las decisiones de planificación, gestión y optimización de actividades, recursos y asociaciones clave del modelo de negocio."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Decisiones sobre procesos productivos: eficiencia y productividad",
+     "texto": "Analizar y tomar decisiones sobre los procesos productivos desde la perspectiva de la eficiencia y la productividad, definiendo el soporte necesario para hacer realidad el modelo de negocio."
+    },
+    {
+     "codigo": "3.4",
+     "resumen": "Características del mercado: propuesta de valor, canales y relaciones",
+     "texto": "Analizar las características del mercado y explicar, de acuerdo con ellas, la propuesta de valor, canales, relaciones con clientes y fuentes de ingresos del modelo de negocio."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Gestionar la información para la toma de decisiones",
+     "texto": "Gestionar eficazmente la información y facilitar el proceso de toma de decisiones a partir de la información obtenida, tanto en el ámbito interno como externo de la empresa, aplicando estrategias y nuevas fórmulas comunicativas."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Estrategias de comunicación aplicadas al mundo empresarial",
+     "texto": "Seleccionar estrategias de comunicación aplicadas al mundo empresarial, utilizando nuevas fórmulas comunicativas que faciliten la gestión eficaz de la información y la trasmisión de la misma a otros."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Exponer el proyecto de modelo de negocio con las herramientas necesarias",
+     "texto": "Exponer el proyecto de modelo de negocio llevado a cabo utilizando las herramientas necesarias que permitan despertar el interés y cautivar a los demás con la propuesta de valor presentada."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Validar la propuesta del modelo de negocio en un contexto determinado",
+     "texto": "Validar la propuesta del modelo de negocio diseñado dentro de un contexto determinado, definiéndolo a partir de las tendencias clave del momento, la situación macroeconómica, el mercado y la competencia, comprendiendo todo el proceso llevado a cabo y aplicando técnicas de estudio previsional y herramientas de análisis empresarial."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Estructura de ingresos y costes, beneficio y umbral de rentabilidad",
+     "texto": "Determinar previsionalmente la estructura de ingresos y costes, calculando su beneficio y umbral de rentabilidad, a partir del modelo de negocio planteado."
+    },
+    {
+     "codigo": "5.3",
+     "resumen": "Elaborar un plan de negocio básico sobre un escenario simulado",
+     "texto": "Elaborar un plan de negocio básico sobre un escenario simulado concreto, justificando las decisiones tomadas."
+    },
+    {
+     "codigo": "5.4",
+     "resumen": "Analizar la situación económico-financiera a partir del balance y la cuenta de resultados",
+     "texto": "Analizar y explicar la situación económico-financiera, a partir de la información recogida tanto en el balance como en la cuenta de pérdidas y ganancias e indicando las posibles soluciones a los desequilibrios encontrados."
+    }
+   ]
+  }
+ ],
+ "cursoNota": "El anexo no indica el curso: materia sin curso fijo en el anexo."
+}

@@ -1,0 +1,154 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 2,
+ "materia": "Psicología",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "50191-50193"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Origen y desarrollo histórico de la Psicología hasta constituirse como ciencia",
+     "texto": "Explicar el origen y el desarrollo histórico de la Psicología hasta constituirse como ciencia independiente, conociendo las principales escuelas psicológicas, valorando las técnicas y los métodos psicológicos a través del análisis crítico de textos."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Dimensión teórica y práctica de la Psicología: objetivos, ramas y métodos",
+     "texto": "Distinguir la dimensión teórica y práctica de la Psicología, identificando los objetivos, ramas y métodos, en relación, como ciencia multidisciplinar, con otras ciencias cuyo fin es la comprensión de los fenómenos humanos, como la Filosofía, Biología, Antropología y Economía, estableciendo relaciones interdisciplinares."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Aportaciones más importantes de la Psicología desde sus inicios hasta hoy",
+     "texto": "Reconocer y expresar las aportaciones más importantes de la Psicología, desde sus inicios hasta la actualidad, identificando los principales problemas planteados y las soluciones aportadas por las diferentes corrientes psicológicas contemporáneas y realizando un análisis crítico de textos significativos y breves de contenido psicológico, identificando las problemáticas planteadas y relacionándolas con lo estudiado en la unidad."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Evolución del cerebro humano desde un enfoque antropológico",
+     "texto": "Explicar, desde un enfoque antropológico, la evolución del cerebro humano distinguiendo sus características específicas de las de otros animales, describiendo la importancia del desarrollo neurológico y las consecuencias que de ellas se derivan."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Investigaciones del cerebro y su impacto en el avance científico",
+     "texto": "Entender y valorar las diferentes investigaciones del cerebro y su impacto en el avance científico acerca de la explicación de la conducta, mediante la descripción de enfermedades y trastornos mentales, conociendo las técnicas desarrolladas para su tratamiento."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Bases genéticas que determinan la conducta humana",
+     "texto": "Comprender y reconocer algunas de las bases genéticas que determinan la conducta humana, apreciando la relación de causa y efecto que puede existir entre ambas y destacando el origen de algunas enfermedades producidas por alteraciones genéticas."
+    },
+    {
+     "codigo": "2.4",
+     "resumen": "Influencia del sistema endocrino sobre el cerebro y el comportamiento",
+     "texto": "Investigar la influencia del sistema endocrino sobre el cerebro y los comportamientos derivados de ello, valorando la importancia de la relación entre ambos."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Funcionamiento de los sentidos y la percepción como proceso constructivo",
+     "texto": "Conocer el funcionamiento de los sentidos y comprender la percepción humana como un proceso constructivo eminentemente subjetivo y limitado, en el cual tiene su origen el conocimiento sobre la realidad, distinguiendo las aportaciones de las principales teorías sobre la percepción y apreciando la relevancia que tienen las influencias individuales y sociales en la misma."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Estructura, tipos y funcionamiento de la memoria humana",
+     "texto": "Conocer y analizar la estructura, tipos y funcionamiento de la memoria humana investigando las aportaciones de algunas teorías actuales, comprendiendo el origen y los factores que influyen en el desarrollo de esta capacidad en el ser humano y utilizando sus aportaciones en su propio aprendizaje."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "El sueño y los estados alterados de conciencia",
+     "texto": "Comprender las características del sueño y de los estados alterados de conciencia motivados por el consumo de drogas, valorando críticamente los factores que conducen a su uso y abuso, y las consecuencias de su consumo, mediante el desarrollo de la autonomía y el criterio propio frente a las presiones sociales."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Principales teorías sobre el aprendizaje y sus factores",
+     "texto": "Conocer las principales teorías sobre el aprendizaje, identificando los factores que cada una de ellas considera determinantes en este proceso, iniciándose en la comprensión de este fenómeno, comprobando sus aplicaciones en el campo social y utilizando sus conocimientos para mejorar su propio aprendizaje."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Procesos cognitivos superiores: inteligencia y pensamiento",
+     "texto": "Comprender los procesos cognitivos superiores del ser humano, como la inteligencia y el pensamiento, mediante el conocimiento de algunas teorías explicativas de su naturaleza y desarrollo, distinguiendo los factores que influyen en él e investigando críticamente la eficacia de las técnicas de medición utilizadas y el concepto de."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Aspectos positivos y negativos de la inteligencia artificial",
+     "texto": "Evaluar los aspectos positivos y negativos de la inteligencia artificial, identificando los peligros que puede representar, evitando la equivocada humanización de las máquinas pensantes y la deshumanización de las personas, y analizando las diferencias y similitudes entre los lenguajes, el razonamiento y la creatividad humana y artificial."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Teorías sobre la motivación, su clasificación y relaciones",
+     "texto": "Seleccionar información acerca de las teorías sobre la motivación, su clasificación y su relación con otros procesos cognitivos y la frustración, valorando la importancia de la motivación en el ámbito educativo y laboral."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Teorías de la personalidad: semejanzas y diferencias",
+     "texto": "Describir, estableciendo semejanzas y diferencias, las diversas teorías de la personalidad reconociendo sus aportaciones y distinguiendo los cambios que se producen en cada fase de desarrollo valorando críticamente las limitaciones de algunos métodos y estrategias para la evaluación de la personalidad."
+    },
+    {
+     "codigo": "5.3",
+     "resumen": "La complejidad de definir un trastorno mental",
+     "texto": "Entender y reflexionar sobre la complejidad que implica definir qué es un trastorno mental, describiendo algunos de los factores genéticos, ambientales y evolutivos implicados, conociendo las perspectivas psicopatológicas y sus métodos de estudio."
+    },
+    {
+     "codigo": "5.4",
+     "resumen": "Tipos de afectos y origen de algunos trastornos emocionales",
+     "texto": "Reconocer y valorar los distintos tipos de afectos, así como el origen de algunos trastornos emocionales, valorando la repercusión que tiene en nuestro desarrollo vital y personal y especificando sus determinantes hereditarios y aprendidos."
+    },
+    {
+     "codigo": "5.5",
+     "resumen": "Importancia de las relaciones afectivas en el desarrollo y la maduración",
+     "texto": "Apreciar la importancia que, en el desarrollo y maduración del individuo, tienen las relaciones afectivas y sexuales, promoviendo actitudes maduras, igualitarias y tolerantes ante la diversidad sexual."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Dimensión social del ser humano y diferencias culturales",
+     "texto": "Comprender y apreciar la dimensión social del ser humano y las diferencias culturales valorando su impacto en el comportamiento de los individuos."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Procesos psicológicos de las masas: naturaleza y pautas de comportamiento",
+     "texto": "Conocer y valorar los procesos psicológicos de las masas, su naturaleza, características y pautas de comportamiento, reconociendo las situaciones de vulnerabilidad en las que el individuo pueda perder el control sobre sus propios actos, elaborando conclusiones acerca del poder de persuasión que producen las masas."
+    },
+    {
+     "codigo": "6.3",
+     "resumen": "Importancia actual de la Psicología en el campo laboral y el desarrollo organizacional",
+     "texto": "Entender y describir la importancia que actualmente tiene la Psicología en el campo laboral y el desarrollo organizacional, identificando los errores psicológicos que se producen en su gestión, buscando los recursos adecuados para afrontar los problemas y valorando la importancia del liderazgo como condición necesaria para la gestión de las empresas."
+    },
+    {
+     "codigo": "6.4",
+     "resumen": "Criterio propio sobre las comunidades virtuales y las redes sociales",
+     "texto": "Generar un criterio propio, analizando las comunidades virtuales y las redes sociales, reconociéndolos como nuevos espacios colectivos con dinámicas propias y generadores, tanto de oportunidades como de riesgos, investigando críticamente en páginas de internet."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 2,
+ "materia": "Análisis Musical II",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "49614-49616"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Describir las características musicales de una obra mediante la escucha activa y el estudio de partituras",
+     "texto": "Describir las características musicales de una obra a partir de la escucha activa y el estudio de partituras, analizando sus elementos constitutivos y la función que estos cumplen dentro de la composición."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Comparar elementos y características musicales de diferentes obras",
+     "texto": "Comparar los elementos constitutivos y las características musicales de diferentes obras, estableciendo analogías y diferencias entre ellas, a partir de la escucha activa y del estudio de partituras."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Identificar auditivamente los principales procedimientos generadores de la forma",
+     "texto": "Identificar auditivamente los principales procedimientos generadores de la forma, determinando los procesos utilizados por el compositor de la obra."
+    },
+    {
+     "codigo": "1.4",
+     "resumen": "Reconocer la forma de una obra o fragmento explicando sus características y contexto",
+     "texto": "Reconocer la forma de una obra o fragmento escuchado, explicando sus características y contextualizándola en su periodo histórico y artístico, utilizando un lenguaje concreto y adecuado."
+    },
+    {
+     "codigo": "1.5",
+     "resumen": "Distinguir el timbre de instrumentos y voces y los planos sonoros",
+     "texto": "Distinguir el timbre de los diferentes instrumentos y voces, describiendo los diversos planos sonoros a través de una terminología adecuada."
+    },
+    {
+     "codigo": "1.6",
+     "resumen": "Percibir procedimientos de tensión/distensión, cadencias y puntos culminantes de una obra",
+     "texto": "Percibir los procedimientos de tensión/distensión, cadencias y puntos culminantes de una obra utilizados por el compositor, identificándolos en la partitura."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Distinguir los principales géneros y estilos musicales de la historia",
+     "texto": "Distinguir los principales géneros y estilos musicales que se desarrollan en la historia, analizando los factores que inciden en la evolución de las formas musicales."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Asociar las obras analizadas con un género, un estilo y un contexto de creación",
+     "texto": "Asociar las obras analizadas con un género, un estilo y un contexto de creación determinados, identificando, de forma autónoma, la estructura formal y los procedimientos compositivos utilizados."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Realizar la crítica de un concierto o de una audición",
+     "texto": "Realizar la crítica de un concierto o de una audición, complementando lo escuchado y lo trabajado en clase con aportaciones personales y documentación buscada por el alumnado."
+    },
+    {
+     "codigo": "2.4",
+     "resumen": "Reconocer las influencias entre diferentes géneros y estilos",
+     "texto": "Reconocer las influencias entre diferentes géneros y estilos, valorando las relaciones existentes entre ellos."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Expresar juicios personales argumentados sobre las obras analizadas con vocabulario específico",
+     "texto": "Expresar juicios personales sobre las obras analizadas, argumentando la opinión propia y utilizando una terminología musical adecuada."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Justificar la opinión propia investigando y seleccionando la información",
+     "texto": "Justificar la opinión propia sobre las obras analizadas, investigando y seleccionando la información más pertinente a partir de medios analógicos y digitales."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Publicar críticas musicales y comentarios propios en medios analógicos y digitales",
+     "texto": "Publicar críticas musicales y comentarios propios en los medios disponibles, analógicos y digitales, respetando los derechos de autor y la propiedad intelectual."
+    },
+    {
+     "codigo": "3.4",
+     "resumen": "Usar métodos y técnicas de análisis musical con herramientas tecnológicas",
+     "texto": "Usar diferentes métodos y técnicas aplicados al análisis musical y con la ayuda de herramientas tecnológicas, demostrando autonomía para contribuir en la difusión, divulgación y apreciación del patrimonio musical."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Realizar improvisaciones sencillas o pequeñas composiciones en proyectos musicales grupales",
+     "texto": "Realizar improvisaciones sencillas o pequeñas composiciones, en proyectos musicales grupales, utilizando los procedimientos compositivos fundamentales y aplicando patrones melódicos, rítmicos, armónicos y formales previamente analizados e interiorizados."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Utilizar de forma eficaz las tecnologías digitales en la composición musical",
+     "texto": "Utilizar, de forma eficaz, las tecnologías digitales en la composición musical."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Mantener correctos hábitos de escucha, audición e interpretación musical",
+     "texto": "Mantener unos correctos hábitos de escucha, de audición y de interpretación musical, respetando el valor del silencio, favoreciendo la escucha activa."
+    },
+    {
+     "codigo": "4.4",
+     "resumen": "Interpretar obras musicales atendiendo a los parámetros de la expresión musical",
+     "texto": "Interpretar obras musicales, atendiendo a los parámetros propios de la expresión musical, fomentando los buenos hábitos de la escucha."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Analizar los usos terapéuticos de la música y su incidencia en la salud",
+     "texto": "Analizar los usos terapéuticos de la música y cómo inciden determinados rasgos musicales en la salud y las emociones, a partir de la información obtenida en fuentes de información fiables."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Describir las características de la música con fines terapéuticos con ejemplos",
+     "texto": "Describir las características de la música que se utiliza con fines terapéuticos, analizando ejemplos de obras y relacionando sus rasgos con posibles efectos en el oyente."
+    },
+    {
+     "codigo": "5.3",
+     "resumen": "Describir las emociones y sentimientos que produce la música a través del análisis de obras",
+     "texto": "Describir las emociones y sentimientos producidos por la música a través del análisis de diversas manifestaciones artísticas en diferentes soportes."
+    }
+   ]
+  }
+ ]
+}

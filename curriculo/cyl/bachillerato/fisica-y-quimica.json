@@ -1,0 +1,130 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 0,
+ "materia": "Física y Química",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "49860-49861"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Aplicar leyes y teorías científicas al análisis de fenómenos fisicoquímicos cotidianos",
+     "texto": "Aplicar las leyes y teorías científicas en el análisis de fenómenos fisicoquímicos cotidianos, comprendiendo las causas que los producen y explicándolas utilizando diversidad de soportes y medios de comunicación."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Resolver problemas fisicoquímicos de situaciones cotidianas",
+     "texto": "Resolver problemas fisicoquímicos planteados a partir de situaciones cotidianas, aplicando las leyes y teorías científicas para encontrar y argumentar las soluciones, expresando adecuadamente los resultados."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Identificar problemas del entorno y buscar soluciones sostenibles desde la física y la química",
+     "texto": "Identificar situaciones problemáticas en el entorno cotidiano, emprender iniciativas y buscar soluciones sostenibles desde la física y la química, analizando críticamente el impacto producido en la sociedad y el medioambiente."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Formular y verificar hipótesis manejando el trabajo experimental",
+     "texto": "Formular y verificar hipótesis como respuestas a diferentes problemas y observaciones, manejando con soltura el trabajo experimental, la indagación, la búsqueda de evidencias y el razonamiento lógico-matemático."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Usar diferentes métodos para dar respuesta a una misma cuestión y cotejar resultados",
+     "texto": "Utilizar diferentes métodos para encontrar la respuesta a una sola cuestión u observación, cotejando los resultados obtenidos y asegurándose así de su coherencia y fiabilidad."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Integrar leyes y teorías en la validación de hipótesis",
+     "texto": "Integrar las leyes y teorías científicas conocidas en el desarrollo del procedimiento de la validación de las hipótesis formuladas, aplicando relaciones cualitativas y cuantitativas entre las diferentes variables, de manera que el proceso sea más fiable y coherente con el conocimiento científico adquirido."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Relacionar con rigor los distintos sistemas de unidades y su notación",
+     "texto": "Utilizar y relacionar de manera rigurosa diferentes sistemas de unidades, empleando correctamente su notación y sus equivalencias, haciendo posible una comunicación efectiva con toda la comunidad científica."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Nombrar y formular sustancias químicas inorgánicas y orgánicas (normas IUPAC)",
+     "texto": "Nombrar y formular correctamente sustancias simples, iones y compuestos químicos inorgánicos y orgánicos utilizando las normas de la IUPAC, como parte de un lenguaje integrador y universal para toda la comunidad científica."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Interpretar y expresar la información de un proceso fisicoquímico en distintos formatos",
+     "texto": "Emplear diferentes formatos para interpretar y expresar información relativa a un proceso fisicoquímico concreto, relacionando entre sí la información que cada uno de ellos contiene y extrayendo de él lo más relevante durante la resolución de un problema."
+    },
+    {
+     "codigo": "3.4",
+     "resumen": "Aplicar los conocimientos en la experimentación en laboratorio o campo",
+     "texto": "Poner en práctica los conocimientos adquiridos en la experimentación científica en laboratorio o campo, incluyendo el conocimiento de sus materiales y su normativa básica de uso, así como de las normas de seguridad propias de estos espacios, y comprendiendo la importancia en el progreso científico y emprendedor de que la experimentación sea segura, sin comprometer la integridad física propia ni colectiva."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Interactuar con la comunidad educativa en entornos de aprendizaje reales y virtuales",
+     "texto": "Interactuar con otros miembros de la comunidad educativa a través de diferentes entornos de aprendizaje, reales y virtuales, utilizando de forma autónoma y eficiente recursos variados, tradicionales y digitales, con rigor y respeto y analizando críticamente las aportaciones de todo el mundo."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Trabajar de forma autónoma y en equipo en la consulta y creación de contenidos",
+     "texto": "Trabajar de forma autónoma y versátil, individualmente y en equipo, en la consulta de información y la creación de contenidos, utilizando con criterio las fuentes y herramientas más fiables, y desechando las menos adecuadas, mejorando así el aprendizaje propio y colectivo."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Participar activamente en la construcción del conocimiento científico",
+     "texto": "Participar de manera activa en la construcción del conocimiento científico, evidenciando la presencia de la interacción, la cooperación y la evaluación entre iguales, mejorando el cuestionamiento, la reflexión y el debate al alcanzar el consenso en la resolución de un problema o situación de aprendizaje."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Construir conocimiento mediante el trabajo colectivo y superar sesgos como la asimetría de género",
+     "texto": "Construir y producir conocimientos a través del trabajo colectivo, además de explorar alternativas para superar la asimilación de conocimientos ya elaborados y encontrando momentos para el análisis, la discusión y la síntesis, obteniendo como resultado la elaboración de productos representados en informes, pósteres, presentaciones, artículos, etc."
+    },
+    {
+     "codigo": "5.3",
+     "resumen": "Debatir con argumentos sobre cuestiones medioambientales, sociales y éticas de la ciencia",
+     "texto": "Debatir, de manera informada y argumentada, sobre las diferentes cuestiones medioambientales, sociales y éticas relacionadas con el desarrollo de las ciencias, alcanzando un consenso sobre las consecuencias de estos avances y proponiendo soluciones creativas en común a las cuestiones planteadas."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Repercusiones científicas de las propias acciones en la vida cotidiana",
+     "texto": "Identificar y argumentar científicamente las repercusiones de las acciones que el alumno o alumna emprende en su vida cotidiana, analizando cómo mejorarlas como forma de participar activamente en la construcción de una sociedad mejor."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Detectar necesidades de la sociedad en las que aplicar conocimientos científicos",
+     "texto": "Detectar las necesidades de la sociedad sobre las que aplicar los conocimientos científicos adecuados que ayuden a mejorarla, incidiendo especialmente en aspectos importantes como la resolución de los grandes retos ambientales, el desarrollo sostenible y la promoción de la salud."
+    }
+   ]
+  }
+ ],
+ "cursoNota": "El anexo no indica el curso: materia sin curso fijo en el anexo."
+}

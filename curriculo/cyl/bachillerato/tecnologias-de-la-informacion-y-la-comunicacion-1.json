@@ -1,0 +1,69 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 1,
+ "materia": "Tecnologías de la Información y la Comunicación I",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "50268"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Editar webs multimedia que comuniquen eficazmente una idea con editores web",
+     "texto": "Editar webs multimedia que comuniquen eficazmente una idea, utilizando editores web basados en sistemas de gestión de contenidos (Content Management System – CMS) y edición de HTML."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Crear presentaciones multimedia que difundan eficazmente una idea",
+     "texto": "Crear presentaciones multimedia que difundan eficazmente una idea, haciendo uso de herramientas en la nube (Cloud Computing)."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Maquetar folletos, tarjetas de visita o infografías que comuniquen una idea",
+     "texto": "Maquetar documentos tales como folletos, tarjetas de visita o infografías, entre otros, que comuniquen de modo visualmente eficaz una idea, empleando herramientas en la nube (Cloud Computing)."
+    },
+    {
+     "codigo": "1.4",
+     "resumen": "Crear y publicar archivos de audio y vídeo digitales que comuniquen una idea",
+     "texto": "Crear y publicar archivos de audio y vídeo digitales que comuniquen eficazmente una idea, trabajando con editores de escritorio y en la nube, y alojando contenidos en plataformas de almacenamiento web de audio y vídeo."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Diseñar logotipos para la identidad digital o marca de una idea emprendedora",
+     "texto": "Diseñar logotipos que constituyan la identidad digital o marca de una idea emprendedora, utilizando software adecuado para la edición de imágenes vectoriales en dos dimensiones."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Diseñar espacios y equipamientos para la puesta en marcha de una idea emprendedora",
+     "texto": "Diseñar espacios y equipamientos adecuados para la puesta en marcha de una idea emprendedora, haciendo uso de software de edición de gráficos vectoriales en tres dimensiones."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Procedimientos de micromecenazgo a través de medios digitales",
+     "texto": "Conocer los procedimientos de micromecenazgo a través de medios digitales, valorando su papel en la consecución de objetivos asociados a ideas emprendedoras, planteados de modo colectivo."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Desarrollar programas con lenguajes de programación y entornos integrados de desarrollo",
+     "texto": "Desarrollar programas haciendo uso de lenguajes de programación y entornos integrados de desarrollo básicos, respetando la sintaxis y depurando los posibles errores, haciendo hincapié en sus potencialidades multimedia y su interactividad con el usuario, para crear proyectos visuales de propósito lúdico."
+    }
+   ]
+  }
+ ]
+}

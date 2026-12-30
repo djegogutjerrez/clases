@@ -1,0 +1,145 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 0,
+ "materia": "Historia del Mundo Contemporáneo",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "49995-49998"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Logros de los sistemas democráticos actuales como resultado de un proceso no lineal",
+     "texto": "Identificar y reconocer los logros que suponen los actuales sistemas democráticos como el resultado no lineal en el tiempo de los movimientos y acciones que han contribuido al afianzamiento y articulación del principio de libertad, a través del análisis de los principales procesos históricos que se han desarrollado a lo largo del tiempo, la comprensión de los textos políticos y constitucionales fundamentales y el uso adecuado de términos y conceptos históricos."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Conceptos de revolución y cambio en el mundo contemporáneo y sus causas",
+     "texto": "Comprender los conceptos de revolución y cambio en el mundo contemporáneo y los elementos y factores que los causan y condicionan, a través del estudio de casos significativos de las revoluciones burguesas y socialistas que han ocurrido a lo largo de la historia contemporánea, sintetizándolas y ubicándolas en el tiempo y en el espacio, así como los movimientos de acción y reacción que han generado."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Significado histórico de las transiciones políticas y los procesos de democratización",
+     "texto": "Entender el significado histórico de las transiciones políticas y de los procesos de democratización en la Edad Contemporánea como fundamento y garantía para la convivencia y el ejercicio de los derechos fundamentales, valorando las implicaciones que suponen el ejercicio de la ciudadanía activa y el respeto al ordenamiento constitucional, y generando juicios propios tanto con respecto al cumplimiento de aspiraciones y expectativas, como a las amenazas y riesgos de la vida en democracia."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Grado de violencia y destrucción de los conflictos del mundo contemporáneo",
+     "texto": "Tomar conciencia del grado de violencia, barbarie y destrucción alcanzado por los conflictos ocurridos en el mundo contemporáneo, así como de las causas de las conflagraciones bélicas, sus coordenadas espaciotemporales y las múltiples transformaciones que se producen en los contendientes, a través del empleo de fuentes históricas fiables y del uso de datos contrastados, valorando el impacto social y emocional que supone el uso de la violencia y el papel de las instituciones internacionales que velan por la paz y la mediación."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Principales conflictos civiles de la Edad Contemporánea",
+     "texto": "Analizar y sintetizar los principales conflictos civiles que se han producido en la Edad Contemporánea, a través del empleo de mapas históricos, textos historiográficos y la elaboración de juicios argumentados, comprendiendo la importancia de la memoria histórica y del reconocimiento de las víctimas, del principio de Justicia Universal y del derecho a la verdad, la reparación y la garantía de no repetición."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Evolución de los conceptos de igualdad y ciudadanía en la historia contemporánea",
+     "texto": "Describir la evolución de los conceptos de igualdad y de ciudadanía en la historia contemporánea y sus derivaciones sociales y políticas, a través del análisis multicausal de los principales sistemas políticos y sociales de los siglos XIX y XX, y la síntesis de estos, identificando las desigualdades y la concentración del poder en determinados grupos sociales."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Condiciones de vida, mundo del trabajo y relaciones laborales y su conflictividad",
+     "texto": "Analizar y sintetizar las condiciones de vida, el mundo del trabajo y las relaciones laborales y su conflictividad, a través del estudio multidisciplinar de los movimientos sociales, particularmente los relacionados con el obrerismo, valorando el papel que representan la acción colectiva y del sujeto en la historia para el reconocimiento de los derechos sociales y el bienestar colectivo."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Evolución del estado social con noticias y datos estadísticos",
+     "texto": "Deducir a través del estudio crítico de noticias y datos estadísticos la evolución del estado social, identificando los logros y retrocesos experimentados y las medidas adoptadas por los diferentes estados contemporáneos, así como los retos y límites del futuro, desde una perspectiva solidaria en favor de los colectivos más vulnerables."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Construcción histórica de las identidades colectivas",
+     "texto": "Analizar y sintetizar críticamente cómo se han ido construyendo en el tiempo las identidades colectivas, en su contexto espaciotemporal, empleando los conceptos y métodos del pensamiento histórico, respetando la pluralidad y los sentimientos identitarios y valorando el legado histórico y cultural de las mismas."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Importancia de las identidades colectivas en la configuración social, política y cultural",
+     "texto": "Comprender la importancia de las identidades colectivas en la configuración social, política y cultural del mundo contemporáneo, identificando las múltiples valencias éstas, mediante el análisis crítico de textos históricos e historiográficos y de fuentes de información actual, elaborando argumentos propios que contribuyan a un diálogo constructivo al respecto."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "La globalización y su repercusión en el ámbito local y planetario",
+     "texto": "Analizar críticamente el fenómeno histórico de la globalización y su repercusión en el ámbito local y planetario, valiéndose del manejo de distintas fuentes de información y de una adecuada selección, validación, contraste y tratamiento de las mismas, previniendo la desinformación y considerando el emprendimiento, la innovación y el aprendizaje permanente como formas de afrontar los retos de un entorno económico, social y cultural en constante cambio."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Principales retos del siglo XXI y su origen histórico",
+     "texto": "Identificar y sintetizar los principales retos del siglo XXI y el origen histórico de los mismos, a través del análisis de la interconexión de diversos procesos políticos, económicos, sociales y culturales en un contexto global, argumentando la necesidad de adoptar comportamientos ecosocialmente responsables y orientados a la sostenibilidad del planeta, la defensa de las instituciones democráticas, la mejora del bienestar colectivo y la solidaridad entre las generaciones presentes y futuras."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Significado histórico de la idea de progreso y sus consecuencias",
+     "texto": "Valorar el significado histórico de la idea de progreso y sus múltiples consecuencias sociales, territoriales, ambientales, a través del tratamiento de datos numéricos, la interpretación de gráficos y la comprensión multifactorial de los ritmos y ciclos de crecimiento, argumentando la necesidad de adoptar comportamientos ecosociales que garanticen la sostenibilidad del planeta."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Distintos sistemas económicos del mundo contemporáneo",
+     "texto": "Comparar y sintetizar los distintos sistemas económicos que se han desarrollado en el mundo contemporáneo, en su contexto espacial y temporal, a través del análisis multidisciplinar de los mismos y de las doctrinas y teorías de las que derivan, identificando las relaciones de subordinación y de dependencia y los conflictos que generan, tanto en el ámbito nacional como internacional, y justificando la necesidad del acceso universal a recursos básicos."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "criterios": [
+    {
+     "codigo": "7.1",
+     "resumen": "Función de las ideologías y los movimientos sociales: debate y opinión argumentada",
+     "texto": "Generar opiniones argumentadas, debatir y transferir ideas y conocimientos sobre la función que han desempeñado el pensamiento y las ideologías en la transformación de la realidad, desde los orígenes de la Edad Contemporánea hasta la actualidad, comprendiendo y contextualizando dicho fenómeno a través del trabajo sobre textos históricos e historiográficos y de fuentes literarias, del cine y otros documentos audiovisuales."
+    },
+    {
+     "codigo": "7.2",
+     "resumen": "Temas clave de la historia y la actualidad con aproximación historiográfica",
+     "texto": "Abordar críticamente los principales temas clave de la historia y de la actualidad, a través de la aproximación a las principales corrientes historiográficas y a los usos que se hacen de la historia, valorando críticamente los principales proyectos sociales, políticos y culturales que han tenido lugar en la historia contemporánea desde la perspectiva ética contenida en la Declaración Universal de los Derechos Humanos."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "criterios": [
+    {
+     "codigo": "8.1",
+     "resumen": "Cambios y permanencias en la historia: procesos de larga duración",
+     "texto": "Analizar y sintetizar los cambios y permanencias en la historia, atendiendo a procesos de más larga duración, como los comportamientos demográficos, ciclos vitales y modos de vida en la sociedad contemporánea, a través del acercamiento al pensamiento histórico y a la realización de proyectos de investigación, identificando los mecanismos de control, dominio y sumisión, los roles de género y edad asignados, así como los escenarios de lucha por la dignidad y contra la discriminación de diversos colectivos."
+    },
+    {
+     "codigo": "8.2",
+     "resumen": "El papel relegado de la mujer en la historia contemporánea",
+     "texto": "Contrastar el papel relegado de la mujer en la historia contemporánea, identificando y valorando la importancia de las figuras individuales y colectivas como protagonistas anónimas de la historia contemporánea, así como el papel de los movimientos feministas en el reconocimiento de sus derechos y en el logro de la igualdad efectiva de mujeres y hombres, así como la corresponsabilidad en el cuidado de las personas."
+    }
+   ]
+  }
+ ],
+ "cursoNota": "El anexo no indica el curso: materia sin curso fijo en el anexo."
+}

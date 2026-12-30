@@ -1,0 +1,124 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 1,
+ "materia": "Dibujo Técnico I",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "49746-49747"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Relación histórica entre las matemáticas y el dibujo geométrico",
+     "texto": "Analizar, a lo largo de la historia, la relación entre las matemáticas y el dibujo geométrico valorando su importancia en diferentes campos como la arquitectura o la ingeniería, desde la perspectiva de género y la diversidad cultural, empleando adecuadamente el vocabulario específico técnico y artístico."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Resolver gráficamente cálculos matemáticos y transformaciones básicas",
+     "texto": "Solucionar gráficamente cálculos matemáticos y transformaciones básicas aplicando conceptos y propiedades de la geometría plana."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Trazar construcciones poligonales con precisión",
+     "texto": "Trazar gráficamente construcciones poligonales basándose en sus propiedades y mostrando interés por la precisión, claridad y limpieza."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Resolver tangencias y trazar curvas con rigor",
+     "texto": "Resolver gráficamente tangencias y trazar curvas aplicando sus propiedades con rigor en su ejecución. Indicando gráficamente la construcción auxiliar utilizada. Los puntos de enlace y la relación entre sus elementos."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Fundamentos y aplicaciones de los sistemas de representación al dibujo técnico",
+     "texto": "Relacionar los fundamentos y características de los sistemas de representación con sus posibles aplicaciones al dibujo técnico, seleccionando el sistema adecuado al objetivo previsto, identificando las ventajas e inconvenientes en función de la información que se desee mostrar y de los recursos disponibles."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Representar en el sistema diédrico elementos básicos: pertenencia, posición y distancia",
+     "texto": "Representar en el sistema diédrico elementos básicos en el espacio determinando su relación de pertenencia, posición y distancia."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Representar e interpretar elementos en el sistema de planos acotados",
+     "texto": "Representar e interpretar elementos básicos en el sistema de planos acotados haciendo uso de sus fundamentos."
+    },
+    {
+     "codigo": "3.4",
+     "resumen": "Definir elementos y figuras planas en sistemas axonométricos",
+     "texto": "Definir elementos y figuras planas en sistemas axonométricos valorando su importancia como métodos de representación espacial."
+    },
+    {
+     "codigo": "3.5",
+     "resumen": "Dibujar perspectivas de formas tridimensionales a partir de piezas reales o de sus proyecciones",
+     "texto": "Dibujar perspectivas de formas tridimensionales a partir de piezas reales o definidas por sus proyecciones ortogonales, seleccionando la axonometría adecuada, disponiendo la posición de los ejes en función de la importancia relativa de las caras que se deseen mostrar y utilizando en su caso los coeficientes de reducción determinados."
+    },
+    {
+     "codigo": "3.6",
+     "resumen": "Dibujar elementos en el espacio con perspectiva cónica",
+     "texto": "Dibujar elementos en el espacio empleando la perspectiva cónica, adaptando y organizando sus conocimientos, destrezas y actitudes para resolver con creatividad y eficacia una producción técnico-artística propia."
+    },
+    {
+     "codigo": "3.7",
+     "resumen": "Rigor gráfico: claridad, precisión y orden en la resolución",
+     "texto": "Valorar el rigor gráfico del proceso, a través de la claridad, la precisión y el proceso de resolución y construcción gráfica."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Documentar gráficamente objetos sencillos mediante vistas acotadas (normas UNE e ISO)",
+     "texto": "Documentar gráficamente objetos sencillos mediante sus vistas acotadas aplicando la normativa UNE e ISO en la utilización de sintaxis, escalas y formatos, valorando la importancia de usar un lenguaje técnico común."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Croquis y boceto como elementos de reflexión y búsqueda de alternativas",
+     "texto": "Utilizar el croquis y el boceto como elementos de reflexión en la aproximación e indagación de alternativas, ofreciendo soluciones a los procesos de trabajo."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "La normalización como convencionalismo para la comunicación universal",
+     "texto": "Valorar la normalización como convencionalismo para la comunicación universal que permite simplificar los métodos de producción."
+    },
+    {
+     "codigo": "4.4",
+     "resumen": "Normas nacionales, europeas e internacionales de representación",
+     "texto": "Aplicar las normas nacionales europeas e internacionales relacionadas con los principios generales de representación, formatos, escalas, acotación y métodos de proyección, considerando el Dibujo Técnico como lenguaje universal, valorando la necesidad de conocer su sintaxis, utilizando de forma objetiva para la interpretación de planos técnicos y para la elaboración de bocetos, esquemas, croquis y planos."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Crear figuras planas y tridimensionales con programas de dibujo vectorial",
+     "texto": "Crear figuras planas y tridimensionales mediante programas de dibujo vectorial, usando las herramientas que aportan y las técnicas asociadas."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Recrear piezas en tres dimensiones con operaciones entre primitivas",
+     "texto": "Recrear virtualmente piezas en tres dimensiones aplicando operaciones algebraicas entre primitivas para la presentación de proyectos en grupo."
+    }
+   ]
+  }
+ ]
+}

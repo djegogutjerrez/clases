@@ -1,0 +1,99 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 1,
+ "materia": "Economía, Emprendimiento y Actividad Empresarial",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "49798-49799"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "La realidad desde el análisis crítico de la ciencia económica",
+     "texto": "Entender la realidad partiendo del análisis crítico y reflexivo sobre las aportaciones que ofrece la ciencia económica, valorando su interrelación con otras disciplinas y adquiriendo una visión integral de la misma que favorezca la asunción de responsabilidades y compromisos."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Cambios económicos y sociales desde un análisis interdisciplinar del comportamiento humano",
+     "texto": "Comprender los cambios económicos y sociales desde un análisis interdisciplinar sobre el comportamiento humano en el proceso de toma de decisiones y evaluando el problema de la escasez y sus efectos, y estimulando al alumnado a actuar en consecuencia."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Actitudes responsables y proactivas ante los retos actuales",
+     "texto": "Mostrar actitudes sensibles y comportamientos responsables y proactivos que contribuyan a dar respuesta a los retos actuales a partir del estudio de casos reales estableciendo correspondencias entre la realidad y los aprendizajes adquiridos."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Problemas globales y locales con herramientas económicas y empresariales",
+     "texto": "Tomar conciencia de problemas globales y locales analizándolos a través de herramientas económicas y empresariales y aportando posibles soluciones a los mismos."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Reconocer y potenciar las destrezas emprendedoras propias",
+     "texto": "Reconocer y potenciar las destrezas emprendedoras propias, identificando y valorando previamente las habilidades que poseen personas emprendedoras cercanas y analizando sus competencias a la hora de afrontar los retos que se les presentan."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Afrontar retos sencillos de la vida cotidiana con destrezas emprendedoras",
+     "texto": "Afrontar retos sencillos de la vida cotidiana aplicando las destrezas propias que caracterizan a una persona emprendedora."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Tendencias y filosofía de las empresas y sus estrategias",
+     "texto": "Reconocer las tendencias e identificar la filosofía de las empresas comprendiendo las estrategias empresariales llevadas a cabo por estas y analizando su evolución, así como los modelos de negocio desarrollados poniendo en valor, con sentido crítico, su actividad empresarial."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Nuevos modelos de negocio de diversos sectores",
+     "texto": "Distinguir los nuevos modelos de negocio desarrollados por empresas pertenecientes a diversos sectores y ámbitos analizando sus posibilidades y limitaciones."
+    },
+    {
+     "codigo": "5.3",
+     "resumen": "Clases de empresas según distintos criterios, con sus posibilidades y limitaciones",
+     "texto": "Reconocer las diferentes clases de empresas, según diversos criterios, valorando sus posibilidades y limitaciones."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Respuestas de las empresas a los desafíos actuales y transformación económica",
+     "texto": "Comprender las respuestas que ofrecen las empresas a los desafíos actuales, analizando la transformación económica y social que está experimentando la sociedad."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Alternativas a los desafíos actuales y sus efectos",
+     "texto": "Proponer alternativas y nuevas soluciones a los desafíos actuales, analizando los efectos de la transformación económica y social y reconociendo la importancia que tiene la innovación y revolución digital en la actividad empresarial."
+    }
+   ]
+  }
+ ]
+}

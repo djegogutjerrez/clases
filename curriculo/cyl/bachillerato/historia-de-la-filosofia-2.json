@@ -1,0 +1,114 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 2,
+ "materia": "Historia de la Filosofía",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "49955-49957"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Conocimiento riguroso de fuentes y documentos filosóficos con técnicas de búsqueda y organización",
+     "texto": "Generar un conocimiento riguroso de fuentes y documentos filosóficamente relevantes aplicando técnicas de búsqueda, organización, análisis, comparación e interpretación de los mismos, y relacionándolos correctamente con contextos históricos, problemas, tesis, autores y autoras, así como con otros ámbitos culturales."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Construir juicios propios sobre problemas histórico-filosóficos con documentos propios",
+     "texto": "Construir juicios propios acerca de problemas histórico-filosóficos a través de la elaboración y presentación de documentos y trabajos de investigación sobre los mismos con precisión y aplicando los protocolos al uso, tanto de forma individual como grupal y cooperativa."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Argumentar con rigor aplicando normas y pautas lógicas, retóricas y argumentativas",
+     "texto": "Emplear argumentos de modo riguroso, reconociendo y aplicando normas, técnicas y pautas lógicas, retóricas y argumentativas, y detectando y evitando modos dogmáticos, falaces y sesgados de sostener opiniones e hipótesis."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Hábito del diálogo argumentativo, empático y abierto",
+     "texto": "Sostener el hábito del diálogo argumentativo, empático, abierto y constructivamente comprometido con la búsqueda del conocimiento, a través de la participación activa, respetuosa y colaborativa en cuantas actividades se propongan."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Conocimiento significativo de las principales propuestas filosóficas de la historia",
+     "texto": "Adquirir y expresar un conocimiento significativo de las más importantes propuestas filosóficas que se han sucedido a lo largo de la historia, a través de la indagación sobre ellas, y la identificación de las cuestiones a las que responden."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Identificar y debatir los principales problemas, ideas y tesis filosóficas",
+     "texto": "Identificar, comprender y debatir sobre los principales problemas, ideas, tesis y controversias filosóficas de la historia del pensamiento a través del análisis y comentario crítico de textos y documentos filosóficos o relevantes para la filosofía."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Concepción plural, compleja y crítica de la historia del pensamiento",
+     "texto": "Generar una concepción plural, compleja, dialéctica, abierta y crítica de la historia del pensamiento a través de la comprensión, la realización de síntesis comparativas, y la exposición de las relaciones de oposición y complementariedad entre tesis, escuelas, filósofos y filósofas de una misma época o tradición o de distintas épocas y tradiciones."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Resolución racional y dialogada de conflictos entre diferentes saberes",
+     "texto": "Constatar la resolución racional y dialogada de los conflictos y problemas relacionados con diferentes saberes en los que la filosofía ha intervenido a lo largo de la historia del pensamiento indagando en estas relaciones dialécticas de oposición o complementariedad."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Grandes problemas filosóficos en su doble aspecto histórico y universal",
+     "texto": "Afrontar los grandes problemas filosóficos en su doble aspecto histórico y universal a través del análisis y exposición crítica de las condiciones culturales que han permitido en cada caso la aparición y evolución de dichos problemas en distintos momentos de la historia."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Dimensión temporal y universal de los problemas filosóficos mediante esquemas comparativos",
+     "texto": "Comprender la dimensión temporal y universal de los problemas filosóficos más importantes, comparando mediante esquemas u otros productos o actividades el tratamiento filosófico que se hace de ellos en distintas épocas, escuelas, tradiciones, autores y autoras."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Concepción sistémica de la historia de la cultura occidental y el papel de las ideas filosóficas",
+     "texto": "Adquirir una concepción sistémica y relacional de la historia de la cultura occidental, y del papel de las ideas filosóficas en ella, mediante el análisis y el comentario y comparación de textos o documentos literarios, historiográficos, periodísticos, científicos o religiosos, así como de cualquier otra manifestación cultural, en los que se expresen problemas y concepciones filosóficamente relevantes."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "criterios": [
+    {
+     "codigo": "7.1",
+     "resumen": "Autonomía de juicio y actitudes ética y cívicamente consecuentes",
+     "texto": "Desarrollar la autonomía de juicio y promover planteamientos, actitudes y acciones ética y cívicamente consecuentes con respecto a problemas fundamentales de la actualidad, a partir de la comprensión de ideas, teorías y controversias histórico- filosóficas que puedan contribuir a clarificar tales problemas y de la elaboración de propuestas de carácter crítico y personal con respecto a los mismos."
+    },
+    {
+     "codigo": "7.2",
+     "resumen": "Presencia de ideas filosóficas en debates y preocupaciones contemporáneos",
+     "texto": "Explicar la presencia de ideas de la historia del pensamiento filosófico en algunos debates y preocupaciones contemporáneas sobre la historia, la política, la ciencia o el futuro haciendo uso de un lenguaje analítico y argumentativamente riguroso."
+    }
+   ]
+  }
+ ]
+}

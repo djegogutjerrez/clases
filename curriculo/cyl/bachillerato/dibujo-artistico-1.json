@@ -1,0 +1,189 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 1,
+ "materia": "Dibujo Artístico I",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "49730-49732"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Identificar el dibujo como forma de conocimiento, comunicación y expresión",
+     "texto": "Identificar el dibujo como forma de conocimiento, comunicación y expresión, reflexionando con iniciativa sobre su presencia en distintas manifestaciones culturales y artísticas y comparando de forma autónoma su uso en las mismas."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Comparar las múltiples funciones del dibujo en producciones de distinto tipo",
+     "texto": "Comparar las múltiples funciones del dibujo a través del análisis autónomo de su uso en producciones de distintos ámbitos disciplinares."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Relacionar la pluralidad cultural y artística con la libertad de expresión",
+     "texto": "Relacionar la pluralidad cultural y artística con la libertad de expresión, argumentando la opinión propia de forma activa, comprometida y respetuosa, y analizando los usos del dibujo en diversas manifestaciones artísticas."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Lenguaje, técnicas y procedimientos del dibujo en distintas propuestas plásticas",
+     "texto": "Analizar el lenguaje, las técnicas y procedimientos del dibujo en diferentes propuestas plásticas, entendiendo los cambios que se han producido en las tendencias a lo largo de la historia y utilizando la terminología específica más adecuada."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Función del dibujo en distintas manifestaciones culturales y artísticas",
+     "texto": "Analizar distintas manifestaciones culturales y artísticas, comprendiendo la función que desempeña el dibujo en las mismas y valorando el enriquecimiento que suponen para la sociedad los retos creativos y estéticos."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Actitud abierta y respetuosa en el análisis de producciones artísticas de ambos géneros",
+     "texto": "Mostrar una actitud abierta, tolerante y respetuosa en el análisis de las producciones artísticas de ambos géneros, respetando todo tipo de creaciones propias y ajenas."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Posibilidades expresivas de los recursos elementales del dibujo (punto, línea, plano…)",
+     "texto": "Experimentar con sensibilidad las posibilidades expresivas de los recursos elementales del dibujo (punto, línea, forma) y de su sintaxis, mejorando el proceso de creación gráfica."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Representar gráficamente la realidad mediante bocetos y esbozos",
+     "texto": "Analizar, interpretar y representar gráficamente la realidad mediante bocetos y esbozos, utilizando las herramientas adecuadas y desarrollando una expresión propia, espontánea y creativa."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Aportar huella y gesto propios al dibujo, combinando materiales tradicionales y digitales",
+     "texto": "Aportar una huella y un gesto propios a la realización de dibujos, combinando el uso tradicional de materiales, técnicas y soportes con la manipulación personal."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Composiciones bidimensionales figurativas o abstractas: percepción y ordenación del espacio",
+     "texto": "Realizar composiciones bidimensionales, figurativas o abstractas, explorando la percepción y ordenación del espacio e indagando sobre la representación del cuerpo humano y su posible utilización como soporte o como herramienta gráfica."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Referentes artísticos de una obra y su influencia",
+     "texto": "Identificar los referentes artísticos de una obra determinada, describiendo la influencia que ejercen y las conexiones que se establecen."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Expresar ideas y emociones a través de creaciones gráficas propias",
+     "texto": "Expresar ideas, opiniones, sentimientos y emociones a través de creaciones gráficas y dibujos propios, incorporando, de forma guiada, procedimientos o técnicas utilizados en referentes artísticos de interés para el alumnado."
+    },
+    {
+     "codigo": "5.3",
+     "resumen": "Apreciar diferentes manifestaciones culturales y sensibilidades artísticas",
+     "texto": "Apreciar las diferentes manifestaciones culturales y sensibilidades artísticas para enriquecer la propia cultura personal, con una mirada abierta y respetuosa hacia las preferencias de los demás."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Mecanismos de la percepción visual con intenciones comunicativas o expresivas",
+     "texto": "Emplear con intenciones comunicativas o expresivas los mecanismos de la percepción visual, sus leyes y principios, así como la composición y la ordenación de elementos en el espacio en dibujos de todo tipo, mostrando interés en sus aplicaciones."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Expresar con el trazo y el gesto una visión propia de la realidad o del mundo interior",
+     "texto": "Expresar a través del trazo y el gesto del dibujo una visión propia de la realidad o del mundo interior, experimentando con los elementos del lenguaje gráfico, sus formas, signos, posibilidades expresivas y efectos visuales."
+    },
+    {
+     "codigo": "6.3",
+     "resumen": "Representar las formas y su estructura interna a partir de la observación",
+     "texto": "Representar gráficamente las formas y su estructura interna, a partir de la observación y análisis de sus elementos integrantes."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "criterios": [
+    {
+     "codigo": "7.1",
+     "resumen": "Soluciones gráficas distintas a una misma propuesta con diferentes niveles de iconicidad",
+     "texto": "Proponer distintas soluciones gráficas a una misma propuesta visual, utilizando diferentes niveles de iconicidad, identificando las herramientas, medios y soportes necesarios, considerando el impacto ambiental de los mismos y justificando razonada y respetuosamente la elección realizada."
+    },
+    {
+     "codigo": "7.2",
+     "resumen": "Herramientas, medios y soportes adecuados a la intención creativa",
+     "texto": "Seleccionar y utilizar con destreza las herramientas, medios y soportes más adecuados a la intención creativa, empleando los valores expresivos del claroscuro y del color en una interpretación gráfica personal de la realidad."
+    },
+    {
+     "codigo": "7.3",
+     "resumen": "Tecnologías digitales en referentes artísticos contemporáneos",
+     "texto": "Investigar de forma activa y abierta sobre la presencia de tecnologías digitales en referentes artísticos contemporáneos, integrándolas en el proceso creativo y expresivo propio."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "criterios": [
+    {
+     "codigo": "8.1",
+     "resumen": "Representar el modelo elegido abstrayendo sus características más representativas",
+     "texto": "Representar gráficamente el modelo elegido, seleccionando y abstrayendo sus características más representativas, a partir del estudio y análisis del mismo."
+    },
+    {
+     "codigo": "8.2",
+     "resumen": "Encuadre, encaje y perspectiva en la resolución de problemas de representación",
+     "texto": "Utilizar el encuadre, el encaje y la perspectiva en la resolución de problemas de representación gráfica, analizando tanto los diferentes volúmenes como el espacio que completa el conjunto."
+    },
+    {
+     "codigo": "8.3",
+     "resumen": "Representar de forma proporcionada modelos ausentes previamente visualizados",
+     "texto": "Representar gráficamente y de forma proporcionada modelos ausentes, previamente visualizados, para adquirir y ejercitar la memoria visual y la retentiva."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "criterios": [
+    {
+     "codigo": "9.1",
+     "resumen": "Planificar proyectos gráficos colaborativos sencillos",
+     "texto": "Planificar proyectos gráficos colaborativos sencillos, identificando el ámbito disciplinar en que se desarrollarán, conociendo las fases del desarrollo de proyectos, organizando y distribuyendo las tareas de manera adecuada."
+    },
+    {
+     "codigo": "9.2",
+     "resumen": "Realizar proyectos gráficos colaborativos en un ámbito disciplinar concreto",
+     "texto": "Realizar proyectos gráficos colaborativos enmarcados en un ámbito disciplinar concreto, seleccionando y aplicando las herramientas, técnicas, medios y soportes gráficos más adecuados a cada proyecto planteado, utilizando con interés los valores expresivos del dibujo artístico y sus recursos."
+    },
+    {
+     "codigo": "9.3",
+     "resumen": "Analizar las dificultades de los proyectos gráficos compartidos",
+     "texto": "Analizar las dificultades surgidas en la planificación y realización de proyectos gráficos compartidos, entendiendo este proceso como un instrumento de mejora del resultado final."
+    },
+    {
+     "codigo": "9.4",
+     "resumen": "Posibilidades de desarrollo académico y profesional del dibujo artístico",
+     "texto": "Identificar posibilidades de desarrollo académico y profesional relacionadas con el dibujo artístico, comprendiendo las oportunidades que ofrece y el valor añadido de la creatividad en los estudios y en el trabajo, expresando la opinión propia de forma razonada y respetuosa."
+    }
+   ]
+  }
+ ]
+}

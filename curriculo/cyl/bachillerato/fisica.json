@@ -1,0 +1,120 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 0,
+ "materia": "Física",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "49848-49849"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Relevancia de la física en la ciencia, la tecnología, la economía y la sociedad",
+     "texto": "Reconocer la relevancia de la física en el desarrollo de la ciencia, la tecnología, la economía, la sociedad y la sostenibilidad ambiental, empleando adecuadamente los fundamentos científicos relativos a esos ámbitos."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Resolver problemas de forma experimental y analítica con principios, leyes y teorías",
+     "texto": "Resolver problemas de manera experimental y analítica, utilizando principios, leyes y teorías de la física."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Evolución de los sistemas naturales con modelos, leyes y teorías de la física",
+     "texto": "Analizar y comprender la evolución de los sistemas naturales, utilizando modelos, leyes y teorías de la física."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Inferir soluciones generales a partir de situaciones particulares",
+     "texto": "Inferir soluciones a problemas generales a partir del análisis de situaciones particulares y las variables de que dependen."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Aplicaciones prácticas de la física en el ámbito tecnológico, industrial y biosanitario",
+     "texto": "Conocer aplicaciones prácticas y productos útiles para la sociedad en el campo tecnológico, industrial y biosanitario, analizándolos en base a los modelos, las leyes y las teorías de la física."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Análisis crítico de procesos físicos del entorno con los principios y leyes de la física",
+     "texto": "Aplicar los principios, leyes y teorías científicas en el análisis crítico de procesos físicos del entorno, como los observados y los publicados en distintos medios de comunicación, analizando, comprendiendo y explicando las causas que los producen."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Rigor en las unidades y sistemas de unidades de las variables físicas",
+     "texto": "Utilizar de manera rigurosa las unidades de las variables físicas en diferentes sistemas de unidades, empleando correctamente su notación y sus equivalencias, así como la elaboración e interpretación adecuada de gráficas que relacionan variables físicas, posibilitando una comunicación efectiva con toda la comunidad científica."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Expresar los resultados y argumentar las soluciones",
+     "texto": "Expresar de forma adecuada los resultados, argumentando las soluciones obtenidas, en la resolución de los ejercicios y problemas que se plantean, bien sea a través de situaciones reales o ideales."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Consultar, elaborar e intercambiar materiales científicos en distintos formatos",
+     "texto": "Consultar, elaborar e intercambiar materiales científicos y divulgativos en distintos formatos con otros miembros del entorno de aprendizaje, utilizando de forma autónoma y eficiente plataformas digitales."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Uso crítico, ético y responsable de los medios de comunicación",
+     "texto": "Usar de forma crítica, ética y responsable medios de comunicación digitales y tradicionales como modo de enriquecer el aprendizaje y el trabajo individual y colectivo."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Obtener relaciones entre variables midiendo y tratando datos experimentales",
+     "texto": "Obtener relaciones entre variables físicas, midiendo y tratando los datos experimentales, determinando los errores y utilizando sistemas de representación gráfica."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Reproducir procesos físicos en laboratorios reales o virtuales",
+     "texto": "Reproducir en laboratorios, reales o virtuales, determinados procesos físicos modificando las variables que los condicionan, considerando los principios, leyes o teorías implicados, generando el correspondiente informe con formato adecuado e incluyendo argumentaciones, conclusiones, tablas de datos, gráficas y referencias bibliográficas."
+    },
+    {
+     "codigo": "5.3",
+     "resumen": "Debatir con fundamento sobre los avances de la física y su implicación social",
+     "texto": "Valorar la física, debatiendo de forma fundamentada sobre sus avances y la implicación en la sociedad, desde el punto de vista de la ética y de la sostenibilidad."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Principales avances científicos que han contribuido a la formulación de las leyes de la física",
+     "texto": "Identificar los principales avances científicos relacionados con la física que han contribuido a la formulación de las leyes y teorías aceptadas actualmente en el conjunto de las disciplinas científicas, como las fases para el entendimiento de las metodologías de la ciencia, su evolución constante y su universalidad."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Carácter multidisciplinar de la ciencia y contribuciones entre disciplinas",
+     "texto": "Reconocer el carácter multidisciplinar de la ciencia y las contribuciones de unas disciplinas en otras, estableciendo relaciones entre la física y la química, la biología, la geología o las matemáticas."
+    }
+   ]
+  }
+ ],
+ "cursoNota": "El anexo no indica el curso: materia sin curso fijo en el anexo."
+}

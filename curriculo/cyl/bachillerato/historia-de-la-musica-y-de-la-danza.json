@@ -1,0 +1,140 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 0,
+ "materia": "Historia de la Música y de la Danza",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "49967-49968"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Rasgos estilísticos de la música y la danza en las distintas épocas históricas",
+     "texto": "Reconocer los rasgos estilísticos de la música y de la danza en las diferentes épocas históricas, a través de la escucha activa y del visionado de manifestaciones artísticas, así como del análisis de partituras y textos representativos, evidenciando una actitud de apertura y respeto hacia la diversidad artística."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Características estéticas de obras de música y danza propuestas",
+     "texto": "Comprender las características estéticas de las obras propuestas de música y danza a través del conocimiento de sus distintos elementos y lenguajes, valorando su relación con el contexto en el que se producen."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Función de la música y la danza en los diferentes contextos",
+     "texto": "Determinar la función de la música y de la danza en los diferentes contextos, estableciendo vínculos entre las características de estas manifestaciones artísticas y las circunstancias culturales o sociológicas que puedan incidir en el desarrollo evolutivo de las diferentes épocas."
+    },
+    {
+     "codigo": "1.4",
+     "resumen": "Valorar la riqueza del patrimonio musical y dancístico",
+     "texto": "Valorar la riqueza del patrimonio musical y dancístico a través del reconocimiento de las características de un determinado periodo en la adaptación de las interpretaciones y el contraste con las muestras originales."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Relacionar el hecho musical con el pensamiento filosófico-estético de su época",
+     "texto": "Relacionar el hecho musical con el pensamiento filosófico-estético del momento en que fue creado, siendo asimismo capaz de vincular la obra musical con manifestaciones coetáneas de otras artes."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Relacionar manifestaciones musicales y de danza: semejanzas y diferencias",
+     "texto": "Relacionar manifestaciones musicales y de danza, descubriendo semejanzas y diferencias entre ellas, y las características que definen sus principales rasgos como manifestaciones artísticas."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Expresar con corrección, oralmente y por escrito, la opinión sobre conceptos histórico-estéticos",
+     "texto": "Expresar con corrección léxica, oralmente y por escrito, la propia opinión sobre conceptos histórico-estéticos diversos y argumentar de manera razonada acerca de obras musicales y de danza, elaborando comentarios críticos fundamentados en el conocimiento del contexto creativo."
+    },
+    {
+     "codigo": "2.4",
+     "resumen": "Importancia del patrimonio musical, escénico y artístico como expresión de una época",
+     "texto": "Analizar la importancia del patrimonio musical, escénico y artístico como expresión de una época, valorando la responsabilidad sobre su conservación y difusión."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Experimentar con las características de la música y la danza de un periodo mediante la interpretación",
+     "texto": "Experimentar con las características de la música y de la danza de un periodo histórico determinado, interpretando o dramatizando fragmentos o adaptaciones de obras relevantes con instrumentos musicales, la voz o el propio cuerpo."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Valorar la riqueza del patrimonio musical y dancístico a través de la interpretación",
+     "texto": "Valorar la riqueza del patrimonio musical y dancístico a través del reconocimiento de las características de un determinado periodo en la adaptación de las interpretaciones y el contraste con las muestras originales."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Sensibilidad hacia el patrimonio de músicas y danzas tradicionales",
+     "texto": "Mostrar sensibilidad, a través de la interpretación, hacia el patrimonio de las músicas y danzas tradicionales, especialmente de Castilla y León, su incidencia en los diferentes ámbitos y su capacidad de generar valores significativos."
+    },
+    {
+     "codigo": "3.4",
+     "resumen": "Participar activamente en las interpretaciones asumiendo diferentes funciones",
+     "texto": "Participar activamente en las interpretaciones asumiendo las diferentes funciones que se asignen y mostrando interés por aproximarse al conocimiento y disfrute del repertorio propuesto."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Corrientes interpretativas: comparar distintas versiones de una obra",
+     "texto": "Analizar las diferentes corrientes interpretativas, como el proceso de hacer música, comparando distintas versiones musicales de una misma obra e identificando su vinculación con la estética del periodo viendo al intérprete como la figura que consigue dar respuesta, con su habilidad instrumental, a hacer realidad la necesidad colectiva de escuchar obras musicales de otros tiempos."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Conservación y transmisión del patrimonio musical y escénico",
+     "texto": "Concienciarse sobre la importancia de la conservación y la transmisión del patrimonio musical y escénico de cualquier época, especialmente del de Castilla y León, a partir de la recepción y análisis de diferentes propuestas, comprendiendo la importancia del respeto hacia el patrimonio y la responsabilidad sobre su conservación y difusión."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Analizar textos sobre música y danza de diferentes culturas y épocas",
+     "texto": "Analizar textos relativos a la música y la danza de diferentes culturas y épocas."
+    },
+    {
+     "codigo": "4.4",
+     "resumen": "Utilizar las fuentes musicales: partituras, registros sonoros y audiovisuales",
+     "texto": "Utilizar las fuentes musicales: partituras, registros sonoros y audiovisuales, fuentes hemerográficas, patrimoniales y bibliográficas haciendo un uso responsable de la información y demostrando su aprovechamiento para construir la propia opinión dentro de un discurso informado."
+    },
+    {
+     "codigo": "4.5",
+     "resumen": "Trabajos de investigación sobre aspectos musicales y dancísticos",
+     "texto": "Realizar trabajos de investigación sobre aspectos musicales y dancísticos determinados, a través de diferentes fuentes de información, aplicando estrategias de búsqueda, de selección y de reelaboración de la información."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Principios teórico-estéticos a lo largo de la evolución histórica de la música y la danza",
+     "texto": "Explicar y valorar los principios teórico-estéticos que se manifiestan a lo largo de la evolución histórica de la música y la danza relacionándolos con el resto de las artes y con el contexto social y cultural inmediato, usando de forma fiable y responsable las tecnologías digitales y respetando los derechos de autor y la propiedad intelectual."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Argumentos críticos sobre obras o fragmentos con léxico específico",
+     "texto": "Elaborar argumentos críticos, utilizando el léxico y la terminología específica, sobre diversas obras o fragmentos seleccionados, vinculados con las corrientes estéticas en que se originaron."
+    },
+    {
+     "codigo": "5.3",
+     "resumen": "Opinión personal fundamentada sobre la interpretación de distintas propuestas",
+     "texto": "Manifestar la opinión personal fundamentada acerca de la interpretación de diferentes propuestas musicales y de danza mediante la audición, visionado o asistencia a eventos musicales en los que se muestre una actitud respetuosa y empática."
+    }
+   ]
+  }
+ ],
+ "cursoNota": "El anexo no indica el curso: materia sin curso fijo en el anexo."
+}

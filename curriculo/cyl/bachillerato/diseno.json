@@ -1,0 +1,120 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 0,
+ "materia": "Diseño",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "49775-49776"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Relación entre formas y funciones en objetos de diseño bidimensionales o tridimensionales",
+     "texto": "Reconocer la relación entre las formas y las funciones en objetos de diseño bidimensionales o tridimensionales, percibiéndolos como productos susceptibles de transformaciones y mejoras."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Dimensiones simbólicas y semánticas del lenguaje de los objetos de diseño",
+     "texto": "Explicar en los objetos de diseño las dimensiones simbólicas y semánticas propias de su lenguaje, identificando con terminología especifica sus elementos sintácticos y constitutivos con actitud receptiva y respetuosa."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Movimientos, corrientes, escuelas y teóricos del diseño",
+     "texto": "Identificar las características fundamentales de los principales movimientos, corrientes, escuelas y teóricos relacionados con el diseño, comparando productos de diseño de contextos geográficos, históricos y sociales diversos, y reflexionando de manera crítica sobre las aportaciones de las mujeres y de las culturas no occidentales, y valorando la repercusión que ello ha tenido en las actitudes éticas, estéticas y sociales en la cultura contemporánea."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Analizar críticamente soluciones de diseño a un mismo problema",
+     "texto": "Analizar de manera crítica las diferentes soluciones de diseño vinculadas a un mismo problema, reflexionando sobre su impacto en el entorno y estableciendo argumentos que promuevan una conciencia comprometida con el medio ambiente y con el diseño sostenible."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Estructuras formales, compositivas y estructurales en objetos y productos de diseño",
+     "texto": "Reconocer las estructuras formales, compositivas y estructurales en objetos y productos de diferentes ámbitos del diseño, analizando los procesos y métodos utilizados para desarrollarlos, así como las finalidades funcionales y comunicativas de las que parten y su impacto en aspectos tales como la inclusión, la sostenibilidad y el consumo responsable."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Relaciones compositivas y elementos básicos del lenguaje en productos de diseño",
+     "texto": "Analizar las relaciones compositivas en distintos productos de diseño, identificando los elementos básicos del lenguaje visual y explicando su impacto en aspectos como la inclusión, la sostenibilidad y el consumo responsable."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Planificar proyectos de diseño individuales o colectivos según su impacto",
+     "texto": "Planificar adecuadamente proyectos de diseño individuales o colectivos, estableciendo objetivos en función del impacto de comunicación buscado, y adaptándolo con creatividad y flexibilidad al concepto de la propuesta, programando las distintas fases del plan de desarrollo, seleccionando con criterio las herramientas y recursos y priorizando la sostenibilidad."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Organizar los equipos de trabajo en proyectos de diseño colaborativo",
+     "texto": "Participar activamente en la organización adecuada de los equipos de trabajo de los proyectos de diseño colaborativo, identificando las habilidades requeridas y repartiendo y asumiendo las tareas con criterio."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Evaluar de forma crítica la planificación propia y ajena",
+     "texto": "Evaluar las propuestas de planificación propias y ajenas de manera crítica y argumentada, los objetivos propuestos y buscando la coherencia sostenible entre el producto final, el target, el proceso del diseño y los recursos disponibles, analizando su adecuación al impacto de comunicación buscado."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Proyectar soluciones de diseño innovadoras a necesidades personales o de expresión",
+     "texto": "Proyectar soluciones de diseño innovadoras en respuesta a necesidades personales o de expresión propias, a partir de ideas o productos preexistentes."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Evaluar críticamente las propuestas de diseño personales",
+     "texto": "Evaluar críticamente las propuestas de diseño personales, planteando soluciones imaginativas, valorando su coherencia y adecuación, ofreciendo una visión empática y colaborativa, y considerando el respeto a la propiedad intelectual, tanto a la ajena como a la propia."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Realizar proyectos elementales de diseño gráfico, industrial o de espacios habitables",
+     "texto": "Realizar proyectos elementales de diseño gráfico, diseño industrial o diseño de espacios habitables, de manera individual y colectiva, aplicando soluciones creativas en la elaboración de un producto innovador, y teniendo en cuenta sus implicaciones sociales, económicas y de transformación, así como los aspectos relacionados con la propiedad intelectual."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Evaluar de forma crítica trabajos de diseño propios y ajenos",
+     "texto": "Evaluar de manera crítica y argumentada trabajos de diseño propios y ajenos, valorando tanto la selección coherente y adecuada de los recursos técnicos, como el rigor y la corrección en la aplicación de las técnicas de ejecución, desarrollo y presentación del producto, además de su grado de adecuación al impacto de comunicación buscado y al respeto a la propiedad intelectual."
+    },
+    {
+     "codigo": "6.3",
+     "resumen": "Posibilidades del diseño inclusivo en distintos ámbitos",
+     "texto": "Identificar las posibilidades de intervención del diseño inclusivo en diferentes ámbitos de la actividad humana, poniendo en valor los proyectos innovadores y transformadores de la sociedad."
+    },
+    {
+     "codigo": "6.4",
+     "resumen": "Realizar colectivamente un proyecto de diseño inclusivo",
+     "texto": "Realizar colectivamente un proyecto de diseño inclusivo, priorizando su adecuación a una o varias diversidades funcionales concretas, utilizando de manera creativa las configuraciones formales y argumentando las decisiones tomadas."
+    }
+   ]
+  }
+ ],
+ "cursoNota": "El anexo no indica el curso: materia sin curso fijo en el anexo."
+}

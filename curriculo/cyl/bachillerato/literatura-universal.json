@@ -1,0 +1,100 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 0,
+ "materia": "Literatura Universal",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "50076-50078"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Explicar y argumentar la interpretación de las obras leídas: relaciones internas y contexto",
+     "texto": "Explicar y argumentar la interpretación de las obras leídas a partir del análisis de las relaciones internas de sus elementos constitutivos con el sentido de la obra y de las relaciones externas del texto con su contexto sociohistórico y con la tradición literaria, utilizando un metalenguaje específico e incorporando juicios de valor vinculados a la apreciación estética de las obras."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Crear textos personales o colectivos con intención literaria y conciencia de estilo",
+     "texto": "Crear textos personales o colectivos con intención literaria y conciencia de estilo, en distintos soportes y con ayuda de otros lenguajes artísticos y audiovisuales, a partir de la lectura de obras o fragmentos significativos en los que se empleen las convenciones formales de los diversos géneros y estilos literarios."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Interpretación personal a partir de la lectura autónoma de obras relevantes de la literatura universal",
+     "texto": "Elaborar una interpretación personal a partir de la lectura autónoma de obras relevantes de la literatura universal, atendiendo a aspectos temáticos, de género y subgénero, elementos de la estructura y el estilo, y valores éticos y estéticos de las obras, y estableciendo vínculos argumentados con otras obras y otras experiencias artísticas y culturales."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Acceso a la cultura literaria en un itinerario lector personal",
+     "texto": "Acceder a diversas manifestaciones de la cultura literaria en el marco de un itinerario lector personal que enriquezca, de forma consciente y sistemática, la propia identidad lectora y compartir las experiencias mediante conversaciones literarias, utilizando un metalenguaje específico."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Presentaciones y vídeos promocionales que fomenten la lectura de obras literarias",
+     "texto": "Elaborar presentaciones, vídeos promocionales y similares, utilizando soportes digitales y fomentando la lectura con la difusión de grandes obras de la literatura universal en redes sociales e internet."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Comparar textos o fragmentos literarios entre sí y con otras manifestaciones artísticas",
+     "texto": "Comparar textos o fragmentos literarios entre sí y con otras manifestaciones artísticas argumentando oralmente o por escrito los elementos de semejanza y contraste, tanto en lo relativo a aspectos temáticos y de contenido, como formales y expresivos, atendiendo también a sus valores éticos y estéticos."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Proyectos de investigación con exposición oral, ensayo o presentación multimodal",
+     "texto": "Desarrollar proyectos de investigación que se concreten en una exposición oral, un ensayo o una presentación multimodal y que muestren una implicación y respuesta personal, en torno a una cuestión que establezca vínculos argumentados entre los clásicos de la literatura universal objeto de lectura guiada y otros textos y manifestaciones artísticas de ayer y de hoy, en función de temas, tópicos, estructuras, lenguaje, recursos expresivos y valores éticos y estéticos."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Mapas conceptuales y tablas cronológicas de épocas, obras y autores",
+     "texto": "Elaborar mapas conceptuales, tablas cronológicas y materiales en otros formatos esquemáticos, reflejando de manera visual y eficaz los tópicos temáticos y formales característicos de los periodos estéticos, con una visión panorámica que evidencie las concomitancias y diferencias a lo largo de la historia de la Literatura."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Exposición multimodal que sitúe los textos leídos en su horizonte contextual",
+     "texto": "Elaborar de manera individual o colectiva una exposición multimodal que sitúe los textos leídos en su horizonte histórico-cultural, y que ofrezca una panorámica de conjunto sobre movimientos artísticos y obras relevantes de la literatura universal."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Proyecto de investigación sobre autoras y obras de contextos no occidentales",
+     "texto": "Realizar un proyecto de investigación sobre autoras de relevancia, obras literarias de contextos no occidentales o sobre cuestiones temáticas o formales que aporten una mirada diversa y crítica sobre la construcción de imaginarios que propone la tradición literaria."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Comentar textos de manera crítica y participar en conversaciones literarias",
+     "texto": "Comentar textos de manera crítica, de forma oral o por escrito, y participar en conversaciones literarias acerca de lecturas en las que se incorpore la perspectiva de género y se ponga en cuestión la mirada etnocéntrica propia del canon occidental, así como cualquier otro discurso predominante en nuestra sociedad que suponga opresión sobre cualquier minoría."
+    },
+    {
+     "codigo": "5.3",
+     "resumen": "Visibilizar a los autores y autoras marginados del canon",
+     "texto": "Visibilizar a los autores y autoras que han sido marginados tradicionalmente del discurso del canon, mediante la difusión de su obra y figura por medio de internet, redes sociales, paneles informativos, instalaciones y representaciones en el ámbito del centro educativo y fuera de él, así como con el trabajo en experiencias colectivas de calidad educativa o proyectos de alcance diverso."
+    }
+   ]
+  }
+ ],
+ "cursoNota": "El anexo no indica el curso: materia sin curso fijo en el anexo."
+}

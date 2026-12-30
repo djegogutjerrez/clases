@@ -1,0 +1,115 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 0,
+ "materia": "Geografía",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "49894-49895"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Cuestionar modos de vida insostenibles mediante el análisis geográfico de fuentes de información",
+     "texto": "Cuestionar modos de vida insostenibles mediante el análisis geográfico de todo tipo de fuentes de información que traten los retos ecosociales presentes y futuros, y desde argumentos fundados sobre su relevancia y la necesidad de las acciones para afrontarlos."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Debatir sobre los retos naturales y sociales de España de forma respetuosa",
+     "texto": "Debatir sobre los retos naturales y sociales de España de forma comprometida y respetuosa con opiniones ajenas, utilizando estrategias orales con apoyo digital de gráficos, imágenes y cartografía, y manejando datos rigurosos."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Valorar el impacto de la acción humana desde el principio de sostenibilidad",
+     "texto": "Valorar todo impacto de la acción antrópica desde el principio de sostenibilidad reconociendo la complejidad sistémica del medio natural y de las propias actividades humanas."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Extraer información de paisajes naturales y humanizados a partir de fuentes visuales",
+     "texto": "Extraer información de paisajes naturales y humanizados, analizando fuentes visuales, distinguiendo elementos geográficos e interpretando la influencia e interrelaciones de factores físicos y humanos."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Percepción del espacio geográfico: regiones geomorfológicas y climáticas en mapas",
+     "texto": "Reflexionar sobre la percepción del espacio geográfico, localizando y reconociendo en mapas regiones geomorfológicas y bioclimáticas con características comunes y específicas, destacando su aportación a la sostenibilidad del medio."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Diversidad y singularidad de los paisajes naturales",
+     "texto": "Identificar la diversidad y singularidad de paisajes naturales comparando su distribución, características y contrastes a escala autonómica, de España y de Europa, así como formas humanas de relación con esos entornos."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Escala apropiada y TIG para localizar o representar fenómenos físicos o humanos",
+     "texto": "Emplear la escala apropiada para localizar o representar, con apoyo de las TIG, cualquier fenómeno físico o humano justificando los métodos y datos elegidos, y la delimitación de regiones o categorías de análisis, así como de áreas de transición."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Crear productos propios con fines explicativos: diagnósticos e hipótesis",
+     "texto": "Crear productos propios individuales o en grupo con fines explicativos comunicando diagnósticos, proponiendo hipótesis o conclusiones, y aplicando las TIG."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Dignidad humana: consecuencias de nuestras acciones sobre las condiciones de vida",
+     "texto": "Valorar y respetar la dignidad humana analizando críticamente las consecuencias de nuestras acciones sobre las condiciones laborales y de vida, tanto en España como en otros países, investigando el sistema de relaciones económicas globalizadas y los sectores económicos, y planteando soluciones razonables."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Necesidad de preservar el medio ambiente: impactos de los modos de producción y consumo",
+     "texto": "Expresar la necesidad de preservar el medio ambiente indagando sobre los impactos de los modos de producción, distribución y consumo a escala local y global, y proponiendo actuaciones de mejora."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Mecanismos de compensación de las desigualdades individuales y territoriales",
+     "texto": "Justificar la necesidad de los mecanismos de compensación de las desigualdades individuales y territoriales, identificando los procesos pasados y recientes, así como sus causas y consecuencias sociolaborales y demográficas."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Origen histórico de los desequilibrios socioeconómicos de España y Europa",
+     "texto": "Argumentar el origen histórico de los desequilibrios socioeconómicos de España y Europa analizando los factores de localización de las actividades económicas y de la población en una sociedad terciarizada."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "criterios": [
+    {
+     "codigo": "7.1",
+     "resumen": "Reelaborar saberes sobre fenómenos naturales y humanos a distintas escalas",
+     "texto": "Reelaborar saberes sobre fenómenos naturales y humanos relevantes a diferentes escalas y en nuevos contextos, aplicando el pensamiento geográfico, movilizando y revisando críticamente conocimientos previos y nuevos, diagnosticando problemas y oportunidades, y razonando previsiones y posibles soluciones."
+    }
+   ]
+  }
+ ],
+ "cursoNota": "El anexo no indica el curso: materia sin curso fijo en el anexo."
+}

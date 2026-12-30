@@ -1,0 +1,165 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 0,
+ "materia": "Fundamentos de Administración y Gestión",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "49883-49884"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Relacionar innovación, desarrollo sostenible y calidad de vida",
+     "texto": "Relacionar distintos aspectos de la innovación con el desarrollo sostenible y la calidad de vida, proponiendo diferentes ideas de negocio."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Analizar la información económica del sector de la empresa para iniciar un proyecto",
+     "texto": "Analizar la información económica del sector empresarial en el que se situará la empresa partiendo de ella para iniciar su proyecto empresarial."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Seleccionar una idea de negocio argumentando la elección",
+     "texto": "Seleccionar una idea de negocio, valorando y argumentando de forma técnica la elección."
+    },
+    {
+     "codigo": "1.4",
+     "resumen": "Proyectos innovadores de emprendimiento social y sus consecuencias",
+     "texto": "Identificar proyectos innovadores de emprendimiento social, analizando las consecuencias que tienen en el desarrollo de la economía local y en el bienestar de la sociedad."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Capacidades del promotor del proyecto emprendedor",
+     "texto": "Valorar las capacidades del promotor del proyecto, teniéndolas en cuenta para ser un buen emprendedor."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Analizar la viabilidad económica del proyecto",
+     "texto": "Analizar la viabilidad económica del proyecto, poniéndola en práctica en su propio proyecto de empresa."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Decidir la ubicación y la dimensión de la empresa según el entorno local",
+     "texto": "Decidir la ubicación y la dimensión ideal de la empresa estudiando el entorno local."
+    },
+    {
+     "codigo": "2.4",
+     "resumen": "Responsabilidad social de la empresa en la toma de decisiones",
+     "texto": "Ser conscientes de la responsabilidad social, de la empresa en la toma de decisiones, conociendo las consecuencias de llevar adelante el proyecto empresarial."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Áreas funcionales del proyecto empresarial y desarrollo de la idea de negocio",
+     "texto": "Identificar las diferentes áreas funcionales del proyecto empresarial desarrollando la idea de negocio y valorando la importancia de cada una de ellas dentro de la empresa."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Estrategias de economía circular aplicadas al diseño de productos y servicios",
+     "texto": "Analizar estrategias de economía circular, aplicándolas al diseño de productos servicios a ofrecer como consecuencia de su proyecto empresarial."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Herramientas administrativas y contables en ejercicios prácticos",
+     "texto": "Aplicar diferentes herramientas administrativas y contables, realizando ejercicios prácticos relacionados con la empresa."
+    },
+    {
+     "codigo": "3.4",
+     "resumen": "Fuentes de financiación empresarial: ventajas e inconvenientes",
+     "texto": "Conocer las distintas fuentes de financiación empresarial, así como sus ventajas e inconvenientes, recabando información sobre las mismas."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Conceptos básicos de los principales impuestos en la economía española",
+     "texto": "Conocer e identificar los conceptos básicos de los principales impuestos en la economía española profundizando en los que afectan a las empresas."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Importancia de la responsabilidad fiscal",
+     "texto": "Valorar la importancia de la responsabilidad fiscal, observando y estudiando tanto las consecuencias positivas que tiene, como las negativas de su carencia."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Impacto y repercusión de la tributación empresarial en el entorno",
+     "texto": "Analizar el impacto y la repercusión de la tributación empresarial valorando cómo influye en la economía de su entorno."
+    },
+    {
+     "codigo": "4.4",
+     "resumen": "Supuestos prácticos del ciclo contable y de las cuentas anuales",
+     "texto": "Realizar supuestos prácticos sencillos del ciclo contable y de análisis de las cuentas anuales, aplicando la normativa contable y valorando la situación patrimonial, económica y financiera de la empresa."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Partes del proceso de comunicación escrita y oral en la empresa",
+     "texto": "Identificar las partes del proceso de comunicación escrita y oral, reconociendo los elementos que aportan información al proceso."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Simulaciones de procesos de comunicación efectiva en una empresa",
+     "texto": "Desarrollar habilidades básicas para realizar simulaciones de procesos de comunicación efectiva en una empresa, poniéndolas en práctica al desarrollar su proyecto empresarial."
+    },
+    {
+     "codigo": "5.3",
+     "resumen": "Elementos de la narrativa de un proyecto e imagen de marca",
+     "texto": "Reconocer los elementos de la narrativa de un proyecto, aplicándolos a potenciar la imagen de marca la empresa."
+    },
+    {
+     "codigo": "5.4",
+     "resumen": "Presentaciones efectivas de una idea de negocio con herramientas TIC",
+     "texto": "Realizar presentaciones efectivas de una idea de negocio utilizando herramientas TIC."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Analizar el contexto local de una propuesta emprendedora",
+     "texto": "Analizar, de forma crítica y constructiva, el contexto local de una propuesta emprendedora, valorando los efectos de la transformación económica y social de su entorno más cercano, y fomentando iniciativas socialmente responsables."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Proponer alternativas a retos de interés colectivo",
+     "texto": "Proponer alternativas y nuevas soluciones a retos que respondan al interés colectivo, reconociendo la importancia de la economía circular."
+    },
+    {
+     "codigo": "6.3",
+     "resumen": "Actitudes y comportamientos responsables en la iniciativa emprendedora",
+     "texto": "Generar actitudes sensibles y comportamientos responsables, estableciendo correspondencias entre la iniciativa emprendedora desarrollada y la economía local."
+    },
+    {
+     "codigo": "6.4",
+     "resumen": "Formas de calidad diferenciada desarrolladas por la administración pública",
+     "texto": "Comprender y aplicar formas de calidad diferenciada, desarrolladas por la administración pública, útiles para poner en valor iniciativas emprendedoras singulares y sostenibles unidas a un contexto local, aplicándolas al producto o servicio de su proyecto de empresa."
+    }
+   ]
+  }
+ ],
+ "cursoNota": "El anexo no indica el curso: materia sin curso fijo en el anexo."
+}

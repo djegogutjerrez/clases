@@ -1,0 +1,105 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 0,
+ "materia": "Cultura Científica",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "49716-49717"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Contrastar la veracidad y fiabilidad de las fuentes sobre temas científicos",
+     "texto": "Contrastar la veracidad y fiabilidad de las fuentes utilizadas con el objetivo de acceder a información relacionada con ciencia y tecnología, adoptando una actitud crítica frente a ideas sin fundamento científico, pseudociencias, fake news y bulos consolidando, de esta manera, cierta madurez personal y autonomía en el proceso de aprendizaje."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Reflexionar sobre problemas éticos de actualidad en ciencia y tecnología y plantear soluciones",
+     "texto": "Reflexionar sobre problemas éticos y de actualidad en el campo de la ciencia y la tecnología y plantear posibles soluciones frente a ellos, empleando en este proceso el razonamiento científico, contribuyendo de este modo al desarrollo de una ciudadanía responsable."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Interpretar los principales avances científico-tecnológicos y valorar su impacto",
+     "texto": "Comprender e interpretar la información más relevante sobre los principales avances científico-tecnológicos, valorando la importancia del desarrollo de la ciencia y la tecnología en el progreso de la sociedad, así como analizar sus posibles repercusiones éticas."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Comunicar la información derivada del análisis de datos sobre avances científicos",
+     "texto": "Comunicar la información más relevante derivada de la interpretación y análisis de datos sobre avances en ciencia y tecnología, empleando para ello el formato adecuado (textos, modelos, gráficos, tablas, vídeos, informes, diagramas, fórmulas, esquemas, símbolos, contenidos digitales, etc.)."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Relacionar lo aprendido con aspectos concretos del entorno natural",
+     "texto": "Relacionar los conocimientos adquiridos en la materia con aspectos concretos del entorno natural, detectando aspectos que puedan mejorarse aplicando la lógica sostenible, y plantear posibles proyectos de mejora del mismo."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Planificar los pasos de un proyecto de investigación científico-tecnológico",
+     "texto": "Planificar los pasos a seguir para desarrollar un proyecto de investigación relacionado con aspectos científico-tecnológicos con el fin de mejorar el entorno natural cercano al alumnado, aplicando el pensamiento científico-matemático."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Desarrollar una metodología precisa según el espacio, el tiempo y los recursos disponibles",
+     "texto": "Desarrollar, adecuándose al espacio, tiempo y recursos disponibles, una metodología precisa sobre la que sustentar los objetivos a conseguir en el proyecto de investigación, basándose en los pasos propios del método científico, y desarrollar una toma de muestras y/o datos de manera objetiva y consecuente con los objetivos previamente planteados."
+    },
+    {
+     "codigo": "3.4",
+     "resumen": "Interpretar, analizar y exponer resultados con herramientas tecnológicas y matemáticas",
+     "texto": "Interpretar, analizar y exponer los resultados empleando las herramientas tecnológicas adecuadas y los métodos matemáticos necesarios que aseguren la objetividad de las conclusiones derivadas del proyecto, analizando su propio aprendizaje y los procesos de construcción del autoconocimiento."
+    },
+    {
+     "codigo": "3.5",
+     "resumen": "Colaborar en el grupo respetando la diversidad de opiniones",
+     "texto": "Mostrar una actitud colaborativa dentro del grupo de trabajo, respetando la diversidad de opiniones y valorando las aportaciones de cada miembro del equipo al desarrollo del proyecto."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Desarrollar una personalidad crítica ante las repercusiones sobre el medio ambiente",
+     "texto": "Desarrollar una personalidad crítica y reflexionar de manera autónoma ante las repercusiones sobre el medio ambiente ejercidas por el progreso tecnológico, evaluando de manera fundamentada las posibles soluciones que puedan adoptarse."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Asumir la protección del medio ambiente en consonancia con los ODS",
+     "texto": "Respetar y asumir como elemento identitario la protección del medio ambiente en consonancia con los Objetivos de Desarrollo Sostenible y ejercer una ciudadanía respetuosa con el entorno, valorando el patrimonio natural de nuestra Comunidad Autónoma."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Importancia del conocimiento científico como motor de desarrollo de la sociedad actual",
+     "texto": "Reflexionar sobre la importancia del conocimiento científico como motor de desarrollo de la sociedad actual, basado en la objetividad y en la fiabilidad de los resultados, así como en las limitaciones que condicionan su avance, valorando su repercusión en la mejora de las condiciones de vida de la sociedad actual."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "La investigación como trabajo cooperativo e interdisciplinar",
+     "texto": "Entender la investigación como un trabajo cooperativo e interdisciplinar basado en el respeto a la diversidad, y valorar el papel desempeñado por la mujer en el avance del conocimiento científico a lo largo de los siglos, fomentando la igualdad efectiva y real entre hombres y mujeres."
+    }
+   ]
+  }
+ ],
+ "cursoNota": "El anexo no indica el curso: materia sin curso fijo en el anexo."
+}

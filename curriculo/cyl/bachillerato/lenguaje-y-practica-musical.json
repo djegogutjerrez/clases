@@ -1,0 +1,145 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 0,
+ "materia": "Lenguaje y Práctica Musical",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "50055-50056"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Reconocer y describir los parámetros, elementos musicales y textos de una obra",
+     "texto": "Reconocer y describir los diferentes parámetros, elementos musicales y textos de una obra, aplicando estrategias de escucha activa y utilizando un vocabulario específico adecuado."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Reconocer el pulso, el tempo y cambios sencillos de compás",
+     "texto": "Reconocer el pulso y el tempo de una obra o de un fragmento, así como cambios sencillos de compás, identificándolos auditivamente."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Identificar intervalos y el modo mayor o menor y su función expresiva",
+     "texto": "Identificar diversos intervalos y el modo mayor o menor de una obra o fragmento, asociándolos a su función expresiva."
+    },
+    {
+     "codigo": "1.4",
+     "resumen": "Sensaciones y efectos físicos y psicológicos que genera la música",
+     "texto": "Describir las sensaciones y efectos físicos y psicológicos que genera la música y su posible vinculación con las características de la obra, reflexionando sobre aspectos subjetivos inherentes a la escucha musical."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Identificar estructuras rítmicas, intervalos, modelos melódicos y estructuras armónicas",
+     "texto": "Identificar estructuras rítmicas, diversos intervalos (armónicos y melódicos), modelos melódicos y estructuras armónicas descubriendo su función en una obra o fragmento."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Describir los rasgos característicos de una obra a partir de la partitura o la audición",
+     "texto": "Describir los rasgos característicos de una obra o fragmento a partir de la partitura o de la audición (rítmicos, melódicos, armónicos, tímbricos, dinámicos y agógicos)."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Comparar la representación de los elementos musicales en partituras con distinta grafía",
+     "texto": "Comparar la representación de los elementos musicales en partituras con diferente grafía, reflexionando sobre los factores que inciden en la evolución de la notación musical."
+    },
+    {
+     "codigo": "2.4",
+     "resumen": "Iniciarse en la interpretación de grafías de la música contemporánea",
+     "texto": "Iniciarse en la interpretación del significado de algunas de las principales grafías de la música contemporánea, reconociendo su utilización sobre el repertorio."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Leer con autonomía partituras sencillas, con o sin apoyo de la audición",
+     "texto": "Leer, con autonomía, partituras sencillas, con o sin apoyo de la audición."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Ejecutar fragmentos musicales sencillos con la voz, el cuerpo o instrumentos",
+     "texto": "Ejecutar fragmentos musicales sencillos, de forma individual o colectiva, a través de la voz, del cuerpo o de instrumentos musicales, atendiendo a las indicaciones de la partitura, demostrando capacidad para coordinar la realización físico-motriz con la reproducción sonora del discurso musical."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Reproducir estructuras armónicas a diferentes alturas",
+     "texto": "Reproducir estructuras armónicas a diferentes alturas, desarrollándolas libremente a través de diversas fórmulas rítmicas."
+    },
+    {
+     "codigo": "3.4",
+     "resumen": "Habilidades técnicas para la interpretación vocal, instrumental y coreográfica",
+     "texto": "Desarrollar habilidades técnicas para la interpretación vocal, instrumental y coreográfica, utilizando los ensayos como espacios de escucha y de aprendizaje y aplicando estrategias de memorización musical."
+    },
+    {
+     "codigo": "3.5",
+     "resumen": "Comportarse como espectador e intérprete y controlar el miedo escénico",
+     "texto": "Comportarse como espectador e intérprete, aprendiendo a controlar el miedo escénico en las actuaciones."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Planificar y desarrollar proyectos musicales colaborativos",
+     "texto": "Planificar y desarrollar proyectos musicales colaborativos, seleccionando materiales musicales trabajados o creando otros nuevos a partir de la aplicación de los aprendizajes propios de la materia."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Asumir diferentes funciones en proyectos musicales colaborativos",
+     "texto": "Asumir diferentes funciones en la planificación y desarrollo de proyectos musicales colaborativos, participando activamente en su ejecución, valorando las aportaciones del resto de integrantes del grupo y descubriendo oportunidades de desarrollo personal, social, académico y profesional."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Generar ideas musicales o coreográficas sencillas con instrumentos, voz o cuerpo",
+     "texto": "Generar y desarrollar ideas musicales o coreográficas sencillas, utilizando diferentes instrumentos, la voz o el cuerpo, en improvisaciones libres o dirigidas."
+    },
+    {
+     "codigo": "4.4",
+     "resumen": "Improvisar o componer breves ideas musicales con condicionantes dados",
+     "texto": "Improvisar y/o componer, individual o conjuntamente, breves ideas musicales partiendo de determinados condicionantes en relación con los diversos elementos del lenguaje musical, valorando las aportaciones del grupo y desarrollando el espíritu crítico."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Desarrollar proyectos musicales con herramientas de edición",
+     "texto": "Desarrollar proyectos musicales, poniendo en práctica los aprendizajes adquiridos y utilizando herramientas de edición de partituras, de procesamiento del sonido y de producción audiovisual."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Aplicar el software de edición musical: transcribir y producir",
+     "texto": "Aplicar de forma práctica las diversas funcionalidades del software de edición musical, siendo capaz de transcribir fragmentos musicales breves que incluyan diversos elementos rítmico-melódicos, así como anotaciones expresivas (dinámica, agógica y articulación)."
+    },
+    {
+     "codigo": "5.3",
+     "resumen": "Difundir producciones musicales y audiovisuales en plataformas digitales seguras",
+     "texto": "Difundir producciones musicales y audiovisuales a través de plataformas digitales, utilizando entornos seguros y respetando la propiedad intelectual y los derechos de autor."
+    },
+    {
+     "codigo": "5.4",
+     "resumen": "Extraer conclusiones del análisis sonoro con software de edición",
+     "texto": "Extraer conclusiones a partir del análisis sonoro de obras o fragmentos musicales utilizando software de edición y de registros musicales grabados."
+    }
+   ]
+  }
+ ],
+ "cursoNota": "El anexo no indica el curso: materia sin curso fijo en el anexo."
+}

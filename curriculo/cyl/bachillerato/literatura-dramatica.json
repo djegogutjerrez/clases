@@ -1,0 +1,90 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 0,
+ "materia": "Literatura Dramática",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "50065-50066"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Elaborar y presentar contenidos propios en esquemas, tablas y otros formatos",
+     "texto": "Elaborar, expresar y presentar contenidos propios en forma de esquemas, tablas informativas y otros tipos de formato, mediante el desarrollo de estrategias de búsqueda, selección y tratamiento de información, relativas a procesos y acontecimientos relevantes del presente y del pasado."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Contrastar y argumentar sobre temas y acontecimientos históricos",
+     "texto": "Contrastar y argumentar sobre temas y acontecimientos de la Prehistoria, la Edad Antigua, la Edad Media y la Edad Moderna, localizando y analizando de forma crítica fuentes primarias y secundarias como pruebas históricas."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Leer de manera autónoma y ver la puesta en escena de obras relevantes de la literatura dramática",
+     "texto": "Leer, de manera autónoma, y ver la puesta en escena de obras relevantes de la literatura dramática, elaborando una interpretación personal que atienda a aspectos temáticos, de género y subgénero, elementos de la estructura y el estilo y valores éticos y estéticos de las obras, y estableciendo vínculos argumentados con otras obras y otras experiencias artísticas y culturales."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Acceso a la cultura literaria en un itinerario lector personal",
+     "texto": "Proporcionar formas de acceso a la cultura literaria en el marco de un itinerario lector personal, para enriquecer la propia identidad lectora, fomentando la participación en conversaciones literarias y compartiendo las propias experiencias de lectura teatral con la ayuda de un metalenguaje específico."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Comparar textos o fragmentos teatrales desde múltiples perspectivas",
+     "texto": "Comparar textos o fragmentos teatrales entre sí, desde múltiples perspectivas, realizando argumentaciones en las que se valoren los elementos de semejanza y contraste, tanto en lo relativo a aspectos temáticos y de contenido, como formales y expresivos, atendiendo a los valores éticos y estéticos de las obras."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Proyectos de investigación sobre las relaciones entre la literatura dramática y otras manifestaciones artísticas",
+     "texto": "Desarrollar proyectos de investigación en torno a las relaciones que se establecen entre la literatura dramática y su puesta en escena, y otras manifestaciones artísticas, atendiendo a los temas, tópicos, estructura, lenguaje, recursos expresivos, valores éticos y estéticos, mostrando la implicación y la respuesta personal del lector en dicha lectura."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Exposición multimodal que sitúe los textos teatrales en su horizonte contextual",
+     "texto": "Elaborar, de manera individual o colectiva, una exposición multimodal que sitúe los textos teatrales leídos en su horizonte histórico-cultural, ofreciendo una panorámica de conjunto sobre géneros, estilos y obras relevantes de la literatura dramática universal."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Crear textos teatrales personales o colectivos con intención literaria",
+     "texto": "Crear textos teatrales, tanto personales como colectivos, con intención literaria y conciencia de estilo, a partir de la lectura de obras o fragmentos teatrales significativos, usando múltiples soportes y lenguajes artísticos y audiovisuales y atendiendo al texto y a los elementos de significación que en él aparecen."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Proyecto de investigación sobre autoras, personajes femeninos y obras teatrales de relevancia",
+     "texto": "Realizar un proyecto de investigación sobre autoras de relevancia, personajes femeninos esenciales, obras teatrales de contextos no occidentales o sobre otras cuestiones temáticas o formales aportando una mirada diversa y crítica sobre la construcción de imaginarios que propone la tradición literaria."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Comentarios críticos o reseñas de textos teatrales y participación en conversaciones literarias",
+     "texto": "Elaborar comentarios críticos o reseñas de textos teatrales, ya sean orales o escritos, mediante la participación en debates o mesas redondas acerca de lecturas en las que se incorpore la perspectiva de género, cuestionando discursos predominantes en nuestra sociedad que supongan opresión sobre cualquier minoría."
+    }
+   ]
+  }
+ ],
+ "cursoNota": "El anexo no indica el curso: materia sin curso fijo en el anexo."
+}

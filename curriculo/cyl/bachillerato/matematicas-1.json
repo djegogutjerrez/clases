@@ -1,0 +1,149 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 1,
+ "materia": "Matemáticas I",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "50090-50091"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Manejar estrategias y herramientas, incluidas las digitales, para modelizar y resolver problemas",
+     "texto": "Manejar algunas estrategias y herramientas, incluidas las digitales, en la modelización y resolución de problemas de la vida cotidiana y de la ciencia y la tecnología, evaluando su eficiencia en cada caso."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Obtener todas las soluciones matemáticas posibles de problemas de la vida cotidiana y de la ciencia",
+     "texto": "Obtener todas las posibles soluciones matemáticas de problemas de la vida cotidiana y de la ciencia y la tecnología, describiendo el procedimiento utilizado."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Comprobar la validez matemática de las soluciones con razonamiento y argumentación",
+     "texto": "Comprobar la validez matemática de las posibles soluciones de un problema utilizando el razonamiento y la argumentación."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Seleccionar la solución más adecuada según el contexto (sostenibilidad, consumo responsable…)",
+     "texto": "Seleccionar la solución más adecuada de un problema en función del contexto (de sostenibilidad, de consumo responsable, equidad...) usando el razonamiento y la argumentación."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Adquirir conocimiento matemático formulando conjeturas y problemas de forma autónoma",
+     "texto": "Adquirir nuevo conocimiento matemático a partir de la formulación de conjeturas y problemas de forma guiada."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Emplear herramientas tecnológicas en la formulación o investigación de conjeturas y problemas",
+     "texto": "Emplear herramientas tecnológicas adecuadas en la formulación o investigación de conjeturas o problemas."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Interpretar, modelizar y resolver situaciones problematizadas con pensamiento computacional",
+     "texto": "Interpretar, modelizar y resolver situaciones problematizadas de la vida cotidiana y de la ciencia y la tecnología, utilizando el pensamiento computacional, modificando y creando algoritmos."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Visión matemática integrada: investigar y conectar las ideas matemáticas",
+     "texto": "Manifestar una visión matemática integrada, investigando y conectando las diferentes ideas matemáticas."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Resolver problemas en contextos matemáticos estableciendo conexiones",
+     "texto": "Resolver problemas en contextos matemáticos estableciendo y aplicando conexiones entre las diferentes ideas matemáticas."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Resolver problemas conectando las matemáticas con otras materias y la vida real",
+     "texto": "Resolver problemas en situaciones diversas, utilizando procesos matemáticos, estableciendo y aplicando conexiones entre el mundo real, otras áreas de conocimiento y las matemáticas."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Analizar la aportación de las matemáticas al progreso de la humanidad",
+     "texto": "Analizar la aportación de las matemáticas al progreso de la humanidad, reflexionando sobre su contribución en la propuesta de soluciones a situaciones complejas y a los retos científicos y tecnológicos que se plantean en la sociedad."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "criterios": [
+    {
+     "codigo": "7.1",
+     "resumen": "Representar ideas matemáticas estructurando razonamientos con tecnologías adecuadas",
+     "texto": "Representar ideas matemáticas, estructurando diferentes razonamientos matemáticos y seleccionando las tecnologías más adecuadas."
+    },
+    {
+     "codigo": "7.2",
+     "resumen": "Seleccionar y utilizar formas de representación y valorar su utilidad",
+     "texto": "Seleccionar y utilizar diversas formas de representación, valorando su utilidad para compartir información."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "criterios": [
+    {
+     "codigo": "8.1",
+     "resumen": "Comunicar ideas matemáticas con organización, terminología y rigor",
+     "texto": "Mostrar organización al comunicar las ideas matemáticas empleando el soporte, la terminología y el rigor apropiados."
+    },
+    {
+     "codigo": "8.2",
+     "resumen": "Reconocer y emplear el lenguaje matemático en diferentes contextos con precisión",
+     "texto": "Reconocer y emplear el lenguaje matemático en diferentes contextos, comunicando la información con precisión y rigor."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "criterios": [
+    {
+     "codigo": "9.1",
+     "resumen": "Afrontar la incertidumbre gestionando emociones y aprendiendo de la crítica",
+     "texto": "Afrontar las situaciones de incertidumbre, identificando y gestionando emociones y aceptando y aprendiendo del error como parte del proceso de aprendizaje de las matemáticas."
+    },
+    {
+     "codigo": "9.2",
+     "resumen": "Actitud positiva y perseverante; aceptar y aprender de la crítica razonada",
+     "texto": "Mostrar una actitud positiva y perseverante, aceptando y aprendiendo de la crítica razonada al hacer frente a las diferentes situaciones de aprendizaje de las matemáticas."
+    },
+    {
+     "codigo": "9.3",
+     "resumen": "Participar activamente en equipos heterogéneos respetando emociones y experiencias",
+     "texto": "Participar en tareas matemáticas de forma activa en equipos heterogéneos, respetando las emociones y experiencias de los demás, escuchando su razonamiento, identificando las habilidades sociales más propicias y fomentando el bienestar grupal y las relaciones saludables."
+    }
+   ]
+  }
+ ]
+}

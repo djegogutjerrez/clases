@@ -1,0 +1,105 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 0,
+ "materia": "Volumen",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "50295-50296"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Elementos formales y estructurales de obras volumétricas de diferentes épocas y culturas",
+     "texto": "Analizar los elementos formales y estructurales de obras volumétricas de diferentes épocas y culturas, identificando las técnicas, los materiales y los elementos compositivos empleados, incorporando, cuando proceda, las perspectivas de género e intercultural, argumentando el valor de la diversidad de sus manifestaciones artísticas y fomentando la libertad de expresión."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Cánones de proporción y elementos compositivos de piezas tridimensionales",
+     "texto": "Explicar los cánones de proporción y los elementos compositivos de piezas tridimensionales de diferentes periodos artísticos dentro de su contexto histórico, diferenciando los aspectos decorativos de los estructurales."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Describir formas, estructuras, técnicas, materiales y proporciones tridimensionales",
+     "texto": "Describir formas, estructuras, técnicas, materiales, proporciones y elementos compositivos tridimensionales, aplicando la terminología específica de la materia."
+    },
+    {
+     "codigo": "1.4",
+     "resumen": "Lenguajes y elementos técnicos y plásticos de obras tridimensionales con criterio propio",
+     "texto": "Analizar los lenguajes y elementos técnicos y plásticos de obras tridimensionales, aportando un criterio propio en la percepción de sus características y particularidades y disfrutando de su recepción."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Configuración de obras tridimensionales y diferencias de lenguaje",
+     "texto": "Analizar los aspectos más notables de la configuración de obras tridimensionales, identificando las diferencias entre lo estructural y lo accesorio o complementario, y describiendo la relación entre su función comunicativa y su nivel icónico."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Funciones comunicativas del lenguaje tridimensional",
+     "texto": "Explicar las funciones comunicativas del lenguaje tridimensional en obras significativas de diferentes artistas, justificando de forma argumentada la relación establecida entre la imagen y el contenido."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Proyectar producciones volumétricas con una función comunicativa concreta",
+     "texto": "Proyectar y elaborar producciones volumétricas con una función comunicativa concreta, atendiendo a la relación entre imagen y contenido, así como entre forma, estructura y función comunicativa, con distintos niveles de iconicidad."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Soluciones creativas a problemas de configuración espacial",
+     "texto": "Proponer y resolver de forma creativa distintas soluciones a problemas de configuración espacial a través de composiciones tridimensionales, seleccionando la propuesta idónea, las técnicas, las herramientas y los materiales de realización más adecuados en función de los requisitos formales, funcionales, estéticos y expresivos."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Cualidades expresivas del lenguaje tridimensional en las composiciones propias",
+     "texto": "Explicar las cualidades expresivas del lenguaje tridimensional en las composiciones tridimensionales propuestas, justificando la selección de las técnicas, las herramientas y los materiales de realización más adecuados."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Planificar proyectos tridimensionales organizando sus fases",
+     "texto": "Planificar proyectos tridimensionales, organizando correctamente sus fases, distribuyendo de forma razonada las tareas, evaluando su viabilidad y sostenibilidad, y seleccionando las técnicas, las herramientas y los materiales más adecuados a las intenciones expresivas, funcionales y comunicativas."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Participar activamente en proyectos artísticos asumiendo diferentes funciones",
+     "texto": "Participar activamente en la realización de proyectos artísticos, asumiendo diferentes funciones, valorando y respetando las aportaciones y experiencias de los demás e identificando las oportunidades de desarrollo personal, social, académico y profesional que ofrece."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Realizar proyectos individuales o colaborativos adecuando materiales y procedimientos",
+     "texto": "Realizar proyectos individuales o colaborativos, adecuando materiales y procedimientos a la finalidad estética y funcional de los objetos que se pretenden crear, y aportando soluciones diversas y creativas a los retos planteados durante la ejecución."
+    },
+    {
+     "codigo": "4.4",
+     "resumen": "Evaluar, presentar y defender los resultados de proyectos tridimensionales",
+     "texto": "Evaluar, y presentar y defender los resultados de proyectos tridimensionales, analizando la relación entre los objetivos planteados y el producto final obtenido, y explicando las posibles diferencias entre ellos, convirtiendo los errores en oportunidades personales y sociales."
+    },
+    {
+     "codigo": "4.5",
+     "resumen": "Fomentar el pensamiento divergente y creativo mediante la experimentación",
+     "texto": "Fomentar el pensamiento divergente y creativo a través de la exploración y la experimentación de las propuestas planteadas, promoviendo la consideración de diferentes líneas de trabajo, con actitud receptiva a las distintas opiniones."
+    }
+   ]
+  }
+ ],
+ "cursoNota": "El anexo no indica el curso: materia sin curso fijo en el anexo."
+}

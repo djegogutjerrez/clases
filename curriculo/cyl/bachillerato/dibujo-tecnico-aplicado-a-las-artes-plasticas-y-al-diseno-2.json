@@ -1,0 +1,99 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 2,
+ "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "49763-49764"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Identificar y explicar formas y relaciones geométricas en el arte y el diseño",
+     "texto": "Identificar y explicar la presencia de formas y relaciones geométricas en el arte, y el diseño, comprendiendo el motivo, interés o intencionalidad con la que se han utilizado."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Referencias de arquitectura, diseño, escultura y pintura con cánones aritméticos y simbólicos",
+     "texto": "Conocer referencias de arquitectura, diseño, escultura y pintura que exploren cánones aritméticos y simbólicos entre otros estableciendo las relaciones entre estos y las diferentes épocas y contextos."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Diseñar y ejecutar patrones y mosaicos con transformaciones geométricas",
+     "texto": "Diseñar y ejecutar patrones y mosaicos, aplicando las transformaciones geométricas al diseño de patrones y mosaicos."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Diseñar formas creativas con tangencias, enlaces y curvas cónicas",
+     "texto": "Diseñar formas creativas, empleando tangencias, enlaces y curvas cónicas, indicando gráficamente la construcción auxiliar utilizada, los puntos de enlace y la relación entre sus elementos, valorando su aplicación en numerosos diseños, estructuras arquitectónicas, formas decorativas y objetos de uso común."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Observación y análisis mediante el registro sistemático de diversas formas de registro",
+     "texto": "Desarrollar la observación y el análisis a través del ejercicio sistemático de diversas formas de registro, utilizando el esbozo, cuaderno de campo y diario gráfico, estructurando toda la información de forma lógica, racional y creativa."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Dibujar formas volumétricas con curvas en perspectivas isométrica y caballera",
+     "texto": "Dibujar, en las perspectivas isométrica y caballera, formas volumétricas incorporando curvas."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Diseñar espacios o escenografías con perspectiva cónica, luces y sombras",
+     "texto": "Diseñar espacios o escenografías aplicando la perspectiva cónica, representando las luces y sombras de los objetos contenidos y reflexionando sobre el proceso realizado y el resultado obtenido."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Dominio progresivo de la representación del espacio a mano alzada",
+     "texto": "Manifestar el dominio progresivo en la realización a mano alzada de ejercicios de representación del espacio, ajustándose a los sistemas de representación convencionales."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Proyectar de forma individual o en grupo un diseño sencillo y comunicar su forma y dimensiones",
+     "texto": "Proyectar, de manera individual o en grupo, un diseño sencillo, comunicando de manera clara e inequívoca su forma y dimensiones mediante el uso de la normalización, aplicando estrategias y destrezas que agilicen el trabajo colaborativo."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Justificar el proceso de diseño con fuentes de investigación",
+     "texto": "Justificar el proceso de diseño movilizando conocimientos, referenciando fuentes de investigación y utilizando el vocabulario específico adecuado al contexto."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Dominar el croquizado a mano alzada en el proceso de trabajo",
+     "texto": "Dominar el croquizado a mano alzada utilizándolo como elemento imprescindible en el proceso de trabajo."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Realizar y presentar proyectos sencillos de diseño industrial o gráfico",
+     "texto": "Realizar y presentar, de forma individual y colectiva proyectos sencillos relacionados con el diseño industrial o arquitectónico, valorando la exactitud, rapidez y limpieza que proporciona la utilización de aplicaciones informáticas, planificando de manera conjunta su desarrollo, revisando el avance de los trabajos con actitud crítica y reflexiva, aprovechando las posibilidades que las herramientas del dibujo vectorial aportan a los campos del diseño y el arte."
+    }
+   ]
+  }
+ ]
+}

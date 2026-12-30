@@ -1,0 +1,134 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 2,
+ "materia": "Técnicas de Expresión Gráfico-Plástica",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "50256-50258"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Analizar obras gráfico-plásticas de distintos tipos y épocas: materiales, técnicas y procedimientos",
+     "texto": "Analizar obras gráfico-plásticas de distintos tipos y épocas, identificando los materiales, técnicas y procedimientos utilizados, valorando sus efectos expresivos e incorporando juicios de valor estético a partir del estudio de sus aspectos formales."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Comparar elementos, técnicas y procedimientos de distintas producciones gráfico-plásticas",
+     "texto": "Comparar los elementos, técnicas y procedimientos empleados en distintas producciones gráfico-plásticas, identificando diferencias y aspectos comunes, y estableciendo relaciones entre ellos."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Elegir de manera razonada materiales y técnicas para las propias producciones",
+     "texto": "Elegir de manera razonada los materiales y la técnica más adecuada para sus producciones gráfico-plásticas, comparando las propiedades físicas y químicas de los diferentes materiales que se utilizan en las técnicas de expresión gráfico-plástica y de su interacción con el medioambiente."
+    },
+    {
+     "codigo": "1.4",
+     "resumen": "Valorar críticamente la sostenibilidad y el impacto ambiental de los materiales",
+     "texto": "Valorar críticamente la sostenibilidad y el impacto medioambiental de los procedimientos y materiales utilizados en la creación gráfico-plástica en distintos momentos históricos, proponiendo alternativas respetuosas con el medioambiente."
+    },
+    {
+     "codigo": "1.5",
+     "resumen": "Intercambiar juicios de valor sobre la apreciación estética de las obras",
+     "texto": "Intercambiar juicios de valor vinculados a la apreciación estética de las obras de manera argumentada, constructiva y respetuosa; aplicando una perspectiva de género e intercultural; y valorando la riqueza inherente a la diversidad del patrimonio cultural, especialmente de Castilla y León."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Seleccionar creativamente los recursos gráfico-plásticos según la situación expresiva",
+     "texto": "Seleccionar creativamente los recursos gráfico-plásticos adecuados en función de la situación expresiva o la intencionalidad del desempeño solicitado."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Utilizar de manera creativa y autónoma técnicas, materiales y procedimientos",
+     "texto": "Utilizar de manera creativa y autónoma las técnicas, materiales y procedimientos de la expresión gráfico-plástica en la resolución de distintas necesidades expresivas y comunicativas, incidiendo en el rigor en la ejecución y en la sostenibilidad del producto final, desarrollando la capacidad de expresión personal y autónoma."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Planificar el proceso completo de obras gráfico-plásticas individuales o colectivas",
+     "texto": "Planificar el proceso completo de realización de obras gráfico-plásticas variadas, individuales o colectivas, estableciendo las fases de realización y argumentando la selección de las técnicas, materiales, procedimientos y lenguajes más adecuados en función de las distintas intenciones comunicativas o creativas."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Organizar las fases y los equipos de trabajo en propuestas colectivas",
+     "texto": "Planificar de manera adecuada la organización de las fases y de los equipos de trabajo en las propuestas colaborativas, identificando las habilidades requeridas en cada caso y repartiendo y asumiendo las tareas con criterio."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Explicar con criterio y respeto las propuestas de planificación propias y ajenas",
+     "texto": "Explicar con criterio y respeto las propuestas de planificación propias y ajenas de manera crítica y argumentada, valorando tanto la adecuación de la selección de técnicas, materiales, procedimientos y lenguajes, como el grado de ajuste entre el proceso de realización previsto y el producto final buscado."
+    },
+    {
+     "codigo": "3.4",
+     "resumen": "Implicarse en las fases de un proyecto artístico colectivo generando cohesión",
+     "texto": "Implicarse activamente en las diferentes fases de un proyecto artístico colectivo, generando cohesión, integración e inclusión, y enriqueciendo su elaboración con la propia experiencia personal."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Expresar ideas, opiniones y sentimientos con producciones gráfico-plásticas",
+     "texto": "Expresar ideas, opiniones y sentimientos mediante la creación de producciones gráfico-plásticas individuales y colaborativas de distintos tipos, referidas a distintos motivos o planteamientos, aplicando con solvencia y dominio técnico los distintos procedimientos."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Interactuar y colaborar en producciones gráfico-plásticas colectivas",
+     "texto": "Interactuar coordinada y colaborativamente en el desarrollo de producciones gráfico- plásticas colectivas, manifestando una actitud respetuosa, creativa y conciliadora cuando se produzcan diferencias de opinión entre los miembros del grupo."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Composiciones gráfico-plásticas con materiales reciclados o sostenibles",
+     "texto": "Realizar composiciones gráfico-plásticas individuales o colaborativas, integrando el uso de materiales reciclados cuando sea posible y aplicando criterios de inclusión y sostenibilidad."
+    },
+    {
+     "codigo": "4.4",
+     "resumen": "Proyectos plásticos que pongan en valor nuevos retos personales y profesionales",
+     "texto": "Desarrollar proyectos plásticos que supongan la puesta en valor de nuevos retos personales y profesionales, respondiendo con respeto a propuestas vinculadas a la diversidad cultural y artística."
+    },
+    {
+     "codigo": "4.5",
+     "resumen": "Promover la empatía y el crecimiento personal con producciones colectivas",
+     "texto": "Promover la empatía y el crecimiento personal mediante el desarrollo de producciones gráfico-plásticas colectivas, interactuando coordinada y colaborativamente y respetando las consideraciones definidas."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Evaluar productos gráfico-plásticos con terminología específica",
+     "texto": "Evaluar diferentes productos gráfico-plásticos, argumentando, con la terminología específica, el grado de adecuación a la intención prevista de los lenguajes, técnicas, materiales y procedimientos utilizados, valorando el rigor y la calidad de la ejecución, así como aspectos relacionados con la sostenibilidad y la propiedad intelectual."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Oportunidades de desarrollo personal y profesional derivadas de las técnicas gráfico-plásticas",
+     "texto": "Identificar y valorar las oportunidades de desarrollo personal y profesional que se derivan del conocimiento de las técnicas de expresión gráfico-plástica."
+    },
+    {
+     "codigo": "5.3",
+     "resumen": "Defender con criterio y respeto una composición gráfico-plástica propia o ajena",
+     "texto": "Defender con criterio y respeto una composición gráfico-plástica tanto propia como ajena, evaluando la adecuación y la calidad de la ejecución de la obra."
+    }
+   ]
+  }
+ ]
+}

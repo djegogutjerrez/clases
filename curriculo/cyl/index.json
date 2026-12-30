@@ -871,6 +871,216 @@
   },
   {
    "etapa": "Bachillerato",
+   "curso": 0,
+   "materia": "Cultura Científica",
+   "archivo": "bachillerato/cultura-cientifica.json",
+   "criterios": 13
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 0,
+   "materia": "Diseño",
+   "archivo": "bachillerato/diseno.json",
+   "criterios": 15
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 0,
+   "materia": "Economía",
+   "archivo": "bachillerato/economia.json",
+   "criterios": 14
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 0,
+   "materia": "Educación Física",
+   "archivo": "bachillerato/educacion-fisica.json",
+   "criterios": 20
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 0,
+   "materia": "Empresa y Diseño de Modelos de Negocio",
+   "archivo": "bachillerato/empresa-y-diseno-de-modelos-de-negocio.json",
+   "criterios": 16
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 0,
+   "materia": "Física",
+   "archivo": "bachillerato/fisica.json",
+   "criterios": 15
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 0,
+   "materia": "Física y Química",
+   "archivo": "bachillerato/fisica-y-quimica.json",
+   "criterios": 17
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 0,
+   "materia": "Fundamentos Artísticos",
+   "archivo": "bachillerato/fundamentos-artisticos.json",
+   "criterios": 21
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 0,
+   "materia": "Fundamentos de Administración y Gestión",
+   "archivo": "bachillerato/fundamentos-de-administracion-y-gestion.json",
+   "criterios": 24
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 0,
+   "materia": "Geografía",
+   "archivo": "bachillerato/geografia.json",
+   "criterios": 13
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 0,
+   "materia": "Historia de España",
+   "archivo": "bachillerato/historia-de-espana.json",
+   "criterios": 17
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 0,
+   "materia": "Historia de la Música y de la Danza",
+   "archivo": "bachillerato/historia-de-la-musica-y-de-la-danza.json",
+   "criterios": 20
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 0,
+   "materia": "Historia del Arte",
+   "archivo": "bachillerato/historia-del-arte.json",
+   "criterios": 12
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 0,
+   "materia": "Historia del Mundo Contemporáneo",
+   "archivo": "bachillerato/historia-del-mundo-contemporaneo.json",
+   "criterios": 18
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 0,
+   "materia": "Lenguaje y Práctica Musical",
+   "archivo": "bachillerato/lenguaje-y-practica-musical.json",
+   "criterios": 21
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 0,
+   "materia": "Literatura Dramática",
+   "archivo": "bachillerato/literatura-dramatica.json",
+   "criterios": 10
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 0,
+   "materia": "Literatura Universal",
+   "archivo": "bachillerato/literatura-universal.json",
+   "criterios": 12
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 0,
+   "materia": "Matemáticas Generales",
+   "archivo": "bachillerato/matematicas-generales.json",
+   "criterios": 18
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 0,
+   "materia": "Movimientos Culturales y Artísticos",
+   "archivo": "bachillerato/movimientos-culturales-y-artisticos.json",
+   "criterios": 15
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 0,
+   "materia": "Proyectos Artísticos",
+   "archivo": "bachillerato/proyectos-artisticos.json",
+   "criterios": 16
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 0,
+   "materia": "Química",
+   "archivo": "bachillerato/quimica.json",
+   "criterios": 19
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 0,
+   "materia": "Volumen",
+   "archivo": "bachillerato/volumen.json",
+   "criterios": 14
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 1,
+   "materia": "Análisis Musical I",
+   "archivo": "bachillerato/analisis-musical-1.json",
+   "criterios": 16
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 1,
+   "materia": "Dibujo Artístico I",
+   "archivo": "bachillerato/dibujo-artistico-1.json",
+   "criterios": 26
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 1,
+   "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño I",
+   "archivo": "bachillerato/dibujo-tecnico-aplicado-a-las-artes-plasticas-y-al-diseno-1.json",
+   "criterios": 20
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 1,
+   "materia": "Dibujo Técnico I",
+   "archivo": "bachillerato/dibujo-tecnico-1.json",
+   "criterios": 17
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 1,
+   "materia": "Economía, Emprendimiento y Actividad Empresarial",
+   "archivo": "bachillerato/economia-emprendimiento-y-actividad-empresarial-1.json",
+   "criterios": 11
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 1,
+   "materia": "Filosofía",
+   "archivo": "bachillerato/filosofia-1.json",
+   "criterios": 17
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 1,
+   "materia": "Griego I",
+   "archivo": "bachillerato/griego-1.json",
+   "criterios": 20
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 1,
+   "materia": "Latín I",
+   "archivo": "bachillerato/latin-1.json",
+   "criterios": 24
+  },
+  {
+   "etapa": "Bachillerato",
    "curso": 1,
    "materia": "Lengua Castellana y Literatura I",
    "archivo": "bachillerato/lengua-castellana-literatura-1.json",
@@ -878,10 +1088,164 @@
   },
   {
    "etapa": "Bachillerato",
+   "curso": 1,
+   "materia": "Lengua Extranjera I",
+   "archivo": "bachillerato/lengua-extranjera-1.json",
+   "criterios": 18
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 1,
+   "materia": "Matemáticas Aplicadas a las Ciencias Sociales I",
+   "archivo": "bachillerato/matematicas-aplicadas-a-las-ciencias-sociales-1.json",
+   "criterios": 18
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 1,
+   "materia": "Matemáticas I",
+   "archivo": "bachillerato/matematicas-1.json",
+   "criterios": 18
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 1,
+   "materia": "Segunda Lengua Extranjera I",
+   "archivo": "bachillerato/segunda-lengua-extranjera-1.json",
+   "criterios": 18
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 1,
+   "materia": "Tecnología e Ingeniería I",
+   "archivo": "bachillerato/tecnologia-e-ingenieria-1.json",
+   "criterios": 20
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 1,
+   "materia": "Tecnologías de la Información y la Comunicación I",
+   "archivo": "bachillerato/tecnologias-de-la-informacion-y-la-comunicacion-1.json",
+   "criterios": 8
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 2,
+   "materia": "Análisis Musical II",
+   "archivo": "bachillerato/analisis-musical-2.json",
+   "criterios": 21
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 2,
+   "materia": "Dibujo Artístico II",
+   "archivo": "bachillerato/dibujo-artistico-2.json",
+   "criterios": 25
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 2,
+   "materia": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II",
+   "archivo": "bachillerato/dibujo-tecnico-aplicado-a-las-artes-plasticas-y-al-diseno-2.json",
+   "criterios": 12
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 2,
+   "materia": "Dibujo Técnico II",
+   "archivo": "bachillerato/dibujo-tecnico-2.json",
+   "criterios": 17
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 2,
+   "materia": "Geología y Ciencias Ambientales",
+   "archivo": "bachillerato/geologia-y-ciencias-ambientales-2.json",
+   "criterios": 17
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 2,
+   "materia": "Griego II",
+   "archivo": "bachillerato/griego-2.json",
+   "criterios": 20
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 2,
+   "materia": "Historia de la Filosofía",
+   "archivo": "bachillerato/historia-de-la-filosofia-2.json",
+   "criterios": 13
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 2,
+   "materia": "Latín II",
+   "archivo": "bachillerato/latin-2.json",
+   "criterios": 23
+  },
+  {
+   "etapa": "Bachillerato",
    "curso": 2,
    "materia": "Lengua Castellana y Literatura II",
    "archivo": "bachillerato/lengua-castellana-literatura-2.json",
    "criterios": 24
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 2,
+   "materia": "Lengua Extranjera II",
+   "archivo": "bachillerato/lengua-extranjera-2.json",
+   "criterios": 20
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 2,
+   "materia": "Matemáticas Aplicadas a las Ciencias Sociales II",
+   "archivo": "bachillerato/matematicas-aplicadas-a-las-ciencias-sociales-2.json",
+   "criterios": 17
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 2,
+   "materia": "Matemáticas II",
+   "archivo": "bachillerato/matematicas-2.json",
+   "criterios": 18
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 2,
+   "materia": "Psicología",
+   "archivo": "bachillerato/psicologia-2.json",
+   "criterios": 22
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 2,
+   "materia": "Segunda Lengua Extranjera II",
+   "archivo": "bachillerato/segunda-lengua-extranjera-2.json",
+   "criterios": 20
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 2,
+   "materia": "Técnicas de Expresión Gráfico-Plástica",
+   "archivo": "bachillerato/tecnicas-de-expresion-grafico-plastica-2.json",
+   "criterios": 19
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 2,
+   "materia": "Tecnología e Ingeniería II",
+   "archivo": "bachillerato/tecnologia-e-ingenieria-2.json",
+   "criterios": 16
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 2,
+   "materia": "Tecnologías de la Información y la Comunicación II",
+   "archivo": "bachillerato/tecnologias-de-la-informacion-y-la-comunicacion-2.json",
+   "criterios": 9
   }
  ]
 }
