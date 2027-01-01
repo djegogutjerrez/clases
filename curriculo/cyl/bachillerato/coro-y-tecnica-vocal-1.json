@@ -1,0 +1,104 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 1,
+ "materia": "Coro y Técnica Vocal I",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "49692-49693"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Analizar piezas vocales explicando razonadamente las cualidades que las hacen afines a un estilo",
+     "texto": "Analizar piezas vocales explicando de manera razonada las cualidades que las hacen afines a un estilo, a un género o a una cultura, así como otras características de la interpretación y de la puesta en escena."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Valorar la influencia e importancia de la música vocal a lo largo de la historia y en la actualidad",
+     "texto": "Valorar la influencia e importancia de la música vocal a lo largo de la historia y en la actualidad, analizando críticamente su relación con la cultura y la sociedad."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Atender activamente a manifestaciones musicales con intervenciones vocales, diferenciando géneros y estilos",
+     "texto": "Atender activamente a manifestaciones musicales con intervenciones vocales, diferenciando géneros y estilos, mostrando interés por ampliar sus gustos y enriquecer la interpretación."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Ejercicios e improvisaciones de escucha activa y desarrollo vocal adecuados al nivel",
+     "texto": "Realizar ejercicios e improvisaciones, adecuadas a su nivel, para el desarrollo de la escucha activa y de la capacidad vocal, aplicando técnicas vocales y corporales sanas, y reforzando la autoestima y la autoconfianza."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Experimentar las posibilidades interpretativas de la voz y del cuerpo y los hábitos saludables",
+     "texto": "Experimentar las posibilidades interpretativas de la voz y del cuerpo, valorando la importancia de los hábitos corporales y de la técnica vocal."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Valorar la práctica vocal y corporal como forma de expresión musical y disfrute",
+     "texto": "Valorar la práctica vocal y corporal como forma de expresión musical y disfrute, y como instrumento de comunicación, utilizando fuentes musicales de notación convencional y no convencional como apoyo a la interpretación."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Participar como intérprete de coro con eficacia, escucha activa y expresión vocal y corporal",
+     "texto": "Participar como intérprete de coro, demostrando eficacia, escucha activa y una expresión vocal y corporal adecuada al servicio del conjunto y a las directrices de la dirección."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Interpretar piezas vocales de forma colaborativa con una calidad de sonido adecuada",
+     "texto": "Interpretar diferentes piezas vocales de forma colaborativa produciendo una calidad de sonido adecuada con precisión técnica y expresividad artística."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Desarrollar la capacidad de escucha polifónica, valorando la propia voz y la de los demás",
+     "texto": "Demostrar el grado de desarrollo de la capacidad de escucha polifónica, valorando la propia voz y la del conjunto."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Actitud escénica adecuada y respeto por el público en la actuación",
+     "texto": "Mostrar, en la actuación, una actitud escénica adecuada y respeto por el público."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Participar activamente en el montaje de proyectos escénicos con responsabilidad y conciencia de grupo",
+     "texto": "Participar activamente en el montaje de proyectos escénicos con responsabilidad y conciencia de grupo."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Integrar los conocimientos previos sobre la voz y el canto en propuestas propias",
+     "texto": "Integrar de forma abierta los diferentes conocimientos adquiridos previamente sobre la voz y el canto para crear proyectos innovadores que utilicen diversos soportes audiovisuales."
+    },
+    {
+     "codigo": "4.4",
+     "resumen": "Relacionar las oportunidades artísticas actuales con iniciativas musicales inclusivas",
+     "texto": "Relacionar inclusivamente las oportunidades artísticas actuales mediante el conocimiento de iniciativas musicales y su impacto social y económico."
+    },
+    {
+     "codigo": "4.5",
+     "resumen": "Apreciar los beneficios del canto coral para la educación general",
+     "texto": "Apreciar los beneficios que tiene la interpretación del canto coral para la educación general, considerándolo un acto social en todas las culturas."
+    }
+   ]
+  }
+ ]
+}

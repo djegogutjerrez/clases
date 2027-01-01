@@ -1,0 +1,119 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 2,
+ "materia": "Biología",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "49655-49656"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Analizar críticamente conceptos y procesos biológicos seleccionando y contrastando información",
+     "texto": "Analizar críticamente conceptos y procesos biológicos, seleccionando, contrastando e interpretando información presentada en diferentes lenguas y formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas u otros), utilizando métodos inductivos y deductivos que permitan integrar con creatividad diversos medios y soportes."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Comunicar informaciones u opiniones razonadas sobre los contenidos de la materia",
+     "texto": "Comunicar informaciones u opiniones razonadas relacionadas con los contenidos de la materia, transmitiéndolas de forma clara y rigurosa, utilizando la terminología, con fluidez lingüística (teniendo en cuenta que la mayoría de la información científica se transmite en lengua inglesa), y los formatos adecuados (modelos, gráficos, tablas, vídeos, informes, diagramas, fórmulas, esquemas, símbolos o contenidos y herramientas digitales, entre otros) y respondiendo de manera fundamentada y precisa a las cuestiones que puedan surgir durante el proceso, manteniendo una actitud cooperativa y respetuosa."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Argumentar sobre los contenidos de la materia generando nuevo conocimiento",
+     "texto": "Argumentar sobre aspectos relacionados con los contenidos de la materia, generando nuevo conocimiento, considerando los puntos fuertes y débiles de diferentes posturas de forma razonada con una actitud abierta, flexible, receptiva y respetuosa ante la opinión de los demás y fomentando la cohesión social al conocer la diversidad cultural de la sociedad."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Plantear y resolver cuestiones y crear contenidos innovadores y sostenibles",
+     "texto": "Plantear y resolver cuestiones y crear contenidos innovadores y sostenibles relacionados con los contenidos de la materia, localizando y citando fuentes de forma adecuada; seleccionando, organizando y analizando críticamente la información mediante el desarrollo de estrategias que mejoren eficazmente su comunicación ampliando su repertorio lingüístico individual."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Contrastar y justificar la veracidad de la información, con énfasis en la que circula en redes",
+     "texto": "Contrastar y justificar la veracidad de información relacionada con la materia, con especial énfasis en los textos académicos, utilizando fuentes fiables y aplicando medidas de protección frente al uso de tecnologías digitales, aportando datos y adoptando autonomía en el proceso de aprendizaje junto con una actitud crítica y escéptica hacia informaciones sin una base científica como pseudociencias, teorías conspiratorias, creencias infundadas, bulos, etc. consolidando un juicio propio sobre los aspectos éticos y de actualidad en el campo de la Biología."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Identificar publicaciones científicas y seleccionar bases de datos fiables",
+     "texto": "Identificar las publicaciones científicas, seleccionando las bases de datos fiables, veraces y que recogen los artículos correctamente revisados, evaluando los riesgos de usar las tecnologías para dichas búsquedas, haciendo un uso legal, seguro, saludable y sostenible de ellas."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Evaluar la fiabilidad de las conclusiones de un trabajo de investigación o divulgación científica",
+     "texto": "Evaluar la fiabilidad de las conclusiones de un trabajo de investigación o divulgación científica relacionado con los contenidos de la materia de acuerdo con la interpretación de los resultados obtenidos, teniendo la capacidad de reformular el procedimiento del trabajo de investigación, si fuera necesario."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Identificar publicaciones científicas fiables y seleccionar bases de datos veraces",
+     "texto": "Identificar las publicaciones científicas dignas de confianza, seleccionando las bases de datos fiables, veraces y que recogen los artículos correctamente revisados, evaluando los riesgos de usar las tecnologías para dichas búsquedas."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Argumentar con ejemplos concretos la contribución de la ciencia a la sociedad",
+     "texto": "Argumentar, utilizando ejemplos concretos, sobre la contribución de la ciencia a la sociedad y la labor de las personas dedicadas a ella, destacando el papel de la mujer y entendiendo la investigación como una labor colectiva e interdisciplinar y con sus limitaciones, en constante evolución influida por el contexto político y los recursos económicos."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Explicar fenómenos biológicos planteando y resolviendo problemas",
+     "texto": "Explicar fenómenos biológicos, a través del planteamiento y resolución de problemas, buscando y utilizando criterios de validez, calidad, actualidad y fiabilidad junto con las estrategias y recursos adecuados, transmitiendo los elementos más relevantes de forma clara y precisa, en diferentes formatos (gráficos, tablas, diagramas, esquemas, etc.) aprovechando las posibilidades que ofrecen las tecnologías de la información y la comunicación."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Analizar críticamente la solución a un problema y reformular los procedimientos",
+     "texto": "Analizar críticamente la solución a un problema utilizando los contenidos de la materia Biología y reformular los procedimientos utilizados o conclusiones, si dicha solución no fuese viable o ante nuevos datos aportados o encontrados con posterioridad, desarrollando, de esta manera, una personalidad autónoma y gestionando constructivamente los cambios."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Importancia de hábitos saludables y de un modelo de desarrollo sostenible",
+     "texto": "Argumentar sobre la importancia de adoptar hábitos saludables y un modelo de desarrollo sostenible, basándose en los principios de la biología molecular y relacionándolos con los procesos macroscópicos."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Fundamentos de la biología molecular y funcionamiento de los sistemas vivos",
+     "texto": "Analizar y explicar los fundamentos de la biología molecular en relación con el funcionamiento de los sistemas biológicos apreciando la repercusión sobre la salud."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Características y procesos vitales de los seres vivos a partir de sus biomoléculas",
+     "texto": "Explicar las características y procesos vitales de los seres vivos mediante el análisis de sus biomoléculas, de las interacciones bioquímicas entre ellas y de sus reacciones metabólicas."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Aplicar metodologías analíticas en el laboratorio con precisión",
+     "texto": "Aplicar metodologías analíticas en el laboratorio utilizando los materiales adecuados con precisión."
+    }
+   ]
+  }
+ ]
+}

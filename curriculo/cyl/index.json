@@ -872,6 +872,13 @@
   {
    "etapa": "Bachillerato",
    "curso": 0,
+   "materia": "Cultura Audiovisual",
+   "archivo": "bachillerato/cultura-audiovisual.json",
+   "criterios": 20
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 0,
    "materia": "Cultura Científica",
    "archivo": "bachillerato/cultura-cientifica.json",
    "criterios": 13
@@ -1033,6 +1040,34 @@
   {
    "etapa": "Bachillerato",
    "curso": 1,
+   "materia": "Anatomía Aplicada",
+   "archivo": "bachillerato/anatomia-aplicada-1.json",
+   "criterios": 32
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 1,
+   "materia": "Artes Escénicas I",
+   "archivo": "bachillerato/artes-escenicas-1.json",
+   "criterios": 10
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 1,
+   "materia": "Biología, Geología y Ciencias Ambientales",
+   "archivo": "bachillerato/biologia-geologia-y-ciencias-ambientales-1.json",
+   "criterios": 19
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 1,
+   "materia": "Coro y Técnica Vocal I",
+   "archivo": "bachillerato/coro-y-tecnica-vocal-1.json",
+   "criterios": 14
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 1,
    "materia": "Dibujo Artístico I",
    "archivo": "bachillerato/dibujo-artistico-1.json",
    "criterios": 26
@@ -1134,6 +1169,34 @@
    "materia": "Análisis Musical II",
    "archivo": "bachillerato/analisis-musical-2.json",
    "criterios": 21
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 2,
+   "materia": "Artes Escénicas II",
+   "archivo": "bachillerato/artes-escenicas-2.json",
+   "criterios": 11
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 2,
+   "materia": "Biología",
+   "archivo": "bachillerato/biologia-2.json",
+   "criterios": 15
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 2,
+   "materia": "Ciencias Generales",
+   "archivo": "bachillerato/ciencias-generales-2.json",
+   "criterios": 15
+  },
+  {
+   "etapa": "Bachillerato",
+   "curso": 2,
+   "materia": "Coro y Técnica Vocal II",
+   "archivo": "bachillerato/coro-y-tecnica-vocal-2.json",
+   "criterios": 12
   },
   {
    "etapa": "Bachillerato",

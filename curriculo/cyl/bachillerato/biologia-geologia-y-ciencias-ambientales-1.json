@@ -1,0 +1,139 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 1,
+ "materia": "Biología, Geología y Ciencias Ambientales",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "49667-49669"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Analizar críticamente conceptos y procesos de Biología, Geología y Ciencias Ambientales",
+     "texto": "Analizar críticamente conceptos y procesos relacionados con los contenidos de Biología, Geología y Ciencias Ambientales interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, etc.), utilizando el pensamiento científico y seleccionando y contrastando de forma autónoma dicha información."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Comunicar informaciones u opiniones razonadas sobre los contenidos de la materia",
+     "texto": "Comunicar informaciones u opiniones razonadas relacionadas con los contenidos de la materia Biología, Geología y Ciencias Ambientales, transmitiéndolas de forma clara y rigurosa, utilizando la terminología y el formato adecuados: modelos, gráficos, tablas, vídeos, informes, diagramas, fórmulas, esquemas, símbolos o contenidos y herramientas digitales, y respondiendo de manera fundamentada a las cuestiones que puedan surgir durante el proceso."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Argumentar sobre los contenidos de la materia con razonamiento científico",
+     "texto": "Argumentar sobre aspectos relacionados con los contenidos de la materia Biología, Geología y Ciencias Ambientales defendiendo una postura de forma razonada y no dogmática, con una actitud abierta, flexible, receptiva y respetuosa ante la opinión de los demás."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Plantear y resolver cuestiones relacionadas con los contenidos de la materia",
+     "texto": "Plantear y resolver cuestiones relacionadas con los contenidos de la materia Biología, Geología y Ciencias Ambientales localizando y citando fuentes adecuadas y seleccionando, organizando y analizando críticamente la información, desarrollando estrategias que permitan ampliar el repertorio lingüístico individual."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Contrastar y justificar la veracidad de la información de la materia",
+     "texto": "Contrastar y justificar la veracidad de la información relacionada con los contenidos de la materia Biología, Geología y Ciencias Ambientales, con especial énfasis en los textos académicos, utilizando fuentes fiables y aplicando medidas de protección frente al uso de tecnologías digitales, y adoptando autonomía en el proceso de aprendizaje con una actitud crítica y escéptica hacia informaciones sin una base científica, como pseudociencias, teorías conspiratorias, creencias infundadas, bulos, etc., contribuyendo a la consolidación de su madurez personal y social."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Argumentar sobre la contribución de la ciencia a la sociedad y la labor de las personas científicas",
+     "texto": "Argumentar sobre la contribución de la ciencia a la sociedad y la labor de las personas dedicadas a ella destacando el papel de la mujer y entendiendo la investigación como una labor colectiva e interdisciplinar en constante evolución influida por el contexto político y los recursos económicos."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Plantear preguntas e hipótesis contrastables con la metodología científica",
+     "texto": "Plantear preguntas y formular hipótesis que puedan ser respondidas o contrastadas utilizando la metodología científica para explicar fenómenos biológicos, geológicos y ambientales y realizar predicciones sobre estos."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Diseñar la experimentación, la toma de datos y el análisis de fenómenos biológicos, geológicos y ambientales",
+     "texto": "Diseñar la experimentación, la toma de datos y el análisis de fenómenos biológicos, geológicos y ambientales, y seleccionar los instrumentos necesarios de modo que permitan responder a preguntas concretas y contrastar una hipótesis planteada minimizando los sesgos en la medida de lo posible."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Realizar experimentos y tomar datos cuantitativos y cualitativos",
+     "texto": "Realizar experimentos y tomar datos cuantitativos y cualitativos sobre fenómenos biológicos, geológicos y ambientales, identificando las variables implicadas, seleccionando y utilizando los controles, instrumentos, herramientas o técnicas adecuadas con corrección y precisión, asegurando la normativa básica de seguridad en el laboratorio."
+    },
+    {
+     "codigo": "3.4",
+     "resumen": "Interpretar y analizar resultados de la investigación con herramientas matemáticas y tecnológicas",
+     "texto": "Interpretar y analizar resultados obtenidos en el proyecto de investigación utilizando, cuando sea necesario, herramientas matemáticas y tecnológicas y reconociendo su alcance y limitaciones y obteniendo conclusiones razonadas y fundamentadas o valorando la imposibilidad de hacerlo."
+    },
+    {
+     "codigo": "3.5",
+     "resumen": "Establecer colaboraciones dentro y fuera del centro en las fases del proyecto científico",
+     "texto": "Establecer colaboraciones dentro y fuera del centro educativo en las distintas fases del proyecto científico, trabajando así con mayor eficiencia, utilizando las herramientas tecnológicas adecuadas, aplicando medidas de protección frente al uso de tecnologías digitales y valorando la importancia de la cooperación en la investigación, desarrollando una actitud empática frente a las experiencias aportadas por sus compañeros, respetando la diversidad y favoreciendo la inclusión."
+    },
+    {
+     "codigo": "3.6",
+     "resumen": "Presentar de forma oral, escrita y multimodal las fases de un proyecto científico",
+     "texto": "Presentar de forma oral, escrita y multimodal, con fluidez y rigurosidad, la introducción, metodología, resultados y conclusiones del proyecto científico utilizando el formato adecuado (tablas, gráficos, informes, etc.) y destacando el uso de herramientas digitales."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Resolver problemas o explicar fenómenos con creatividad y eficacia",
+     "texto": "Resolver problemas, responder con creatividad y eficacia o dar explicación de forma oral, escrita y multimodal, con fluidez y rigurosidad a procesos biológicos, geológicos o ambientales buscando y utilizando recursos variados como conocimientos, datos e información, con especial énfasis en los textos académicos, razonamiento lógico, pensamiento computacional o recursos digitales."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Analizar críticamente la solución a un problema y modificar el procedimiento",
+     "texto": "Analizar críticamente la solución a un problema sobre fenómenos biológicos, geológicos o ambientales y modificar los procedimientos utilizados o conclusiones obtenidas si dicha solución no fuese viable o ante nuevos datos aportados o encontrados con posterioridad, considerando tanto la experiencia de éxito como de fracaso una oportunidad para aprender."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Causas y consecuencias ecológicas, sociales y económicas de los problemas medioambientales",
+     "texto": "Analizar las causas y consecuencias ecológicas, sociales y económicas de los principales problemas medioambientales desde una perspectiva global concibiéndolos como grandes retos de la humanidad basándose en datos científicos y en los contenidos de la materia Biología, Geología y Ciencias Ambientales."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Problemas ambientales locales: hábitos e iniciativas de mejora",
+     "texto": "Conocer problemas ambientales de ámbito local que afectan al entorno y poner en práctica hábitos, iniciativas, proyectos y soluciones tecnológicas sostenibles y saludables, y argumentar sobre sus efectos positivos y la urgencia de adoptarlos basándose en los contenidos de la materia Biología, Geología y Ciencias Ambientales."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Relacionar grandes eventos geológicos y evolutivos con determinados fósiles",
+     "texto": "Relacionar adecuadamente los grandes eventos geológicos y evolutivos de la historia terrestre con determinados elementos del registro geológico y con los sucesos que ocurren en la actualidad."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Resolver problemas de datación aplicando métodos de datación",
+     "texto": "Resolver problemas de datación aplicando diversas estrategias como métodos de datación, utilizando el pensamiento científico y analizando elementos del registro geológico y fósil."
+    },
+    {
+     "codigo": "6.3",
+     "resumen": "Interpretar la historia geológica y la evolución biológica con cortes geológicos y fósiles",
+     "texto": "Interpretar la historia geológica y evolución biológica a través de la interpretación y elaboración de cortes geológicos."
+    }
+   ]
+  }
+ ]
+}

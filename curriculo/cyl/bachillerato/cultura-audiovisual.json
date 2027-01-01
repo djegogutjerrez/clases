@@ -1,0 +1,135 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 0,
+ "materia": "Cultura Audiovisual",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "49705-49707"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Evolución del lenguaje fotográfico y audiovisual y sus principales cambios",
+     "texto": "Explicar los aspectos esenciales de la evolución del lenguaje fotográfico y audiovisual, valorando los cambios que se han producido a lo largo de la historia del medio."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Cualidades plásticas, formales y semánticas de producciones fotográficas y audiovisuales",
+     "texto": "Analizar las cualidades plásticas, formales y semánticas de producciones fotográficas y audiovisuales de distintos estilos, formatos, géneros y culturas, determinando las reglas y códigos por las que se rigen y valorando la flexibilidad de esas normas."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Valorar el patrimonio fotográfico y audiovisual como legado universal",
+     "texto": "Valorar la importancia del patrimonio fotográfico y audiovisual como legado universal para el ser humano, estableciendo criterios personales acerca de su promoción y conservación y argumentándolos de forma activa, comprometida y respetuosa."
+    },
+    {
+     "codigo": "1.4",
+     "resumen": "Estudio de producciones con perspectiva de género e intercultural",
+     "texto": "Analizar el estudio de producciones incorporando la perspectiva de género y la perspectiva intercultural, apreciando la pluralidad que aportan a las representaciones de imágenes fotográficas fijas y de producciones audiovisuales."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Diseñar producciones audiovisuales creativas que expresen ideas, opiniones y sentimientos propios",
+     "texto": "Diseñar producciones audiovisuales creativas que representen las ideas, opiniones y sentimientos propios a partir de un tema o motivo previos, incorporando las experiencias personales y el acercamiento a otros medios de expresión."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Rigor ético y formal en el uso de las herramientas de creación fotográfica y audiovisual",
+     "texto": "Evaluar el rigor ético y formal con el que se usan las herramientas de creación fotográfica y audiovisual, analizando diversas producciones, distinguiendo críticamente los modos de presentar las informaciones y los mensajes, identificando su posible manipulación y reflexionando sobre la necesidad de respeto de la propiedad intelectual y los derechos de autor."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Realizar producciones audiovisuales creativas que expresen ideas y sentimientos",
+     "texto": "Realizar producciones audiovisuales creativas que representen las ideas, opiniones y sentimientos propios a partir de un tema o motivo previos, utilizando la propia presencia en la imagen y la banda de sonido y empleando el lenguaje y los medios de producción con rigor ético y formal."
+    },
+    {
+     "codigo": "2.4",
+     "resumen": "El lenguaje audiovisual como medio para manifestar la singularidad y afianzar el conocimiento de uno mismo",
+     "texto": "Considerar el lenguaje audiovisual como un medio para manifestar su singularidad, afianzar el conocimiento de sí mismo y generar autoconfianza, a través de la experimentación, la innovación y la precisión en el proceso de la producción audiovisual, generando contenidos propios y modos de transmitir opiniones."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Confeccionar equipos de trabajo para producciones audiovisuales colectivas",
+     "texto": "Confeccionar adecuadamente los equipos de trabajo para producciones audiovisuales colectivas, identificando las diferentes habilidades requeridas y repartiendo las tareas con criterio."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Planificar producciones audiovisuales: medios y habilidades necesarios",
+     "texto": "Planificar producciones audiovisuales determinando los medios y habilidades necesarios, teniendo en cuenta todos sus aspectos (guion, planificación, interpretación, grabación, edición…, etc.), justificando razonadamente su elección y considerando los posibles imprevistos y la manera de resolverlos."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Flexibilidad y habilidad para resolver imprevistos en las producciones",
+     "texto": "Demostrar flexibilidad y habilidad para resolver los imprevistos propios de las producciones audiovisuales, teniéndolos en cuenta en su planificación y considerando de manera abierta las diferentes posibilidades para resolver un problema sobrevenido."
+    },
+    {
+     "codigo": "3.4",
+     "resumen": "Realizar producciones audiovisuales con creatividad y uso correcto de las técnicas y herramientas",
+     "texto": "Realizar producciones audiovisuales de manera creativa, utilizando correctamente las técnicas, herramientas y convenciones del lenguaje necesarias, valorando el trabajo colaborativo e intentando conseguir un resultado final ajustado al proyecto preparado previamente."
+    },
+    {
+     "codigo": "3.5",
+     "resumen": "Equilibrar el equipo de trabajo según las habilidades de cada miembro",
+     "texto": "Confeccionar un equipo de trabajo equilibrado, considerando las habilidades de cada uno de sus miembros, creando una producción abierta y colaborativa, diseñando las fases del proceso y seleccionando las técnicas adecuadas."
+    },
+    {
+     "codigo": "3.6",
+     "resumen": "Desarrollar una producción audiovisual sostenible",
+     "texto": "Desarrollar una producción audiovisual sostenible, considerando todos los factores para que su impacto sea el menor posible."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Justificar el lenguaje, el formato y los medios técnicos de las producciones",
+     "texto": "Justificar la elección del lenguaje, el formato y los medios técnicos en producciones audiovisuales, considerando previamente el tipo de público al que se quieren dirigir."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Tecnología implícita en la producción de contenidos audiovisuales: códigos y lenguajes",
+     "texto": "Explorar la tecnología implícita en la producción de contenidos audiovisuales, Identificando los códigos propios y ajenos de los lenguajes desarrollados por cada medio."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Observación, reflexión y autocrítica a partir de producciones sencillas",
+     "texto": "Establecer ejercicios de observación, reflexión y autocrítica, realizando producciones sencillas, a partir del conocimiento de los lenguajes y técnicas de los distintos medios y en función de las necesidades de la sociedad actual."
+    },
+    {
+     "codigo": "4.4",
+     "resumen": "Seleccionar las vías de difusión más adecuadas para cada producción",
+     "texto": "Seleccionar las vías de difusión más adecuadas para producciones audiovisuales, teniendo en cuenta su propósito, valorando de manera crítica e informada las posibilidades existentes, utilizando entornos seguros y respetando la propiedad intelectual y los derechos de autor."
+    },
+    {
+     "codigo": "4.5",
+     "resumen": "Analizar con respeto la recepción de las producciones presentadas",
+     "texto": "Analizar de manera abierta y respetuosa la recepción de las producciones audiovisuales presentadas, comprobando la adecuación del lenguaje, el formato y los medios técnicos de la obra, así como de las vías de difusión, y extrayendo de ello un aprendizaje para el crecimiento creativo."
+    },
+    {
+     "codigo": "4.6",
+     "resumen": "Exponer el resultado final con la terminología adecuada",
+     "texto": "Exponer el resultado final de una producción audiovisual, utilizando la terminología adecuada compartiendo el desarrollo de su elaboración, las dificultades encontradas, los progresos realizados y una valoración de los logros alcanzados."
+    }
+   ]
+  }
+ ],
+ "cursoNota": "El anexo no indica el curso: materia sin curso fijo en el anexo."
+}

@@ -1,0 +1,94 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 2,
+ "materia": "Artes Escénicas II",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "49643-49644"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Analizar manifestaciones escénicas de diferentes épocas y tradiciones describiendo sus características",
+     "texto": "Analizar manifestaciones escénicas de diferentes épocas y tradiciones, describiendo sus características, recurriendo al uso de un vocabulario adecuado y una terminología progresivamente técnica, estableciendo relaciones con su contexto y evidenciando una actitud de apertura, interés y respeto en la recepción activa de las mismas."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Valorar críticamente los hábitos, gustos y referentes escénicos de diferentes épocas y tradiciones",
+     "texto": "Valorar críticamente los hábitos, los gustos y los referentes escénicos de diferentes épocas y tradiciones, reflexionando de forma argumentada sobre su evolución y sobre su influencia en los del presente."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Explorar con iniciativa y creatividad sistemas, medios y códigos de expresión escénica",
+     "texto": "Participar, con iniciativa, confianza y creatividad, en la exploración de sistemas, medios y códigos de significación escénica, realizando actividades de carácter práctico e incorporando el aprendizaje a la creación propia."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Recrear la acción dramática, el diseño de personajes y las situaciones y escenas seleccionando recursos",
+     "texto": "Recrear la acción dramática, el diseño de personajes y la configuración de situaciones y escenas, seleccionando técnicas complejas del repertorio personal de recursos más adecuadas a la intención comunicativa."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Emplear diferentes técnicas de interpretación de forma creativa y autónoma",
+     "texto": "Emplear diferentes técnicas de interpretación de forma creativa y autónoma, aplicando estrategias de memorización y valorando los ensayos como espacios de escucha, diálogo y aprendizaje colectivo."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Recrear y representar la acción dramática con precisión, eficacia y expresividad",
+     "texto": "Recrear y representar la acción dramática, demostrando precisión, eficacia, expresividad y creatividad, siguiendo las indicaciones de la dirección, manteniendo la concentración y gestionando la ansiedad y el miedo escénico."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Participar con iniciativa y responsabilidad en el diseño, planificación y realización de proyectos escénicos",
+     "texto": "Participar, con iniciativa, responsabilidad y conciencia de grupo, en el diseño, la planificación y la realización de proyectos colectivos de creación y difusión escénica, organizando correctamente sus fases, distribuyendo de forma razonada las tareas, evaluando su viabilidad y sostenibilidad, y seleccionando y estructurando los elementos de significación, así como las directrices de interpretación, representación o escenificación."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Evaluar y presentar los resultados de proyectos de creación y difusión escénica",
+     "texto": "Evaluar y presentar los resultados de proyectos de creación y difusión escénica valiéndose de diferentes soportes analógicos y digitales, analizando la relación entre los objetivos planteados y el producto final obtenido, y explicando con perspectiva crítica las posibles diferencias entre ellos."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Identificar oportunidades de desarrollo personal, social, académico o profesional en el ámbito escénico",
+     "texto": "Identificar oportunidades de desarrollo personal, social, académico o profesional relacionadas con el ámbito artístico, comprendiendo el valor añadido de la creatividad artística y expresando la opinión personal de forma crítica y respetuosa."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Valorar la recepción del público ante un espectáculo",
+     "texto": "Valorar la recepción del público ante un espectáculo determinado, relacionando las características de la obra, el contexto de la puesta en escena y las reacciones de los espectadores."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Realizar y compartir reseñas y críticas escénicas con la terminología adecuada",
+     "texto": "Realizar y compartir, a través de diferentes medios y soportes, reseñas y críticas escénicas, empleando la terminología adecuada, consultando fuentes fiables, evitando la manipulación mediática, y reflexionando, con rigor y solidez, sobre las características, los presupuestos artísticos y la recepción de la obra."
+    }
+   ]
+  }
+ ]
+}

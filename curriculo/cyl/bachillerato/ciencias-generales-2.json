@@ -1,0 +1,119 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 2,
+ "materia": "Ciencias Generales",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "49680-49681"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Plantear y responder cuestiones sobre procesos del entorno siguiendo las pautas de las metodologías científicas",
+     "texto": "Plantear y responder cuestiones acerca de procesos observados en el entorno, siguiendo las pautas de las metodologías científicas."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Contrastar hipótesis con experimentos en laboratorios reales o virtuales respetando las normas de seguridad",
+     "texto": "Contrastar hipótesis, realizando experimentos en laboratorios o en entornos virtuales, siguiendo las normas de seguridad correspondientes."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Comunicar los resultados de un experimento o trabajo científico con los recursos adecuados",
+     "texto": "Comunicar los resultados de un experimento o trabajo científico, utilizando los recursos adecuados y de acuerdo con los principios éticos básicos."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Analizar y explicar fenómenos del entorno con expresiones, tablas, gráficas y modelos",
+     "texto": "Analizar y explicar fenómenos del entorno, representándolos mediante expresiones, tablas, gráficas, modelos, simulaciones, diagramas u otros formatos."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Explicar fenómenos del entorno con principios, leyes y teorías de las ciencias",
+     "texto": "Explicar fenómenos que ocurren en el entorno, utilizando principios, leyes y teorías de las ciencias de la naturaleza."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Reconocer y analizar los fenómenos fisicoquímicos más relevantes",
+     "texto": "Reconocer y analizar los fenómenos fisicoquímicos más relevantes, explicándolos a través de las principales leyes o teorías científicas."
+    },
+    {
+     "codigo": "2.4",
+     "resumen": "Explicar los elementos y procesos básicos de la biosfera y la geosfera",
+     "texto": "Explicar, utilizando los fundamentos científicos adecuados, los elementos y procesos básicos de la biosfera y la geosfera."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Adoptar y promover hábitos compatibles con un desarrollo sostenible",
+     "texto": "Adoptar y promover hábitos compatibles con un modelo de desarrollo sostenible y valorar su importancia utilizando fundamentos científicos."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Adoptar y promover hábitos saludables: dieta, higiene, vacunación y uso de antibióticos",
+     "texto": "Adoptar y promover hábitos saludables (dieta equilibrada, higiene, vacunación, uso adecuado de antibióticos, rechazo al consumo de drogas, legales e ilegales, ejercicio físico, higiene del sueño, posturas adecuadas…) y valorar su importancia, utilizando los fundamentos de la fisiología humana."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Resolver problemas de fenómenos físicos, químicos, biológicos y geológicos",
+     "texto": "Resolver problemas relacionados con fenómenos y procesos físicos, químicos, biológicos y geológicos, utilizando el pensamiento científico y el razonamiento lógico- matemático y buscando estrategias alternativas de resolución cuando sea necesario."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Analizar críticamente la solución de un problema científico",
+     "texto": "Analizar críticamente la solución de un problema relacionado con fenómenos y procesos físicos, químicos, biológicos y geológicos, modificando las conclusiones o las estrategias utilizadas si la solución no es viable, o ante nuevos datos aportados."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Reconocer la ciencia como un área de conocimiento global e interdependiente",
+     "texto": "Reconocer la ciencia como un área de conocimiento global, analizando la interrelación e interdependencia entre cada una de las disciplinas que la forman."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Relevancia de la ciencia en el progreso de la sociedad",
+     "texto": "Reconocer la relevancia de la ciencia en el progreso de la sociedad, valorando el importante papel que juegan las personas en el desempeño de la investigación científica."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Buscar, contrastar y seleccionar información sobre fenómenos y procesos científicos",
+     "texto": "Buscar, contrastar y seleccionar información sobre fenómenos y procesos físicos, químicos, biológicos o geológicos en diferentes formatos, utilizando los recursos necesarios, tecnológicos o de otro tipo."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Establecer colaboraciones con los recursos necesarios en las etapas del proyecto científico",
+     "texto": "Establecer colaboraciones, utilizando los recursos necesarios en las diferentes etapas del proyecto científico, en la realización de actividades o en la resolución de problemas."
+    }
+   ]
+  }
+ ]
+}

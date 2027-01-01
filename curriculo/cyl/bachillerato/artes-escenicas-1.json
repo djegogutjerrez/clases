@@ -1,0 +1,89 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 1,
+ "materia": "Artes Escénicas I",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "49639-49640"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Identificar las características principales de manifestaciones escénicas de distintas épocas y tradiciones",
+     "texto": "Identificar las principales características de manifestaciones escénicas de diferentes épocas y tradiciones, incluidas las propias de la comunidad de Castilla y León, estableciendo relaciones con su contexto, mediante el uso de un vocabulario adecuado, y evidenciando una actitud de apertura, interés y respeto en la recepción activa de las mismas."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Establecer conexiones entre manifestaciones escénicas de épocas y tradiciones variadas",
+     "texto": "Establecer conexiones descriptivas entre manifestaciones escénicas de pocas y tradiciones variadas, valorando su influencia sobre las artes escénicas actuales."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Explorar con iniciativa y creatividad sistemas, medios y códigos de expresión escénica",
+     "texto": "Participar, con iniciativa, confianza y creatividad, en la exploración de sistemas, medios y códigos de significación escénica, incorporando dicho aprendizaje a la realización de actividades de carácter práctico."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Recrear la acción dramática, el diseño de personajes y la configuración de situaciones y escenas",
+     "texto": "Recrear la acción dramática, el diseño de personajes y la configuración de situaciones y escenas, aplicando las técnicas más adecuadas de entre las que conforman el repertorio personal de recursos."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Emplear técnicas elementales de interpretación y estrategias de memorización",
+     "texto": "Emplear técnicas elementales de interpretación, aplicando estrategias de memorización y valorando los ensayos como espacios de escucha, diálogo y aprendizaje colaborando en su construcción."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Recrear y representar la acción dramática siguiendo las indicaciones de la dirección",
+     "texto": "Recrear y representar la acción dramática, demostrando eficacia, siguiendo las indicaciones de la dirección, manteniendo la concentración y gestionando de forma guiada la ansiedad y el miedo escénico."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Participar activamente en proyectos colectivos de creación y difusión escénica",
+     "texto": "Participar activamente en la realización de proyectos colectivos de creación y difusión escénica en diferentes espacios y soportes, asumiendo funciones diversas con iniciativa y responsabilidad, y valorando y respetando las aportaciones y experiencias del resto de integrantes del grupo, a través del uso del diálogo como principio democrático."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Evaluar y presentar los resultados de la participación en proyectos escénicos",
+     "texto": "Evaluar y presentar los resultados de la participación en proyectos de creación y difusión escénica, analizando la relación entre los objetivos planteados y el producto final obtenido, y explicando de forma argumentada las posibles diferencias entre ellos."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Identificar el tipo de público al que se dirige un espectáculo y analizar la experiencia",
+     "texto": "Identificar el tipo de público al que se dirige un espectáculo determinado, analizando la experiencia como espectador crítico, basando sus argumentos en el análisis de la obra y en las reacciones del público."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Comentar manifestaciones escénicas con la terminología específica",
+     "texto": "Comentar manifestaciones escénicas, a través de medios digitales o presencialmente, empleando la terminología adecuada, reelaborando previamente la información obtenida a partir de fuentes fiables, evitando la manipulación mediática, y reflexionando críticamente sobre sus características y presupuestos artísticos."
+    }
+   ]
+  }
+ ]
+}

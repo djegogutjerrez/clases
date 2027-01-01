@@ -1,0 +1,204 @@
+{
+ "comunidad": "Castilla y León",
+ "etapa": "Bachillerato",
+ "curso": 1,
+ "materia": "Anatomía Aplicada",
+ "fuente": {
+  "norma": "Decreto 40/2022, de 29 de septiembre",
+  "boletin": "BOCYL nº 190, 30/09/2022",
+  "anexo": "Anexo III (materias de Bachillerato)",
+  "paginas": "49626-49630"
+ },
+ "competencias": [
+  {
+   "n": 1,
+   "criterios": [
+    {
+     "codigo": "1.1",
+     "resumen": "Plantear y resolver cuestiones innovadoras y sostenibles relacionadas con los contenidos de la materia",
+     "texto": "Plantear y resolver cuestiones innovadoras y sostenibles relacionadas con los contenidos de la materia, localizando, contrastando y analizando críticamente la información mediante el desarrollo de estrategias que mejoren eficazmente su comunicación ampliando su repertorio lingüístico individual."
+    },
+    {
+     "codigo": "1.2",
+     "resumen": "Justificar la veracidad de la información de la materia, sobre todo en textos académicos y redes",
+     "texto": "Justificar la veracidad de información relacionada con la materia, con especial énfasis en los textos académicos, incluidos en diferentes idiomas/lenguas, utilizando fuentes tecnológicas digitales con medidas de protección, para así crear contenidos creativos y consolidar un juicio propio sobre los aspectos éticos y de actualidad en el campo de la Anatomía Aplicada."
+    },
+    {
+     "codigo": "1.3",
+     "resumen": "Identificar publicaciones científicas y seleccionar bases de datos fiables",
+     "texto": "Identificar las publicaciones científicas, seleccionando las bases de datos fiables, que recogen los artículos correctamente revisados haciendo un uso legal, seguro, saludable y sostenible de ellas, para evaluar las conclusiones teniendo la capacidad de reformular el procedimiento del trabajo de investigación, si fuera necesario."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "criterios": [
+    {
+     "codigo": "2.1",
+     "resumen": "Analizar críticamente conceptos y procesos de la Anatomía Aplicada",
+     "texto": "Analizar críticamente conceptos y procesos relacionados con la Anatomía Aplicada, interpretando información en diferentes formatos (modelos, tablas, gráficos, esquemas o diagramas), incluyendo aquellos en otras lenguas, aplicando métodos inductivos y deductivos, utilizando el pensamiento científico y seleccionando y contrastando de forma autónoma dicha información."
+    },
+    {
+     "codigo": "2.2",
+     "resumen": "Comunicar informaciones u opiniones razonadas sobre los contenidos de la materia",
+     "texto": "Comunicar informaciones u opiniones razonadas relacionadas con los contenidos de la materia, transmitiéndolas de forma clara y rigurosa, utilizando la terminología y el formato adecuados (modelos, gráficos, tablas, vídeos, informes, diagramas, presentaciones, tablas o pósteres) priorizando los contenidos digitales, aplicando la terminología científica, tanto en castellano como en otras lenguas y respondiendo de manera fundamentada a las cuestiones que puedan surgir durante el proceso, expresando sus opiniones y argumentos con creatividad y espíritu crítico, así como manteniendo una actitud cooperativa y respetuosa."
+    },
+    {
+     "codigo": "2.3",
+     "resumen": "Argumentar sobre aspectos de la materia defendiendo una postura con razonamiento científico",
+     "texto": "Argumentar sobre aspectos relacionados con los contenidos de la materia defendiendo una postura de forma razonada y con una actitud abierta, flexible, receptiva y respetuosa ante la opinión de los demás, conociendo la diversidad cultural de la sociedad y valorando cómo esta diversidad influye en la salud de las personas."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "criterios": [
+    {
+     "codigo": "3.1",
+     "resumen": "Plantear preguntas e hipótesis contrastables con la metodología científica",
+     "texto": "Plantear preguntas e hipótesis que puedan ser respondidas o contrastadas utilizando la metodología científica, proponiendo y realizando tanto experimentos, como toma de datos relacionados con fenómenos anatómicos y fisiológicos, que permitan realizar predicciones sobre estos, utilizando los instrumentos, herramientas o técnicas adecuadas con corrección y valorando los riesgos que supone su uso."
+    },
+    {
+     "codigo": "3.2",
+     "resumen": "Diseñar la experimentación, la toma de datos y el análisis de fenómenos relacionados con el cuerpo humano",
+     "texto": "Diseñar la experimentación, la toma de datos y el análisis de fenómenos relacionados con el cuerpo humano a medio y largo plazo, de modo que permitan responder a preguntas concretas y contrastar una hipótesis planteada a través de mecanismos de autoevaluación mediante los cuales el alumnado aprenda de sus errores, interpretando los resultados obtenidos en la experimentación y utilizando el método científico junto con herramientas matemáticas y tecnológicas."
+    },
+    {
+     "codigo": "3.3",
+     "resumen": "Normas de seguridad en cualquier trabajo científico",
+     "texto": "Conocer las normas de seguridad que se deben aplicar a la hora de realizar cualquier trabajo científico, valorando los riesgos que supone el trabajo en el laboratorio o el trabajo de campo, así como en el trato con las personas implicadas en el estudio, puesto que se trata de trabajar y experimentar fenómenos anatómicos y fisiológicos del ser humano."
+    },
+    {
+     "codigo": "3.4",
+     "resumen": "Reconocer la autonomía adquirida al experimentar fenómenos del cuerpo humano",
+     "texto": "Reconocer la autonomía adquirida, estudiando y experimentando fenómenos del cuerpo humano, al desarrollar el trabajo científico en el laboratorio, u otras situaciones de trabajo, cuando se estudian y experimentan fenómenos del cuerpo humano."
+    },
+    {
+     "codigo": "3.5",
+     "resumen": "Participar en un proyecto científico asumiendo una función concreta",
+     "texto": "Participar dentro de un proyecto científico asumiendo responsablemente una función concreta, aplicando estrategias cooperativas, utilizando espacios virtuales para buscar, almacenar y compartir material u organizar tareas, demostrando respeto hacia la diversidad, la igualdad de género, equidad y empatía, y favoreciendo la inclusión."
+    },
+    {
+     "codigo": "3.6",
+     "resumen": "Analizar el origen de los cambios que suceden en el cuerpo durante el desarrollo",
+     "texto": "Analizar el origen de los cambios que suceden en el cuerpo durante el desarrollo basándose en los contenidos de la fisiología y anatomía humanas."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "criterios": [
+    {
+     "codigo": "4.1",
+     "resumen": "Interpretar el funcionamiento del cuerpo humano como unidad estructural y funcional",
+     "texto": "Interpretar el funcionamiento del cuerpo humano, entendido como una unidad estructural y funcional, comprendiendo la integración anatómica y funcional de los elementos que conforman sus distintos niveles de organización."
+    },
+    {
+     "codigo": "4.2",
+     "resumen": "Deducir y explicar el funcionamiento del cuerpo humano: características anatómicas y fisiológicas",
+     "texto": "Deducir y explicar el funcionamiento del cuerpo humano identificando las características anatómicas y fisiológicas que lo condicionan según los sistemas implicados en cada proceso."
+    },
+    {
+     "codigo": "4.3",
+     "resumen": "Relacionar los aparatos y sistemas del cuerpo humano con su función vital",
+     "texto": "Relacionar los aparatos y sistemas del cuerpo humano con la función vital que realizan, considerando la anatomía y fisiología de las estructuras corporales implicadas, comprendiendo la relación que estos tienen con el resto de los aparatos y sistemas del cuerpo humano."
+    },
+    {
+     "codigo": "4.4",
+     "resumen": "Argumentar las adaptaciones del organismo ante cambios relacionados con la actividad física",
+     "texto": "Argumentar las adaptaciones que presenta el organismo humano ante cambios producidos en el organismo relacionados con las funciones vitales, con el objetivo de recuperar la homeostasis."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "criterios": [
+    {
+     "codigo": "5.1",
+     "resumen": "Entender el cuerpo como unidad funcional: relaciones entre aparatos y sistemas",
+     "texto": "Entender el cuerpo como unidad funcional interpretando las relaciones entre los diferentes aparatos y sistemas y sus respuestas ante diferentes estímulos."
+    },
+    {
+     "codigo": "5.2",
+     "resumen": "Mecanismos que intervienen en una acción motora y eficiencia mecánica",
+     "texto": "Analizar los mecanismos que intervienen en una acción motora, relacionándolos con la eficiencia mecánica y la finalidad expresiva del movimiento humano."
+    },
+    {
+     "codigo": "5.3",
+     "resumen": "Analizar la ejecución de movimientos con los principios anatómicos y funcionales",
+     "texto": "Analizar la ejecución de movimientos, aplicando los principios anatómicos funcionales, la fisiología muscular y las bases de la biomecánica, estableciendo relaciones razonadas entre estos elementos."
+    },
+    {
+     "codigo": "5.4",
+     "resumen": "Mecanismos de producción energética y su utilización en la actividad física",
+     "texto": "Conocer y comprender los mecanismos de producción energética y su utilización por el cuerpo humano en la actividad física, relacionándolos con la mejora de la eficiencia motriz."
+    },
+    {
+     "codigo": "5.5",
+     "resumen": "Papel del sistema cardiopulmonar en la mejora del rendimiento motor",
+     "texto": "Identificar el papel del sistema cardiopulmonar en la mejora del rendimiento motor, valorando sus respuestas y adaptaciones ante diferentes actividades físicas."
+    },
+    {
+     "codigo": "5.6",
+     "resumen": "Acciones y posibilidades de expresión corporal del ser humano",
+     "texto": "Identificar las diferentes acciones y posibilidades que permiten al ser humano expresarse corporalmente, utilizándolas en su relación con el entorno."
+    },
+    {
+     "codigo": "5.7",
+     "resumen": "Características de la motricidad humana y su papel en el desarrollo personal y social",
+     "texto": "Reconocer las características principales de la motricidad humana valorando su papel en el desarrollo personal y social."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "criterios": [
+    {
+     "codigo": "6.1",
+     "resumen": "Hábitos nutricionales que inciden favorablemente en la salud y el rendimiento",
+     "texto": "Valorar los hábitos nutricionales que inciden favorablemente en la salud y en el rendimiento de las actividades motrices, elaborando un plan nutricional básico y personalizado."
+    },
+    {
+     "codigo": "6.2",
+     "resumen": "Trastornos del comportamiento nutricional más comunes y sus efectos sobre la salud",
+     "texto": "Identificar los trastornos del comportamiento nutricional más comunes y los efectos que tienen sobre la salud, reconociendo sus rasgos característicos y obteniendo recursos que dificulten su aparición y desarrollo."
+    },
+    {
+     "codigo": "6.3",
+     "resumen": "Relación del sistema cardiopulmonar con la salud: hábitos saludables",
+     "texto": "Relacionar el sistema cardiopulmonar con la salud, reconociendo hábitos y costumbres saludables y evitando aquellas acciones que lo perjudiquen."
+    },
+    {
+     "codigo": "6.4",
+     "resumen": "Higiene postural: corregir los malos hábitos posturales",
+     "texto": "Valorar la correcta higiene postural, identificando y corrigiendo los malos hábitos posturales, con el fin de trabajar de forma segura y evitar lesiones."
+    },
+    {
+     "codigo": "6.5",
+     "resumen": "Lesiones más comunes del aparato locomotor en las actividades físicas",
+     "texto": "Identificar las lesiones más comunes del aparato locomotor en las actividades físicas, relacionándolas con sus causas fundamentales y aplicando mecanismos de prevención."
+    },
+    {
+     "codigo": "6.6",
+     "resumen": "Importancia de las enfermedades de transmisión sexual y su prevención",
+     "texto": "Comprender la importancia que tienen las enfermedades de trasmisión sexual (ETS) en nuestra sociedad, sobre todo entre los adolescentes, valorando sus causas y consecuencias e identificando los hábitos saludables que evitan padecerlas."
+    },
+    {
+     "codigo": "6.7",
+     "resumen": "Adoptar un estilo de vida saludable basado en los conocimientos científicos de la materia",
+     "texto": "Adoptar un estilo de vida saludable, basado en los conocimientos científicos abordados en la materia, demostrando un compromiso ético y ecosocialmente responsable con actividades y hábitos que conduzcan al logro de los Objetivos de Desarrollo Sostenible."
+    },
+    {
+     "codigo": "6.8",
+     "resumen": "Avances en el estudio de la anatomía y su contribución al conocimiento del cuerpo humano",
+     "texto": "Reconocer y evaluar los avances en el estudio de la anatomía que han permitido explicar cómo es, cómo evoluciona y se adapta el cuerpo humano ante los cambios que se producen en él a diario, relacionando todo ello con la influencia que supone la adopción de distintos hábitos de vida en la mejora o no de la salud."
+    },
+    {
+     "codigo": "6.9",
+     "resumen": "Valorar la contribución de la ciencia a la sociedad y la labor de las personas científicas",
+     "texto": "Valorar la contribución de la ciencia a la sociedad y la labor de personas dedicadas a ella destacando el papel de la mujer y entendiendo la investigación relacionada con el ser humano como una labor colectiva e interdisciplinar en constante evolución."
+    }
+   ]
+  }
+ ]
+}
